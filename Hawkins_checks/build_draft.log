@@ -1,0 +1,25 @@
+Started at Sun Dec 13 23:51:27 GMT-5 2026 (polyml-5.9.2_arm64_32-darwin on physmini02)
+ISABELLE_TOOL_JAVA_OPTIONS="-Djava.awt.headless=true -Xms512m -Xmx4g -Xss16m"
+ISABELLE_BUILD_OPTIONS=""
+
+ML_PLATFORM="arm64_32-darwin"
+ML_HOME="/Applications/Isabelle2026.app/Contents/Resources/contrib/polyml-5.9.2-6/arm64_32-darwin"
+ML_SYSTEM="polyml-5.9.2"
+ML_OPTIONS="--minheap 500 --enablegcsharing"
+
+Session Pure/Pure
+Session Misc/Tools
+Session HOL/HOL (main)
+Session Unsorted/Hw_Draft
+Running Hw_Draft ...
+Hw_Draft: theory Hw_Draft.Hawkins_draft
+Hw_Draft FAILED (see also "isabelle build_log -H Error Hw_Draft")
+*** Inner syntax error (line 37 of "~/C2A2-Formal/Hawkins_checks/draft/Hawkins_draft.thy")
+*** at "≡ ( ∃ c . Part c s ∧ Active c ) ∧ ( ∀ c . Part c s ∧ Active c ⟶
+***      Candidate c o )"
+*** Failed to parse prop
+*** At command "definition" (line 36 of "~/C2A2-Formal/Hawkins_checks/draft/Hawkins_draft.thy")
+Unfinished session(s): Hw_Draft
+
+Finished at Sun Dec 13 23:51:34 GMT-5 2026
+0:00:07 elapsed time

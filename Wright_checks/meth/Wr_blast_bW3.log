@@ -1,0 +1,17 @@
+Running Wr_blast_bW3 ...
+Wr_blast_bW3 FAILED (see also "isabelle build_log -H Error Wr_blast_bW3")
+*** Failed to apply initial proof method (line 83 of "~/C2A2-Formal/Wright_checks/meth/blast_bW3/Wr_blast_bW3.thy"):
+*** using this:
+***     knows ?a ?c ⟶ wrtrue ?c
+***     knows ?a ?c ∧ self_disclosing ?c ⟶ True
+*** goal (1 subgoal):
+***  1. knows a c ∧ self_disclosing c ⟶
+***     invested a c ∧
+***     wrtrue
+***      c
+*** At command "by" (line 83 of "~/C2A2-Formal/Wright_checks/meth/blast_bW3/Wr_blast_bW3.thy")
+Unfinished session(s): Wr_blast_bW3
+0:00:06 elapsed time
+real 7.78
+user 13.29
+sys 2.29

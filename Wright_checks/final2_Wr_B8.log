@@ -1,0 +1,12 @@
+Running Wr_B8 ...
+Wr_B8 FAILED (see also "isabelle build_log -H Error Wr_B8")
+*** Failed to apply initial proof method (line 94 of "~/C2A2-Formal/Wright_checks/broken/B8/Wr_B8.thy"):
+*** goal (1 subgoal):
+***  1. resurrection ⟶
+***     inaugurated
+*** At command "by" (line 94 of "~/C2A2-Formal/Wright_checks/broken/B8/Wr_B8.thy")
+Unfinished session(s): Wr_B8
+0:00:06 elapsed time
+real 7.95
+user 13.86
+sys 2.41

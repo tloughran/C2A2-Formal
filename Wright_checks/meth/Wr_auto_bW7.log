@@ -1,0 +1,13 @@
+Running Wr_auto_bW7 ...
+Wr_auto_bW7 FAILED (see also "isabelle build_log -H Error Wr_auto_bW7")
+*** Failed to finish proof (line 87 of "~/C2A2-Formal/Wright_checks/meth/auto_bW7/Wr_auto_bW7.thy"):
+*** goal (1 subgoal):
+***  1. ⟦faithful_improv a c; consummated; inaugurated⟧
+***     ⟹ preserved
+***         c
+*** At command "by" (line 87 of "~/C2A2-Formal/Wright_checks/meth/auto_bW7/Wr_auto_bW7.thy")
+Unfinished session(s): Wr_auto_bW7
+0:00:05 elapsed time
+real 7.49
+user 12.97
+sys 2.11

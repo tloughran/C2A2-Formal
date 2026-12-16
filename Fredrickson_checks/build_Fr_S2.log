@@ -1,0 +1,23 @@
+Cleaned Fr_S2
+Running Fr_S2 ...
+Fr_S2 FAILED (see also "isabelle build_log -H Error Fr_S2")
+*** Failed to finish proof (line 82 of "~/C2A2-Formal/Fredrickson_checks/broken1/S2/Fr_S2.thy"):
+*** goal (1 subgoal):
+***  1. ∀a b t.
+***        (positive a t ⟶ broad a t) ∧
+***        (negative a t ⟶ narrow a t) ∧
+***        (broad a t ⟶ ¬ narrow a t) ∧
+***        level a t ≤ level a (Suc t) ∧
+***        (shared_pos a b t ⟶ positive a t ∧ positive b t) ∧
+***        (shared_pos a b t ⟶ shared_pos b a t) ∧
+***        (synchrony a b t ⟶ synchrony b a t) ∧
+***        (mutual_care a b t ⟶ mutual_care b a t) ∧
+***        (practice a t ⟶ capacity a (Suc t)) ∧
+***        (shared_pos a b t ⟶ capacity a t ∧ capacity b t) ⟹
+***     broad a t ⟶
+***     level a t
+***     < level a
+***        (Suc t)
+*** At command "by" (line 82 of "~/C2A2-Formal/Fredrickson_checks/broken1/S2/Fr_S2.thy")
+Unfinished session(s): Fr_S2
+0:00:04 elapsed time

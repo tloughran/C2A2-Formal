@@ -1,0 +1,8 @@
+Building Wr ...
+Finished Wr (0:00:05 elapsed time, 0:00:05 cpu time, factor 1.07)
+Running Wr_Probe ...
+Finished Wr_Probe (0:00:02 elapsed time)
+0:00:11 elapsed time, 0:00:06 cpu time, factor 0.58
+real 12.83
+user 17.69
+sys 3.87

@@ -1,0 +1,2 @@
+session Ah_Draft in "draft" = HOL + options [timeout = 300] theories ArkaniHamed_draft
+session Ah_Draft_Probe in "probe" = Ah_Draft + options [timeout = 300] theories Ah_Draft_Probe

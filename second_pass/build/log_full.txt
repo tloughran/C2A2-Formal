@@ -1,0 +1,4 @@
+Cleaned C2A2_Formal
+Running C2A2_Formal ...
+Finished C2A2_Formal (0:01:32 elapsed time, 0:02:32 cpu time, factor 1.65)
+0:01:36 elapsed time, 0:02:32 cpu time, factor 1.59

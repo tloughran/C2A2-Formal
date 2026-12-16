@@ -1,0 +1,32 @@
+prs	class	props	note
+PRS-02	O	-	Program paper (Loughran, DCEC) proposing Thomism as frame for the cognitive turn; program describing itself
+PRS-04	X	-	Header Not formalized: final causality in biology. Also superseded in strength by PRS-37/42 (form and levels, not teleology)
+PRS-06	X	-	Header Not formalized: tradition vitality. C2A2 assessment of Thomism against the MacIntyre criterion
+PRS-07	O	-	Narrative cognition as an epistemic category and a method of exegesis; method, no constant for narrative knowledge
+PRS-09	Q	ST4	Virtue as cooperative causality: grace perfects powers yet the act is the agent own. Bears on ST4 (union needs own desire) without stating it; near-duplicate of PRS-26, which the first pass linked as C
+PRS-10	Q	flourishes	Knowing persons through narrative is constitutive of flourishing: wider than flourishes (union with God only); research-program framing, Medium
+PRS-11	Q	ST1	Franciscan (second-person, non-propositional) knowledge reached through narrative: says how knows2 is gained, which ST1 leaves open; same doctrine as PRS-08, linked to ST1
+PRS-17	O	-	No content: commencement address not located; Problem and Solution pending
+PRS-20	O	-	Thomism as non-extractable integrated framework; reception and method
+PRS-21	X	-	Header Not formalized: tradition vitality. Also program describing itself (first-person warrant for the C2A2 criterion)
+PRS-24	Q	stime	Acquired vs infused virtue, moral discontinuity: the dated theory permits sudden change (divided then whole) but does not distinguish the two tracks; leaves open
+PRS-27	O	-	Dialogue as a mode of transmission; medium and method
+PRS-28	O	-	Narrative cognition demonstrated in a live dialogue; meta case study, method
+PRS-30	X	-	Header Not formalized: eternity. Cajetan on foreknowledge of future contingents, ET-simultaneity
+PRS-31	X	-	Header Not formalized: eternity. Divine knowledge derived from the metaphysics of time and eternity
+PRS-33	O	-	Retraction of a title-only reconstruction of the Dewey lecture; program correcting itself. Does not touch loves, which is sourced from PRS-05 and PRS-29
+PRS-34	A	-	CALL. Her own one-sentence thesis: at the irreducible foundation of all reality is love in personal relationship. ST3 states only that God loves every person; see A1 in the md
+PRS-37	X	-	Header Not formalized: final causality in biology (CROSS-008). Stump parallels two errors (isolated individualism in genetics and epistemology); recommends a narrower bridge
+PRS-38	O	-	Taxonomy as gatekeeping in analytic philosophy; autobiographical history of a discipline
+PRS-39	X	-	Header Not formalized: forgiveness. Forgiveness alone cannot remove guilt; metadata-only source
+PRS-40	X	-	Header Not formalized: forgiveness. Denial that forgiveness alone brings the forgiver peace; replacement account is inference
+PRS-41	O	-	Docility needs a discrimination condition; framing is Loughran, criterion open (bootstrapping); virtue ethics application
+PRS-42	X	-	Header Not formalized: hylomorphism. Formal causation and level-specific causal power, not teleology; bears on Levin and Carroll bridges, not on Stump.thy
+PRS-43	O	-	Fit criterion for comparing rival worldviews; method. MacIntyre mapping is the agent; bears on MacIntyre superior and bridge B3, not on Stump.thy
+PRS-44	X	-	Header Not formalized: hylomorphism. Top-down causal power of the person; strong free will asserted, not argued
+PRS-45	X	-	Header Not formalized: hylomorphism (corporate wholes). A love-bonded dyad as a causal whole; would bear on united if the scope opened
+PRS-46	X	-	Header Not formalized: hylomorphism. Christianity not committed to Cartesian dualism
+PRS-47	X	-	Header Not formalized: hylomorphism. Soul as configured configurer; survival after death
+PRS-48	X	-	Header Not formalized: hylomorphism. Anti-reductionism: what emerges are substances, configuration not a microlevel property
+PRS-49	X	-	Header Not formalized: hylomorphism. Aquinas between dualism and physicalism; subsistence dualism
+PRS-53	X	-	Header Not formalized: forgiveness. Forgive the dying soldier, but reconciliation may be impermissible; new since bfdbd14. See md on loves

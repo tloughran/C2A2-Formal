@@ -1,0 +1,8 @@
+Building Hw ...
+Finished Hw (0:00:04 elapsed time, 0:00:04 cpu time, factor 1.07)
+Running Hw_Probe ...
+Finished Hw_Probe (0:00:02 elapsed time)
+0:00:10 elapsed time, 0:00:06 cpu time, factor 0.58
+real 13.12
+user 18.17
+sys 3.85

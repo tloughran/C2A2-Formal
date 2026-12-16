@@ -1,0 +1,10 @@
+Running Fd_BNO6 ...
+Fd_BNO6 FAILED (see also "isabelle build_log -H Error Fd_BNO6")
+*** Failed to finish proof (line 113 of "~/C2A2-Formal/Fields_checks/broken/BNO6/Fd_BNO6.thy"):
+*** goal (1 subgoal):
+***  1. ⋀u. ∀t x. (∃c. observes t x c) ∧ x ≠ ntop ⟶ nchanges t x ⟹
+***         ¬ nchanges u
+***            ntop
+*** At command "by" (line 113 of "~/C2A2-Formal/Fields_checks/broken/BNO6/Fd_BNO6.thy")
+Unfinished session(s): Fd_BNO6
+0:00:13 elapsed time, 0:00:18 cpu time, factor 1.43

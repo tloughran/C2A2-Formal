@@ -1,0 +1,15 @@
+Running Ro_B4 ...
+Ro_B4 FAILED (see also "isabelle build_log -H Error Ro_B4")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 106 of "~/C2A2-Formal/Rohr_checks/broken/B4/Ro_B4.thy")
+*** Failed to finish proof (line 81 of "~/C2A2-Formal/Rohr_checks/broken/B4/Ro_B4.thy"):
+*** goal (1 subgoal):
+***  1. awake a ⟶
+***     ¬ excludes a
+***        x
+*** At command "by" (line 81 of "~/C2A2-Formal/Rohr_checks/broken/B4/Ro_B4.thy")
+Unfinished session(s): Ro_B4
+0:00:05 elapsed time
+real 7.05
+user 13.16
+sys 1.93

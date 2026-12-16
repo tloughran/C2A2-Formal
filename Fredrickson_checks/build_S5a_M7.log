@@ -1,0 +1,25 @@
+Running Fr_S5a_M7 ...
+Fr_S5a_M7 FAILED (see also "isabelle build_log -H Error Fr_S5a_M7")
+*** Failed to finish proof (line 152 of "~/C2A2-Formal/Fredrickson_checks/probe/S5a_M7/Fr_S5a_M7.thy"):
+*** goal (1 subgoal):
+***  1. False
+*** At command "by" (line 152 of "~/C2A2-Formal/Fredrickson_checks/probe/S5a_M7/Fr_S5a_M7.thy")
+*** Failed to finish proof (line 81 of "~/C2A2-Formal/Fredrickson_checks/probe/S5a_M7/Fr_S5a_M7.thy"):
+*** goal (1 subgoal):
+***  1. ∀a b t.
+***        (positive a t ⟶ broad a t) ∧
+***        (negative a t ⟶ narrow a t) ∧
+***        (broad a t ⟶ ¬ narrow a t) ∧
+***        level a t ≤ level a (Suc t) ∧
+***        (broad a t ⟶ level a t < level a (Suc t)) ∧
+***        (shared_pos a b t ⟶ positive a t ∧ positive b t) ∧
+***        (shared_pos a b t ⟶ shared_pos b a t) ∧
+***        (synchrony a b t ⟶ synchrony b a t) ∧
+***        (mutual_care a b t ⟶ mutual_care b a t) ∧
+***        (practice a t ⟶ capacity a (Suc t)) ∧
+***        (shared_pos a b t ⟶ capacity a t ∧ capacity b t) ∧
+***        positive a t ∧ negative a t ⟹
+***     False
+*** At command "by" (line 81 of "~/C2A2-Formal/Fredrickson_checks/probe/S5a_M7/Fr_S5a_M7.thy")
+Unfinished session(s): Fr_S5a_M7
+0:00:05 elapsed time

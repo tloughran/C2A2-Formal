@@ -1,0 +1,11 @@
+Running Hw_B4 ...
+Hw_B4 FAILED (see also "isabelle build_log -H Error Hw_B4")
+*** Failed to apply initial proof method (line 90 of "~/C2A2-Formal/Hawkins_checks/broken/B4/Hw_B4.thy"):
+*** goal (1 subgoal):
+***  1. hwunderstands s x ⟶
+***     (∃c r. hwpart c s ∧
+***            anchored c x
+***             r)
+*** At command "by" (line 90 of "~/C2A2-Formal/Hawkins_checks/broken/B4/Hw_B4.thy")
+Unfinished session(s): Hw_B4
+0:00:05 elapsed time

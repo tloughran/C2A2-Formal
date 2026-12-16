@@ -1,0 +1,105 @@
+theory Carroll
+  imports Main
+begin
+
+text \<open>C2A2 v0.3 -- Sean Carroll: poetic naturalism and the completeness of the
+  Core Theory.  DRAFT by Claude, 2026-12-10.  LogiKEy style: plain HOL, axioms
+  stated openly, nitpick for consistency and for countermodels.  Sources: the
+  C2A2 vault's Carroll tradition wiki (PRS-01 to PRS-07 and the track-record
+  table); "The Big Picture" (2016), which I have not re-read for this draft.
+  Every axiom is my reading of Carroll, not his wording, and none has been
+  checked with him.
+
+  Scope.  Poetic naturalism, emergence, causal closure, consciousness as
+  emergent, and his standard for accepting a new theory.  NOT formalized: the
+  Many-Worlds Interpretation (it needs the quantum formalism, which plain HOL
+  does not have here), the Bayesian arithmetic behind his standard, and his
+  2026 engagement with observer-centric quantum gravity.
+
+  Limitation.  "Useful", "real" and "fixed by" are yes-or-no predicates.
+  Carroll's own account is in terms of domains of applicability and degrees of
+  credence; none of that is computed.\<close>
+
+typedecl ent      \<comment> \<open>things spoken of in some vocabulary: fields, atoms, cells, persons, purposes\<close>
+typedecl voc      \<comment> \<open>vocabularies: ways of talking about the world\<close>
+typedecl ptheory  \<comment> \<open>proposed physical theories\<close>
+
+consts
+  core        :: "voc"                    \<comment> \<open>the Core Theory: quantum field theory with general relativity, in the everyday regime\<close>
+  speaks_of   :: "voc \<Rightarrow> ent \<Rightarrow> bool"  \<comment> \<open>v has x among the things it talks about\<close>
+  useful      :: "voc \<Rightarrow> bool"          \<comment> \<open>v is accurate and predictive within its domain\<close>
+  fundamental :: "ent \<Rightarrow> bool"
+  real        :: "ent \<Rightarrow> bool"
+  fixed_by    :: "ent \<Rightarrow> ent \<Rightarrow> bool"  \<comment> \<open>x is a pattern in y: settle y and x is settled\<close>
+  causes      :: "ent \<Rightarrow> ent \<Rightarrow> bool"  \<comment> \<open>x makes a difference to y\<close>
+  conscious   :: "ent \<Rightarrow> bool"
+  gains       :: "ptheory \<Rightarrow> bool"       \<comment> \<open>T shows tangible explanatory gains over established physics\<close>
+  elegant     :: "ptheory \<Rightarrow> bool"
+  warranted   :: "ptheory \<Rightarrow> bool"       \<comment> \<open>T deserves acceptance\<close>
+
+axiomatization where
+  CA1: "speaks_of core x \<longleftrightarrow> fundamental x" and
+       \<comment> \<open>The fundamental things are exactly those the Core Theory speaks of.\<close>
+  CA2: "useful core" and
+       \<comment> \<open>The Core Theory is accurate throughout the everyday regime.\<close>
+  CA3: "useful v \<and> speaks_of v x \<longrightarrow> real x" and
+       \<comment> \<open>Poetic naturalism: whatever a useful vocabulary speaks of is real.\<close>
+  CA4: "real x \<and> \<not> fundamental x \<longrightarrow> (\<exists>y. fundamental y \<and> fixed_by x y)" and
+       \<comment> \<open>Emergence: every real thing that is not fundamental is fixed by something fundamental.\<close>
+  CA5: "causes x y \<and> fundamental y \<and> \<not> fundamental x
+          \<longrightarrow> (\<exists>z. fundamental z \<and> fixed_by x z \<and> causes z y)" and
+       \<comment> \<open>Causal closure: a higher-level thing makes a difference to a fundamental one only through a fundamental base that fixes it.  No added causal ingredient.\<close>
+  CA6: "conscious x \<longrightarrow> \<not> fundamental x" and
+       \<comment> \<open>Consciousness is not fundamental.\<close>
+  CA7: "warranted T \<longrightarrow> gains T"
+       \<comment> \<open>A new theory is warranted only by tangible explanatory gains.\<close>
+
+section \<open>Consistency (nitpick must find a model, or the build fails)\<close>
+
+lemma True nitpick[satisfy, user_axioms, card ent = 1, card voc = 1, card ptheory = 1, expect = genuine] oops
+lemma "\<exists>x. conscious x \<and> real x"   \<comment> \<open>a real conscious thing can exist: this is not eliminativism\<close>
+  nitpick[satisfy, user_axioms, card ent = 2, card voc = 1, card ptheory = 1, expect = genuine] oops
+
+section \<open>What follows\<close>
+
+theorem fundamental_things_are_real: "fundamental x \<longrightarrow> real x"
+  using CA1 CA2 CA3 by blast
+
+theorem higher_levels_are_real_and_emergent:
+  "useful v \<and> speaks_of v x \<and> \<not> fundamental x \<longrightarrow> real x \<and> (\<exists>y. fundamental y \<and> fixed_by x y)"
+  using CA3 CA4 by blast
+
+theorem real_consciousness_is_emergent:
+  "conscious x \<and> real x \<longrightarrow> (\<exists>y. fundamental y \<and> fixed_by x y)"
+  using CA4 CA6 by blast
+
+theorem no_new_causal_powers:
+  \<comment> \<open>a conscious thing affects the fundamental level only through its own fundamental base\<close>
+  "conscious x \<and> causes x y \<and> fundamental y \<longrightarrow> (\<exists>z. fundamental z \<and> fixed_by x z \<and> causes z y)"
+  using CA5 CA6 by blast
+
+theorem unwarranted_without_gains: "\<not> gains T \<longrightarrow> \<not> warranted T"
+  using CA7 by blast
+
+section \<open>What does NOT follow (nitpick must find a countermodel)\<close>
+
+lemma "real x \<longrightarrow> fundamental x"   \<comment> \<open>not reductive eliminativism: there are real things that are not fundamental\<close>
+  nitpick[user_axioms, card ent = 2, card voc = 1, card ptheory = 1, expect = genuine] oops
+lemma "conscious x \<longrightarrow> \<not> real x"   \<comment> \<open>consciousness is not declared unreal\<close>
+  nitpick[user_axioms, card ent = 2, card voc = 1, card ptheory = 1, expect = genuine] oops
+lemma "causes x y \<longrightarrow> fundamental x"   \<comment> \<open>higher-level things do cause higher-level things\<close>
+  nitpick[user_axioms, card ent = 1, card voc = 1, card ptheory = 1, expect = genuine] oops
+lemma "elegant T \<longrightarrow> warranted T"   \<comment> \<open>elegance alone does not warrant a theory\<close>
+  nitpick[user_axioms, card ent = 1, card voc = 1, card ptheory = 1, expect = genuine] oops
+lemma "gains T \<longrightarrow> warranted T"   \<comment> \<open>gains are necessary; the axioms do not say they are enough\<close>
+  nitpick[user_axioms, card ent = 1, card voc = 1, card ptheory = 1, expect = genuine] oops
+lemma "useful v \<longrightarrow> v = core"   \<comment> \<open>the Core Theory is not the only useful way of talking\<close>
+  nitpick[user_axioms, card ent = 1, card voc = 2, card ptheory = 1, expect = genuine] oops
+
+section \<open>Left open (satisfiable, and refutable)\<close>
+
+lemma "\<exists>x. real x \<and> \<not> fundamental x \<and> (\<forall>v. useful v \<longrightarrow> \<not> speaks_of v x)"
+  \<comment> \<open>whether anything is real that no useful vocabulary speaks of: the axioms allow it\<close>
+  nitpick[satisfy, user_axioms, card ent = 2, card voc = 1, card ptheory = 1, expect = genuine] oops
+
+end

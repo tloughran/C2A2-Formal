@@ -1,0 +1,32 @@
+Running Hw_B2c ...
+Hw_B2c FAILED (see also "isabelle build_log -H Error Hw_B2c")
+*** Failed to apply initial proof method (line 97 of "~/C2A2-Formal/Hawkins_checks/broken/B2c/Hw_B2c.thy"):
+*** using this:
+***     models ?c ?x ⟶ True
+***     component ?p ?x ∧ models ?c ?x ⟶ (∃c'. models c' ?p)
+*** goal (1 subgoal):
+***  1. component p x ∧ models c x ⟶
+***     (∃c' r.
+***         anchored c' p
+***          r)
+*** At command "by" (line 97 of "~/C2A2-Formal/Hawkins_checks/broken/B2c/Hw_B2c.thy")
+*** Failed to apply initial proof method (line 90 of "~/C2A2-Formal/Hawkins_checks/broken/B2c/Hw_B2c.thy"):
+*** goal (1 subgoal):
+***  1. hwunderstands s x ⟶
+***     (∃c r. hwpart c s ∧
+***            anchored c x
+***             r)
+*** At command "by" (line 90 of "~/C2A2-Formal/Hawkins_checks/broken/B2c/Hw_B2c.thy")
+*** Failed to apply initial proof method (line 80 of "~/C2A2-Formal/Hawkins_checks/broken/B2c/Hw_B2c.thy"):
+*** goal (1 subgoal):
+***  1. (∃c. hwpart c s ∧ hwactive c) ∧
+***     (∀c. hwpart c s ∧ hwactive c ⟶ hwcandidate c x) ⟶
+***     (∃c r. hwpart c s ∧
+***            anchored c x
+***             r)
+*** At command "by" (line 80 of "~/C2A2-Formal/Hawkins_checks/broken/B2c/Hw_B2c.thy")
+Unfinished session(s): Hw_B2c
+0:00:05 elapsed time
+real 7.42
+user 12.82
+sys 2.02

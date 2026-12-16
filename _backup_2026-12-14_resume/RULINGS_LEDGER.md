@@ -1,0 +1,145 @@
+# C2A2 Formal: open rulings ledger (2026-12-13; updated 2026-12-14)
+
+One list of every ruling still waiting on Tom, tagged with what it blocks. Compiled from `HANDOFF.md` (all "Waiting on Tom" and "Still open" lists, checked against the later updates that settled items), `McGilchrist_draft_notes.md`, `Fredrickson_draft_notes.md` and the two check-results files. **Not read:** the accounting doc and the PRS-Formal links doc. They may phrase some items more fully. Where HANDOFF says "parked", the detail is in the doc.
+
+**2026-12-14 update.** Added:
+- the rulings in `Hawkins_draft_notes.md` (1–4), `Rohr_notes.md` (1–5) and `Wright_notes.md` (1–4);
+- the four in `ArkaniHamed_checks/ArkaniHamed_draft_notes.md`, merged into the existing Arkani-Hamed rows where they ask the same question (see `ArkaniHamed_checks/ArkaniHamed_compare.md`);
+- a tag naming the specific bridge each item blocks, taken from the "Candidate bridges" lists in the five new thinkers' notes;
+- a by-bridge index (section 0).
+
+No ruling was decided. No existing item was removed or reworded, except that "Before joint integration" tags now also name the bridge, and three AI items moved from section 2 into the new cluster 1b.
+
+Tags:
+- **Free**: safe to defer indefinitely. The theory is neutral on it, and a ruling later is a small local change.
+- **Together**: one cross-cutting question that recurs across thinkers. Best decided once.
+- **Before …**: defer until the named step. Nothing earlier rests on the answer.
+
+All 15 thinkers are now drafted and checked. McGilchrist, Fredrickson, Hawkins, Rohr and Wright are standalone: not in `ROOT`, with no bridges and no integration theory.
+
+## 0. By bridge: what blocks each candidate (2026-12-14)
+
+"Blocks" means the ruling decides which reading the bridge states. Every bridge can still be **built** first with both readings as named assumptions (definitions, never axioms), as A1–A8 were for Arkani-Hamed. A ruling is then needed only before one reading is asserted. Bridges are listed in the order proposed on 2026-12-14. Item numbers point to the sections below.
+
+| Bridge | Kind | Rulings that decide its reading | Notes |
+|---|---|---|---|
+| **Rohr–Wright** (proposed pilot) | tension | Rohr 5 exclusion scope (RO3); Wright 3 WR4 scope; Wright 1 WRH1 | Wright's notes give the shape: Wright's WR4 "correct implies in context" beside a Rohr reading "correct implies inclusive". The two are consistent unless something forces a reading that is in context but exclusive. Univocity (Rohr 4) does not bear on it. |
+| Hawkins–Friston | convergence | Hawkins 2 thalamus; Hawkins 4 understanding criterion | Wiki: is the column derivable from the free-energy principle, or only accommodated by it? |
+| McGilchrist–Hoffman | convergence | McGilchrist 3 graded modes (section 1) | Hoffman's non-icon access read as right-hemisphere disclosure (PRS-56) |
+| Fredrickson–McGilchrist | convergence | Fredrickson 4 strict or tendency; McGilchrist 3 graded modes (both in section 1) | A wiki dispatch was already filed |
+| Fredrickson–Rohr | tension | Fredrickson 1 resonance boundary; Rohr 1 gate or gradient (section 1) | PRS-46 |
+| Rohr–Stump | tension | **Rohr 4 univocity**; Rohr 3 transcendence | A convergence proved in HOL cannot show agreement on analogy |
+| Rohr–Kastrup | tension | Rohr 3 transcendence | Separation is provisional (Rohr), not illusory (Kastrup) |
+| Rohr–Friston | open | none | Wiki open question 2 |
+| Rohr–MacIntyre, Rohr–McGilchrist, Rohr–Hoffman | mixed | Rohr 2 ROH1 (MacIntyre only) | |
+| Hawkins–Loughran / C2A2 architecture | challenge | **Hawkins 1 HWH1** (cluster 1b) | As an axiom, HWH1 says the text-trained tradition agents understand nothing |
+| Hawkins–McGilchrist | convergence | cluster 1b; Hawkins 4 | |
+| Hawkins–Hoffman | convergence | Hawkins 3 voting rule | Voting across parallel models |
+| Hawkins–Levin, Hawkins–Kastrup | mixed | Levin spectrum (section 1) for Levin | |
+| McGilchrist–AI (FLAG-026) | comparison | cluster 1b | |
+| McGilchrist–Friston, –Levin, –Kastrup, –Wolfram, –Stump, –MacIntyre, –Loughran | mixed | MGH2 (Kastrup only, section 3) | |
+| Fredrickson–Friston, –Stump, –Kastrup, –Levin, –Loughran | mixed | Fredrickson 4; Fredrickson 5 scale (groups) | |
+| Wright–Carroll | tension | Wright 2 resurrection | Carroll would deny WR5's antecedent |
+| Wright–Stump | open | none | PRS-48, 50 |
+| Wright–MacIntyre | convergence | Wright 4 five acts (only if the order is needed) | |
+| Wright–Friston, Wright–Loughran | convergence | none | |
+| Arkani-Hamed integration (existing A1–A8) | existing | AH7; A2/A6; AH fundamentality test | Already built; the rulings decide whether its collisions stand |
+| Arkani-Hamed–Carroll (possible later build) | tension | AH9; section 4 item 2 | |
+
+## 1. Cross-cutting: strict vs graded (Together)
+
+Decide before the joint integration. It also bears on Rohr ruling 1 and Hawkins ruling 3, both added 12-14.
+
+| Item | Source | Question |
+|---|---|---|
+| Dissociation by degree | Kastrup, open since 12-10 18:00 | Is dissociation flat (KA3) or a matter of degree? (KA3: "No way to tell. Leave it for now", 12-10 18:24) |
+| Graded modes | McGilchrist ruling 3 | Is "the leading mode" the right reading, or are the modes graded (like the no-threshold ruling on agency)? |
+| Strict or tendency | Fredrickson ruling 4 | Broadening as strict implication, or a tendency (needs a graded or probabilistic layer)? |
+| Levin spectrum | parked (12-10 18:00 list) | Is Levin's spectrum partial or linear? |
+| Gate or gradient | Rohr ruling 1 (RO2; wiki question 14), added 12-14 | Does recognition need awakening outright (as built), or come by degrees? Degrees need numbers or an order. Blocks **Fredrickson–Rohr**. Broken copy B6 (RO2 made `⟷`) shows that only M5 changes. |
+
+## 1b. Cross-cutting: AI and understanding (Together, added 12-14)
+
+Three rulings ask one question from three thinkers: can a text-trained AI system be the kind of thing the theory speaks of? Best decided once, since C2A2's own tradition agents are such systems.
+
+| Item | Source | Blocks | Question |
+|---|---|---|---|
+| AI as self-referring | McGilchrist check (was in section 2) | McGilchrist–AI (FLAG-026), Hawkins–McGilchrist | Are AI systems self-referring systems? Without that, McGilchrist's T1–T3 and T6 do not reach AI. |
+| MGH1 | McGilchrist ruling 1 (was in section 2) | McGilchrist–AI (FLAG-026) | Is "AI is not embodied" optional, or an axiom given his "structural" wording? |
+| HWH1 `text_no_frame` | Hawkins ruling 1, added 12-14 | **Hawkins–Loughran / C2A2 architecture**, Hawkins–McGilchrist | Keep optional, or make it an axiom? As an axiom, `text_trained_understands_nothing_given_HWH1` becomes an outright claim against C2A2's AI tradition-holders. The wiki records this as an escalated, unanswered challenge. |
+
+## 2. Before a specific bridge or integration
+
+| Item | Source | Blocks | Question |
+|---|---|---|---|
+| Resonance boundary | Fredrickson ruling 1 | **Fredrickson–Rohr bridge** (and C2A2's community-health scoring) | "Shared positive affect with synchrony and care", or "shared affect with mutual care" (which lets in co-experienced grief)? This flips T6. The broken copy B4/S4 shows what changes: T1, T6 and T7 stop following. |
+| AH7 | Arkani-Hamed | both A-H collisions | Is "nothing read off a geometry varies with who is looking" fair to him? (It comes from FINDING-061, not from him.) The 12-14 cloud draft has no such axiom. |
+| A2/A6 | Arkani-Hamed integration | both A-H collisions | Does "what an observer makes of its sample" mean "varies with the observer"? |
+| AH9 | Arkani-Hamed; also A-H draft ruling 3 (H3 "beauty as evidence") | A-H against Carroll (possible later build) | Is fit to data required (PRS-27), or can inevitability alone warrant (PRS-04)? The draft adds a third option: leave beauty out as a method question. |
+| Fundamentality test | A-H draft ruling 4, added 12-14 | A-H integration A3/A7 (`*_same_fundamental`) | Built: what is derived is not fundamental (AH6). Draft: what is fundamental is presupposed by every complete description. Which test? Everything about "fundamental" turns on it. |
+| closed_everywhere | Carroll, open since 12-10 15:55 | Carroll-based integrations | Should closed_everywhere be Carroll's own axiom? |
+| Fundamental goal-pursuit | open since 12-10 15:55 | Levin/Carroll integration | (as recorded in HANDOFF; detail in the doc) |
+| Thalamus dispute | Hawkins ruling 2, added 12-14 | **Hawkins–Friston** | Leave both readings out (as built), or state Hawkins's coordinate-transformer reading as a hypothesis set against Friston's precision-weighting? |
+| Understanding criterion | Hawkins ruling 4 (HW4; wiki question 10), added 12-14 | **Hawkins–Friston**, Hawkins–McGilchrist | Is the criterion also sufficient, which would make it a definition? Broken copy B6 shows the cost: M5 goes. |
+| Voting rule | Hawkins ruling 3, added 12-14 | Hawkins–Hoffman | Unanimity among active columns (as built), or a majority? A majority needs counting and a richer model. It also touches section 1. |
+| Univocity | Rohr ruling 4, added 12-14 | **Rohr–Stump** and every bridge with Stump | Accept HOL's built-in univocity as a known bias of the whole project, or record it as an assumption on every bridge with Stump? (It could equally be read as Together, since it applies to every HOL theory.) |
+| Transcendence | Rohr ruling 3 (PRS-84), added 12-14 | Rohr–Stump, Rohr–Kastrup | Add a God term so that panentheism can be stated, or leave Rohr immanence-only? |
+| Exclusion scope | Rohr ruling 5 (RO3), added 12-14 | **Rohr–Wright (pilot)** | Is exclusion systematic only, as in the gloss, or any single act? This decides how strong "correct implies inclusive" is. |
+| WR4 scope | Wright ruling 3, added 12-14 | **Rohr–Wright (pilot)** | Is "correct implies in context" right for every text, or only for the historical sense, leaving room for PRS-52's "escalation" readings? |
+| WRH1 `narrative_adjudicates` | Wright ruling 1, added 12-14 | **Rohr–Wright (pilot)** ("what adjudicates a reading") | Keep optional (Speculative, description-sourced), or make it an axiom? As an axiom, correct ⟷ in context. |
+| Resurrection | Wright ruling 2, added 12-14 | Wright–Carroll | Leave it conditional (WR5), or state it as Wright's claim, with the Carroll conflict made explicit at integration? |
+
+## 3. Free (defer as long as you like)
+
+| Item | Source | Question |
+|---|---|---|
+| FRH1 vagal tone | Fredrickson ruling 2 | Keep optional, or make it an axiom? |
+| FRH2 upward spiral | Fredrickson ruling 3 | Keep optional? |
+| Scale | Fredrickson ruling 5 | Resonance between two people only, or model groups? |
+| MGH2 matter as phase | McGilchrist ruling 2 | Keep optional while the panpsychism question is open? (Bears on McGilchrist–Kastrup.) |
+| Paradox | McGilchrist ruling 4 | Leave paradox out of the logic, carried in the narrative? |
+| AH2 | Arkani-Hamed; also A-H draft ruling 1 (H1 GeomComplete) | Carry the program's thesis as an axiom? The built file does; the 12-14 draft keeps it optional. Same question. |
+| A8 | Arkani-Hamed; also A-H draft ruling 2 (H2 AgentDerived) | Keep named, or promote to B21? (Claude: keep named.) The draft asks the same and also keeps it optional. |
+| ROH1 `descent_required` | Rohr ruling 2, added 12-14 | Keep "awakening requires descent" optional, or make it an axiom? PRS-37 asserts it; PRS-94, 103 and 107 pull against it. (Bears on Rohr–MacIntyre.) |
+| Five acts | Wright ruling 4, added 12-14 | Add the five acts as an ordered type, or keep only "fits"? (Bears on Wright–MacIntyre only if order matters there.) |
+| Parked set (12-10 18:00) | HANDOFF | 40-step builds a–d; divided tradition; trust thesis; earth-and-moon gap; advancement points; 12-09 "Consequences" items 1–4; a CRm theory; rewrite of the doc's v0–v0.2 tables. |
+
+## 4. Findings from the PRS matching (none ruled on, 12-10 19:50)
+
+These are evidence against existing axioms, so they may become **Before joint integration** items once read. Listed as put to Tom:
+
+1. Levin PRS-129 contests LV4 and LV6; PRS-166 and PRS-55 qualify LV4 and LV5.
+2. Carroll PRS-14, 62, 90 bear against H2 (`collision_over_spacetime` rests on it). This bears on AH9 above too.
+3. Carroll PRS-41 bears against E1.
+4. Kastrup PRS-37, 70, 76 bear against KA3, and PRS-97 against KA6. This ties to dissociation by degree (section 1).
+5. Friston PRS-34: the theory has no planning.
+6. Hoffman PRS-13, 21, 22 bear against HO4. (The Wolfram half of this item was settled 12-11: the single thread was added to WO8.)
+7. Six Loughran propositions and B7, B12, B13 have no triplet. Suggested: write the 9–10 December rulings up as triplets.
+8. Largest uncovered doctrines (next-axiom candidates); Levin's Platonic space is the biggest.
+
+## 5. Approvals and conventions (yes/no, not rulings on content)
+
+| Item | Note |
+|---|---|
+| Add `McGilchrist`, `Fredrickson`, `Hawkins`, `Rohr` and `Wright` to `ROOT` | All five build and join cleanly. The last joint load, in the Wright check, loaded all 15 thinkers. Not done: ROOT changes need your OK. **Needed before any bridge to these five**, since an integration theory must import them as real sessions. |
+| Fredrickson's axioms inside a definition | **Noted by Tom, no objection, 12-13** (not a firm ruling). Revisit if another thinker needs the same pattern. |
+| "Peel out" reading | Claude read it as: links live in their own doc, and the earlier .thy files get no "Sources:" comments. Not confirmed. |
+| Links-map convention | Proposed 12-10: add each new thinker's rows to `prs_formal_links_map.txt`. Followed for Arkani-Hamed; HANDOFF records no explicit OK. Not yet done for McGilchrist, Fredrickson, Hawkins, Rohr or Wright. |
+
+## 6. Housekeeping (no ruling needed; do when convenient)
+
+- Links map and accounting doc: add McGilchrist, Fredrickson, Hawkins, Rohr and Wright.
+- The links doc (8p94DHzLEfRNNtfERHw95b) was not re-imported after Arkani-Hamed, so it still shows nine thinkers.
+- `findings.md` says Wolfram.thy cites nine triplets; it now cites eleven.
+- The vault's Arkani-Hamed file has PRS-10 twice and PRS-20 out of order. Not looked into.
+- Ordinals in file headers disagree: McGilchrist and Arkani-Hamed are both called 10th, and the 12-14 Arkani-Hamed cloud draft calls itself 13th. Not relabelled.
+- The 12-14 Arkani-Hamed cloud draft duplicates the built theory. It sits in `ArkaniHamed_checks/` only. It builds (exit 0) and M1–M6 come out as predicted. Comparison: `ArkaniHamed_checks/ArkaniHamed_compare.md`. Three ideas there might be worth carrying over: the description layer and `Emergent`, "spacetime brings locality", and the duality point. That is Tom's call.
+
+## Suggested order
+
+1. ~~Draft and check Hawkins, Rohr and Wright.~~ Done 12-13/12-14.
+2. Section 5: approve adding the five new thinkers to `ROOT`.
+3. **Pilot bridge: Rohr–Wright.** Build it with both readings as named assumptions. Before asserting a reading, rule on the three items tagged "Rohr–Wright (pilot)" in section 2: Rohr 5, Wright 3 and Wright 1.
+4. One ruling session: section 1 (graded, decided once), section 1b (AI, decided once), then the rest of section 2 bridge by bridge, following the section 0 order. Fredrickson ruling 1 and Rohr ruling 1 are best taken together, with the Fredrickson–Rohr bridge in view.
+5. Once bridges link the five new thinkers to the first ten, run the all-15 consistency check.
+6. Sections 3, 4 and 6 whenever convenient.

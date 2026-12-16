@@ -1,0 +1,13 @@
+Running Wr_B4 ...
+Wr_B4 FAILED (see also "isabelle build_log -H Error Wr_B4")
+*** Failed to finish proof (line 91 of "~/C2A2-Formal/Wright_checks/broken/B4/Wr_B4.thy"):
+*** goal (1 subgoal):
+***  1. ⟦⋀a c. faithful_improv a c ∧ consummated ⟶ preserved c;
+***      faithful_improv a c; consummated; True⟧
+***     ⟹ inaugurated
+*** At command "by" (line 91 of "~/C2A2-Formal/Wright_checks/broken/B4/Wr_B4.thy")
+Unfinished session(s): Wr_B4
+0:00:09 elapsed time
+real 12.20
+user 14.51
+sys 3.62

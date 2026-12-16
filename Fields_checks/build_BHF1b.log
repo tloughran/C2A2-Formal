@@ -1,0 +1,12 @@
+Running BHF1b ...
+BHF1b FAILED (see also "isabelle build_log -H Error BHF1b")
+*** Failed to apply initial proof method (line 40 of "~/C2A2-Formal/Fields_checks/broken/BHF1b/BHF1b.thy"):
+*** goal (1 subgoal):
+***  1. ⟦∀p f. HistProc p ⟶ Yields p f ⟶ Persists f ⟶ StableForm f;
+***      ∀a. shaped a ⟶ Persists (iform a); shaped a⟧
+***     ⟹ StableForm
+***         (iform
+***           a)
+*** At command "by" (line 40 of "~/C2A2-Formal/Fields_checks/broken/BHF1b/BHF1b.thy")
+Unfinished session(s): BHF1b
+0:00:07 elapsed time

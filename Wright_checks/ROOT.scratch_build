@@ -1,0 +1,17 @@
+session Wr_B1 in "broken/B1" = HOL + options [timeout = 120] theories Wr_B1
+session Wr_B2 in "broken/B2" = HOL + options [timeout = 120] theories Wr_B2
+session Wr_B3 in "broken/B3" = HOL + options [timeout = 120] theories Wr_B3
+session Wr_B4 in "broken/B4" = HOL + options [timeout = 120] theories Wr_B4
+session Wr_B5 in "broken/B5" = HOL + options [timeout = 120] theories Wr_B5
+session Wr_B6 in "broken/B6" = HOL + options [timeout = 120] theories Wr_B6
+session Wr_B7 in "broken/B7" = HOL + options [timeout = 120] theories Wr_B7
+session Wr_B8 in "broken/B8" = HOL + options [timeout = 120] theories Wr_B8
+session Wr_B9 in "broken/B9" = HOL + options [timeout = 120] theories Wr_B9
+session Wr in "wr" = HOL + options [timeout = 300] theories Wright
+session Wr_Probe in "probe" = Wr + theories Wr_Probe
+session Wr_B10 in "broken/B10" = HOL + options [timeout = 120] theories Wr_B10
+session McG in "mcg" = HOL + theories McGilchrist
+session Fr in "fr" = HOL + options [timeout = 300] theories Fredrickson
+session Hw in "hw" = HOL + theories Hawkins
+session Ro in "ro" = HOL + theories Rohr
+session Wr_Joint in "joint" = C2A2_Formal + sessions McG Fr Hw Ro Wr theories Wr_Joint

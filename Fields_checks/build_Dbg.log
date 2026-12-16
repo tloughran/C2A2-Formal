@@ -1,0 +1,6 @@
+Running Dbg ...
+Dbg FAILED (see also "isabelle build_log -H Error Dbg")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 176 of "~/C2A2-Formal/Fields_checks/dbg/Dbg.thy")
+Unfinished session(s): Dbg
+0:00:08 elapsed time, 0:00:06 cpu time, factor 0.68

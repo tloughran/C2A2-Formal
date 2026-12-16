@@ -1,0 +1,17 @@
+Building Wr ...
+Wr FAILED (see also "isabelle build_log -H Error Wr")
+*** Failed to finish proof (line 87 of "~/C2A2-Formal/Wright_checks/wr/Wright.thy"):
+*** goal (1 subgoal):
+***  1. faithful_improv a c ∧ consummated ⟶
+***     preserved
+***      c
+*** At command "by" (line 87 of "~/C2A2-Formal/Wright_checks/wr/Wright.thy")
+*** Failed to finish proof (line 83 of "~/C2A2-Formal/Wright_checks/wr/Wright.thy"):
+*** goal (1 subgoal):
+***  1. knows a c ∧ self_disclosing c ⟶
+***     wrtrue
+***      c
+*** At command "by" (line 83 of "~/C2A2-Formal/Wright_checks/wr/Wright.thy")
+Wr_Probe CANCELLED
+Unfinished session(s): Wr, Wr_Probe
+0:00:06 elapsed time

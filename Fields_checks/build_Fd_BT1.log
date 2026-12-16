@@ -1,0 +1,14 @@
+Running Fd_BT1 ...
+Fd_BT1 FAILED (see also "isabelle build_log -H Error Fd_BT1")
+*** Failed to apply initial proof method (line 44 of "~/C2A2-Formal/Fields_checks/broken/BT1/Fd_BT1.thy"):
+*** goal (1 subgoal):
+***  1. (∀f. FreeFor Whole f) ∧
+***     (∃t s f. FPerson s ∧ ¬ FreeForAt t s f ∧ AgenticForAt t s f) ⟹
+***     (∀f. FreeFor Whole f) ∧
+***     (∀t s f.
+***         ¬ FreeForAt t s f ∧
+***         AgenticForAt t s
+***          f)
+*** At command "by" (line 44 of "~/C2A2-Formal/Fields_checks/broken/BT1/Fd_BT1.thy")
+Unfinished session(s): Fd_BT1
+0:00:05 elapsed time

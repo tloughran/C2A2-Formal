@@ -1,0 +1,16 @@
+Running Ro_B1 ...
+Ro_B1 FAILED (see also "isabelle build_log -H Error Ro_B1")
+*** Failed to apply initial proof method (line 81 of "~/C2A2-Formal/Rohr_checks/broken/B1/Ro_B1.thy"):
+*** using this:
+***     True
+***     recognizes ?a ?x ⟶ ¬ excludes ?a ?x
+*** goal (1 subgoal):
+***  1. awake a ∧ (∀x. bears x ⟶ recognizes a x) ⟶
+***     ¬ excludes a
+***        x
+*** At command "by" (line 81 of "~/C2A2-Formal/Rohr_checks/broken/B1/Ro_B1.thy")
+Unfinished session(s): Ro_B1
+0:00:07 elapsed time
+real 9.69
+user 12.86
+sys 2.76

@@ -1,0 +1,9 @@
+Running Wr_B6 ...
+Wr_B6 FAILED (see also "isabelle build_log -H Error Wr_B6")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 103 of "~/C2A2-Formal/Wright_checks/broken/B6/Wr_B6.thy")
+Unfinished session(s): Wr_B6
+0:00:06 elapsed time
+real 7.99
+user 13.09
+sys 2.45

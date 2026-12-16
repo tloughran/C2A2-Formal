@@ -1,0 +1,23 @@
+session C2A2_Formal = HOL +
+  description "C2A2 v0: machine-checked skeletons of thinkers' first principles (LogiKEy style)"
+  theories
+    Levin
+    Loughran
+    C2A2_Integration
+    MacIntyre
+    C2A2_Integration_MacIntyre
+    Friston
+    C2A2_Integration_Friston
+    Stump
+    C2A2_Integration_Stump
+    Carroll
+    C2A2_Integration_Carroll
+    Hoffman
+    C2A2_Integration_Hoffman
+    Kastrup
+    C2A2_Integration_Kastrup
+    Hoffman_Time
+    Kastrup_Time
+    C2A2_Integration_Kastrup_Time
+    Wolfram
+    C2A2_Integration_Wolfram

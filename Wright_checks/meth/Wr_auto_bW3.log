@@ -1,0 +1,13 @@
+Running Wr_auto_bW3 ...
+Wr_auto_bW3 FAILED (see also "isabelle build_log -H Error Wr_auto_bW3")
+*** Failed to finish proof (line 83 of "~/C2A2-Formal/Wright_checks/meth/auto_bW3/Wr_auto_bW3.thy"):
+*** goal (1 subgoal):
+***  1. ⟦⋀a c. knows a c ⟶ wrtrue c; knows a c; self_disclosing c⟧
+***     ⟹ invested a
+***         c
+*** At command "by" (line 83 of "~/C2A2-Formal/Wright_checks/meth/auto_bW3/Wr_auto_bW3.thy")
+Unfinished session(s): Wr_auto_bW3
+0:00:06 elapsed time
+real 10.10
+user 13.73
+sys 2.55

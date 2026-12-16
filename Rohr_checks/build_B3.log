@@ -1,0 +1,21 @@
+Running Ro_B3 ...
+*** Timeout
+Ro_B3 FAILED (see also "isabelle build_log -H Error Ro_B3")
+*** exception Interrupt_Breakdown raised
+*** Failed to apply initial proof method (line 91 of "~/C2A2-Formal/Rohr_checks/broken/B3/Ro_B3.thy"):
+*** using this:
+***     reordered ?a ⟶ True
+***     disordered ?a ⟶ ordered ?a
+***     reordered ?a ⟶ nondual ?a
+*** goal (1 subgoal):
+***  1. reordered a ⟶
+***     ordered a ∧
+***     disordered a ∧
+***     nondual
+***      a
+*** At command "by" (line 91 of "~/C2A2-Formal/Rohr_checks/broken/B3/Ro_B3.thy")
+Unfinished session(s): Ro_B3
+0:02:03 elapsed time, 0:01:45 cpu time, factor 0.85
+real 125.13
+user 104.72
+sys 16.11

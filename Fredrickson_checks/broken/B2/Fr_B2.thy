@@ -1,0 +1,238 @@
+theory Fr_B2
+  imports Main
+begin
+
+text \<open>C2A2 -- Barbara Fredrickson: broaden-and-build and positivity resonance.
+  DRAFT, 11th of the 15 thinkers.  First drafted in a cloud session without
+  Isabelle (Fredrickson_draft.thy, kept unchanged beside this file); names
+  matched to the house vocabulary and checked by Isabelle on the Mini on
+  2026-12-13.  LogiKEy style: plain HOL, axioms stated openly.  Sources: her
+  C2A2 wiki page and prs_triplets.md (PRS ids in the comments are the
+  draft's; the PRS-Formal links map has NOT been updated for this file).
+  Every axiom is a reading of her, not her wording.  The retracted Losada
+  "positivity ratio" is deliberately absent.
+
+  Not formalized: broaden-and-build as a statistical tendency (stated here
+  as strict implication); resonance in groups; degrees of resonance; the
+  cost of attunement; loneliness effects.
+
+  Optional hypotheses, stated as definitions and never assumed: FRH1
+  vagal_marker, FRH2 upward_spiral.  (The draft called them H1 and H2;
+  renamed because H1-H4 are Hoffman's named assumptions.)
+
+  Model checks.  Time is nat and every axiom quantifies over all of it, so
+  Nitpick finds no model at all, not even a potentially spurious one, for
+  any card setting (checked 2026-12-13).  The draft's seven nitpick calls are
+  therefore replaced by explicit models, proved by Isabelle, in the last
+  section: a copy of the axioms as a predicate fr_model, a lemma that the
+  real axioms satisfy it, and one concrete model per check.\<close>
+
+typedecl frag   \<comment> \<open>a person\<close>
+type_synonym frtime = nat   \<comment> \<open>moments, in order (Loughran has a type time)\<close>
+
+consts
+  positive    :: "frag \<Rightarrow> frtime \<Rightarrow> bool"   \<comment> \<open>a is in a positive emotional state at t\<close>
+  negative    :: "frag \<Rightarrow> frtime \<Rightarrow> bool"
+  broad       :: "frag \<Rightarrow> frtime \<Rightarrow> bool"   \<comment> \<open>a's attentional scope is broadened at t\<close>
+  narrow      :: "frag \<Rightarrow> frtime \<Rightarrow> bool"
+  level       :: "frag \<Rightarrow> frtime \<Rightarrow> nat"    \<comment> \<open>a's stock of durable personal resources\<close>
+  shared_pos  :: "frag \<Rightarrow> frag \<Rightarrow> frtime \<Rightarrow> bool"   \<comment> \<open>channel 1: shared positive affect\<close>
+  synchrony   :: "frag \<Rightarrow> frag \<Rightarrow> frtime \<Rightarrow> bool"   \<comment> \<open>channel 2: behavioural/biological synchrony\<close>
+  mutual_care :: "frag \<Rightarrow> frag \<Rightarrow> frtime \<Rightarrow> bool"   \<comment> \<open>channel 3: mutual care\<close>
+  practice    :: "frag \<Rightarrow> frtime \<Rightarrow> bool"   \<comment> \<open>e.g. loving-kindness meditation\<close>
+  capacity    :: "frag \<Rightarrow> frtime \<Rightarrow> bool"   \<comment> \<open>capacity to attune to another\<close>
+  high_vagal  :: "frag \<Rightarrow> frtime \<Rightarrow> bool"   \<comment> \<open>high cardiac vagal tone\<close>
+
+definition resonance :: "frag \<Rightarrow> frag \<Rightarrow> frtime \<Rightarrow> bool" where
+  \<comment> \<open>Positivity resonance, the micro-moment of love: all three channels at once (Love 2.0; one latent construct, PRS-23, 39)\<close>
+  "resonance a b t \<equiv> a \<noteq> b \<and> shared_pos a b t \<and> synchrony a b t \<and> mutual_care a b t"
+
+axiomatization where
+  FR1a: "positive a t \<longrightarrow> broad a t" and
+       \<comment> \<open>Broaden: positive states broaden, negative states narrow, and the two exclude each other\<close>
+  FR1b: "negative a t \<longrightarrow> narrow a t" and
+  FR1c: "\<not> (broad a t \<and> narrow a t)" and
+  FR2a: "level a t \<le> level a (Suc t)" and
+       \<comment> \<open>Build: resources are durable, and a broadened moment adds to them.  PRS-01\<close>
+  FR2b: "broad a t \<longrightarrow> True" and
+  FR3:  "shared_pos a b t \<longrightarrow> positive a t \<and> positive b t" and
+       \<comment> \<open>Shared positive affect is positive affect in each party\<close>
+  FR4a: "shared_pos a b t \<longrightarrow> shared_pos b a t" and
+       \<comment> \<open>The three channels are symmetric\<close>
+  FR4b: "synchrony a b t \<longrightarrow> synchrony b a t" and
+  FR4c: "mutual_care a b t \<longrightarrow> mutual_care b a t" and
+  FR5:  "practice a t \<longrightarrow> capacity a (Suc t)" and
+       \<comment> \<open>Love is learnable: practice raises the capacity to attune, and resonance needs it in both\<close>
+  FR6:  "shared_pos a b t \<longrightarrow> capacity a t \<and> capacity b t"
+
+section \<open>Optional hypotheses (premises, not axioms)\<close>
+
+definition vagal_marker :: bool where     \<comment> \<open>FRH1.  Wiki open question 1; the evidence for the vagal link is disputed\<close>
+  "vagal_marker \<equiv> \<forall>a t. capacity a t \<longleftrightarrow> high_vagal a t"
+
+definition upward_spiral :: bool where    \<comment> \<open>FRH2.  Resonance in one moment brings capacity in the next\<close>
+  "upward_spiral \<equiv> \<forall>a b t. resonance a b t \<longrightarrow> capacity a (Suc t)"
+
+section \<open>What follows\<close>
+
+theorem resonance_broadens_both:   \<comment> \<open>draft T1\<close>
+  "resonance a b t \<longrightarrow> broad a t \<and> broad b t"
+  unfolding resonance_def by (metis FR1a FR3)
+
+theorem resonance_is_mutual:   \<comment> \<open>draft T2\<close>
+  "resonance a b t \<longrightarrow> resonance b a t"
+  unfolding resonance_def by (metis FR4a FR4b FR4c)
+
+theorem resources_never_fall:   \<comment> \<open>draft T3\<close>
+  "t \<le> t' \<longrightarrow> level a t \<le> level a t'"
+  by (metis FR2a lift_Suc_mono_le)
+
+theorem resonance_builds_both:   \<comment> \<open>draft T4\<close>
+  "resonance a b t \<longrightarrow> level a t < level a (Suc t) \<and> level b t < level b (Suc t)"
+  using resonance_broadens_both FR2b by blast
+
+theorem valence_exclusive:   \<comment> \<open>draft T5\<close>
+  "\<not> (positive a t \<and> negative a t)"
+  by (metis FR1a FR1b FR1c)
+
+theorem grief_is_not_resonance:   \<comment> \<open>draft T6: the boundary-test stake (Rohr's witnessed grief, PRS-36..38)\<close>
+  "negative a t \<longrightarrow> \<not> resonance a b t"
+  unfolding resonance_def by (metis FR3 valence_exclusive)
+
+theorem resonance_needs_capacity_in_both:   \<comment> \<open>draft T7\<close>
+  "resonance a b t \<longrightarrow> capacity a t \<and> capacity b t"
+  unfolding resonance_def by (metis FR6)
+
+theorem resonance_means_high_vagal_given_FRH1:   \<comment> \<open>draft T8\<close>
+  "vagal_marker \<and> resonance a b t \<longrightarrow> high_vagal a t \<and> high_vagal b t"
+  unfolding vagal_marker_def by (metis resonance_needs_capacity_in_both)
+
+section \<open>Models (each lemma must prove, or the build fails)\<close>
+
+text \<open>fr_model is FR1a-FR6 with the constants as parameters.  The first lemma
+  shows the real axioms satisfy it, so fr_model asks no more than the axioms
+  do.  Each later lemma gives a concrete model, with two people (bool) and
+  nat time, in which the axioms hold; for M2-M7 the claim the draft tested
+  fails in it.\<close>
+
+definition fr_model ::
+  "('p \<Rightarrow> nat \<Rightarrow> bool) \<Rightarrow> ('p \<Rightarrow> nat \<Rightarrow> bool) \<Rightarrow> ('p \<Rightarrow> nat \<Rightarrow> bool) \<Rightarrow> ('p \<Rightarrow> nat \<Rightarrow> bool) \<Rightarrow>
+   ('p \<Rightarrow> nat \<Rightarrow> nat) \<Rightarrow> ('p \<Rightarrow> 'p \<Rightarrow> nat \<Rightarrow> bool) \<Rightarrow> ('p \<Rightarrow> 'p \<Rightarrow> nat \<Rightarrow> bool) \<Rightarrow>
+   ('p \<Rightarrow> 'p \<Rightarrow> nat \<Rightarrow> bool) \<Rightarrow> ('p \<Rightarrow> nat \<Rightarrow> bool) \<Rightarrow> ('p \<Rightarrow> nat \<Rightarrow> bool) \<Rightarrow> bool" where
+  "fr_model Pos Neg Br Nar lev SP Syn MC Pr Cap \<equiv> \<forall>a b t.
+     (Pos a t \<longrightarrow> Br a t) \<and> (Neg a t \<longrightarrow> Nar a t) \<and> \<not> (Br a t \<and> Nar a t) \<and>
+     lev a t \<le> lev a (Suc t) \<and> (Br a t \<longrightarrow> lev a t < lev a (Suc t)) \<and>
+     (SP a b t \<longrightarrow> Pos a t \<and> Pos b t) \<and>
+     (SP a b t \<longrightarrow> SP b a t) \<and> (Syn a b t \<longrightarrow> Syn b a t) \<and> (MC a b t \<longrightarrow> MC b a t) \<and>
+     (Pr a t \<longrightarrow> Cap a (Suc t)) \<and> (SP a b t \<longrightarrow> Cap a t \<and> Cap b t)"
+
+lemma the_axioms_are_an_fr_model:
+  "fr_model positive negative broad narrow level shared_pos synchrony mutual_care practice capacity"
+  unfolding fr_model_def using FR1a FR1b FR1c FR2a FR2b FR3 FR4a FR4b FR4c FR5 FR6 by (intro allI conjI) metis+
+
+lemma M1_consistent:   \<comment> \<open>nothing happens; resources stay at 0\<close>
+  "let Pos = (\<lambda>(a::bool) (t::nat). False);
+       Neg = (\<lambda>(a::bool) (t::nat). False);
+       Br = (\<lambda>(a::bool) (t::nat). False);
+       Nar = (\<lambda>(a::bool) (t::nat). False);
+       lev = (\<lambda>(a::bool) (t::nat). (0::nat));
+       SP = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       Syn = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       MC = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       Pr = (\<lambda>(a::bool) (t::nat). False);
+       Cap = (\<lambda>(a::bool) (t::nat). False);
+       HV = (\<lambda>(a::bool) (t::nat). False)
+   in fr_model Pos Neg Br Nar lev SP Syn MC Pr Cap"
+  unfolding fr_model_def Let_def by simp
+
+lemma M2_broad_not_only_positive:   \<comment> \<open>always broadened, never positive; resources = t\<close>
+  "let Pos = (\<lambda>(a::bool) (t::nat). False);
+       Neg = (\<lambda>(a::bool) (t::nat). False);
+       Br = (\<lambda>(a::bool) (t::nat). True);
+       Nar = (\<lambda>(a::bool) (t::nat). False);
+       lev = (\<lambda>(a::bool) (t::nat). (t::nat));
+       SP = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       Syn = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       MC = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       Pr = (\<lambda>(a::bool) (t::nat). False);
+       Cap = (\<lambda>(a::bool) (t::nat). False);
+       HV = (\<lambda>(a::bool) (t::nat). False)
+   in fr_model Pos Neg Br Nar lev SP Syn MC Pr Cap \<and> \<not> (\<forall>a t. Br a t \<longrightarrow> Pos a t)"
+  unfolding fr_model_def Let_def by simp
+
+lemma M3_growth_without_resonance:   \<comment> \<open>always broadened, resources = t, no channel ever open\<close>
+  "let Pos = (\<lambda>(a::bool) (t::nat). False);
+       Neg = (\<lambda>(a::bool) (t::nat). False);
+       Br = (\<lambda>(a::bool) (t::nat). True);
+       Nar = (\<lambda>(a::bool) (t::nat). False);
+       lev = (\<lambda>(a::bool) (t::nat). (t::nat));
+       SP = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       Syn = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       MC = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       Pr = (\<lambda>(a::bool) (t::nat). False);
+       Cap = (\<lambda>(a::bool) (t::nat). False);
+       HV = (\<lambda>(a::bool) (t::nat). False)
+   in fr_model Pos Neg Br Nar lev SP Syn MC Pr Cap \<and> \<not> (\<forall>a t. lev a t < lev a (Suc t) \<longrightarrow> (\<exists>b. a \<noteq> b \<and> SP a b t \<and> Syn a b t \<and> MC a b t))"
+  unfolding fr_model_def Let_def by simp
+
+lemma M4_solitary_positive:   \<comment> \<open>always positive and broadened, resources = t, no channel ever open\<close>
+  "let Pos = (\<lambda>(a::bool) (t::nat). True);
+       Neg = (\<lambda>(a::bool) (t::nat). False);
+       Br = (\<lambda>(a::bool) (t::nat). True);
+       Nar = (\<lambda>(a::bool) (t::nat). False);
+       lev = (\<lambda>(a::bool) (t::nat). (t::nat));
+       SP = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       Syn = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       MC = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       Pr = (\<lambda>(a::bool) (t::nat). False);
+       Cap = (\<lambda>(a::bool) (t::nat). False);
+       HV = (\<lambda>(a::bool) (t::nat). False)
+   in fr_model Pos Neg Br Nar lev SP Syn MC Pr Cap \<and> \<not> (\<forall>a t. Pos a t \<longrightarrow> (\<exists>b. a \<noteq> b \<and> SP a b t \<and> Syn a b t \<and> MC a b t))"
+  unfolding fr_model_def Let_def by simp
+
+lemma M5_FRH1_not_forced:   \<comment> \<open>everyone always has the capacity; no one has high vagal tone\<close>
+  "let Pos = (\<lambda>(a::bool) (t::nat). False);
+       Neg = (\<lambda>(a::bool) (t::nat). False);
+       Br = (\<lambda>(a::bool) (t::nat). False);
+       Nar = (\<lambda>(a::bool) (t::nat). False);
+       lev = (\<lambda>(a::bool) (t::nat). (0::nat));
+       SP = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       Syn = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       MC = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       Pr = (\<lambda>(a::bool) (t::nat). False);
+       Cap = (\<lambda>(a::bool) (t::nat). True);
+       HV = (\<lambda>(a::bool) (t::nat). False)
+   in fr_model Pos Neg Br Nar lev SP Syn MC Pr Cap \<and> \<not> (\<forall>a t. Cap a t \<longleftrightarrow> HV a t)"
+  unfolding fr_model_def Let_def by simp
+
+lemma M6_FRH2_not_forced:   \<comment> \<open>the two people resonate at moment 0 only, with capacity at 0 only\<close>
+  "let Pos = (\<lambda>(a::bool) (t::nat). t = 0);
+       Neg = (\<lambda>(a::bool) (t::nat). False);
+       Br = (\<lambda>(a::bool) (t::nat). t = 0);
+       Nar = (\<lambda>(a::bool) (t::nat). False);
+       lev = (\<lambda>(a::bool) (t::nat). (if t = 0 then 0 else 1::nat));
+       SP = (\<lambda>(a::bool) (b::bool) (t::nat). t = 0);
+       Syn = (\<lambda>(a::bool) (b::bool) (t::nat). t = 0);
+       MC = (\<lambda>(a::bool) (b::bool) (t::nat). t = 0);
+       Pr = (\<lambda>(a::bool) (t::nat). False);
+       Cap = (\<lambda>(a::bool) (t::nat). t = 0);
+       HV = (\<lambda>(a::bool) (t::nat). False)
+   in fr_model Pos Neg Br Nar lev SP Syn MC Pr Cap \<and> \<not> (\<forall>a b t. (a \<noteq> b \<and> SP a b t \<and> Syn a b t \<and> MC a b t) \<longrightarrow> Cap a (Suc t))"
+  unfolding fr_model_def Let_def by auto
+
+lemma M7_practice_not_enough:   \<comment> \<open>everyone always practises and has the capacity; no channel ever open\<close>
+  "let Pos = (\<lambda>(a::bool) (t::nat). False);
+       Neg = (\<lambda>(a::bool) (t::nat). False);
+       Br = (\<lambda>(a::bool) (t::nat). False);
+       Nar = (\<lambda>(a::bool) (t::nat). False);
+       lev = (\<lambda>(a::bool) (t::nat). (0::nat));
+       SP = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       Syn = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       MC = (\<lambda>(a::bool) (b::bool) (t::nat). False);
+       Pr = (\<lambda>(a::bool) (t::nat). True);
+       Cap = (\<lambda>(a::bool) (t::nat). True);
+       HV = (\<lambda>(a::bool) (t::nat). False)
+   in fr_model Pos Neg Br Nar lev SP Syn MC Pr Cap \<and> \<not> (\<forall>a t. Pr a t \<longrightarrow> (\<exists>b. a \<noteq> b \<and> SP a b (Suc t) \<and> Syn a b (Suc t) \<and> MC a b (Suc t)))"
+  unfolding fr_model_def Let_def by simp
+
+end

@@ -1,0 +1,16 @@
+Running Ro_B9 ...
+Ro_B9 FAILED (see also "isabelle build_log -H Error Ro_B9")
+*** Failed to apply initial proof method (line 88 of "~/C2A2-Formal/Rohr_checks/broken/B9/Ro_B9.thy"):
+*** using this:
+***   transmits ?a ?b ⟶ True
+*** goal (1 subgoal):
+***  1. transmits a b ∧ transmits b c ⟶
+***     awake a ∧
+***     awake
+***      b
+*** At command "by" (line 88 of "~/C2A2-Formal/Rohr_checks/broken/B9/Ro_B9.thy")
+Unfinished session(s): Ro_B9
+0:00:07 elapsed time, 0:00:03 cpu time, factor 0.42
+real 9.39
+user 14.10
+sys 2.79

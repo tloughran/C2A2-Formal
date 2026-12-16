@@ -1,0 +1,137 @@
+theory Stump
+  imports Main
+begin
+
+text \<open>C2A2 v0.3 -- Eleonore Stump: love, union and the defeat of suffering.
+  DRAFT by Claude, 2026-12-09/10.  LogiKEy style: plain HOL, axioms stated
+  openly, nitpick for consistency and for countermodels.  Sources: the C2A2
+  vault's Stump tradition wiki (PRS-05, PRS-18, PRS-34 to PRS-36) and the
+  account of love and union in "Wandering in Darkness" (2010) and "Aquinas"
+  (2003), which I have not re-read for this draft.  Every axiom is my reading
+  of Stump, not her wording, and none has been checked with her.
+
+  Scope.  Only the love-union-suffering core.  NOT formalized: hylomorphism,
+  final causality in biology, tradition vitality, forgiveness, eternity.
+
+  Tom's rulings, 2026-12-10.  (1) ST2 takes the sharper form: nobody can be
+  close to a person divided against herself.  (2) Her DEFENSE of divine
+  permission of suffering is a named hypothesis, not an axiom.  (3) The theory
+  is DATED: love, closeness, knowledge and wholeheartedness are each as of a
+  time, so that a person can be divided at one time and whole at a later one,
+  "in response to an invitation to receive love".  Sufferings are not dated.\<close>
+
+typedecl sp      \<comment> \<open>persons, divine and human\<close>
+typedecl ill     \<comment> \<open>particular sufferings\<close>
+typedecl stime   \<comment> \<open>times in a life, ordered by sle\<close>
+
+consts
+  God           :: "sp"
+  sle           :: "stime \<Rightarrow> stime \<Rightarrow> bool"       \<comment> \<open>sle s r: r is s itself, or later\<close>
+  wills_good    :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> bool"    \<comment> \<open>at s, a desires the good of b\<close>
+  desires_union :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> bool"    \<comment> \<open>at s, a desires union with b\<close>
+  close         :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> bool"    \<comment> \<open>at s, a is close to b: shares what matters, is present to b\<close>
+  knows2        :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> bool"    \<comment> \<open>at s, a knows b second-personally, as a "you"\<close>
+  integrated    :: "stime \<Rightarrow> sp \<Rightarrow> bool"          \<comment> \<open>at s, a is wholehearted: not divided against itself in will\<close>
+  suffers       :: "sp \<Rightarrow> ill \<Rightarrow> bool"   \<comment> \<open>p undergoes x\<close>
+  serves_union  :: "sp \<Rightarrow> ill \<Rightarrow> bool"   \<comment> \<open>x is, in p's circumstances, a means toward p's OWN union with God\<close>
+  heart         :: "sp \<Rightarrow> ill \<Rightarrow> bool"   \<comment> \<open>x costs p a desire of the heart\<close>
+  mournable     :: "sp \<Rightarrow> ill \<Rightarrow> bool"   \<comment> \<open>p's mourning over x is fitting\<close>
+
+definition loves :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> bool" where
+  \<comment> \<open>Aquinas's two desires: for the good of the beloved, and for union with the beloved\<close>
+  "loves s a b \<equiv> wills_good s a b \<and> desires_union s a b"
+
+definition united :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> bool" where
+  "united s a b \<equiv> close s a b \<and> close s b a"
+
+definition flourishes :: "stime \<Rightarrow> sp \<Rightarrow> bool" where
+  "flourishes s p \<equiv> united s p God"
+
+axiomatization where
+  SO1: "sle s s" and
+  SO2: "sle s r \<and> sle r w \<longrightarrow> sle s w" and
+  ST1: "close s a b \<longrightarrow> knows2 s a b" and
+       \<comment> \<open>No closeness without second-personal knowledge.\<close>
+  ST2: "close s a b \<longrightarrow> integrated s b" and
+       \<comment> \<open>Nobody can be close to a person divided against herself.\<close>
+  ST3: "loves s God p" and
+       \<comment> \<open>God loves every person at every time: the standing invitation.\<close>
+  ST4: "united s p God \<longrightarrow> desires_union s p God" and
+       \<comment> \<open>Union with God is not imposed: it needs the person's own desire for it.\<close>
+  ST6: "suffers p x \<and> heart p x \<longrightarrow> mournable p x"
+       \<comment> \<open>The problem of mourning: what costs a desire of the heart is fitly mourned.\<close>
+
+section \<open>Consistency (nitpick must find a model, or the build fails)\<close>
+
+lemma True nitpick[satisfy, user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "\<exists>s p. p \<noteq> God \<and> flourishes s p"
+  nitpick[satisfy, user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "\<exists>s p. p \<noteq> God \<and> \<not> flourishes s p"
+  nitpick[satisfy, user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "\<exists>s r p. sle s r \<and> p \<noteq> God \<and> \<not> integrated s p \<and> loves s God p \<and> flourishes r p"
+  \<comment> \<open>integration in response to an invitation is possible: divided and loved at one time, whole and united at a later one\<close>
+  nitpick[satisfy, user_axioms, card sp = 2, card ill = 1, card stime = 2, expect = genuine] oops
+
+section \<open>What follows\<close>
+
+theorem God_seeks_union_with_all: "wills_good s God p \<and> desires_union s God p"
+  using ST3 unfolding loves_def by blast
+
+theorem what_flourishing_takes:
+  "flourishes s p \<longrightarrow> integrated s p \<and> desires_union s p God \<and> knows2 s p God \<and> knows2 s God p"
+  unfolding flourishes_def using ST1 ST2 ST4 unfolding united_def by blast
+
+theorem union_needs_both_whole: "united s a b \<longrightarrow> integrated s a \<and> integrated s b"
+  unfolding united_def using ST2 by blast
+
+theorem not_even_God_is_close_to_the_divided:
+  "\<not> integrated s p \<longrightarrow> \<not> close s God p \<and> loves s God p"
+  using ST2 ST3 by blast
+
+theorem divided_cannot_flourish: "\<not> integrated s p \<longrightarrow> \<not> flourishes s p"
+  unfolding flourishes_def united_def using ST2 by blast
+
+theorem unwilling_not_united: "\<not> desires_union s p God \<longrightarrow> \<not> flourishes s p"
+  unfolding flourishes_def using ST4 by blast
+
+section \<open>The defense, as a hypothesis (Tom, 2026-12-10)\<close>
+
+text \<open>The defense: every suffering serves the sufferer's own union with God.
+  Stump claims that this is possible, not that it is so.  The first check shows
+  it possible alongside real suffering; the second shows the other axioms do
+  not deliver it.\<close>
+
+lemma "(\<exists>p x. suffers p x) \<and> (\<forall>p x. suffers p x \<longrightarrow> serves_union p x)"   \<comment> \<open>universal redemptive suffering is possible\<close>
+  nitpick[satisfy, user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "suffers p x \<longrightarrow> serves_union p x"   \<comment> \<open>... and is not a consequence of the rest\<close>
+  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+
+theorem defeat_leaves_mourning:
+  \<comment> \<open>IF the defense holds, a suffering serves the sufferer's union and is still fitly mourned\<close>
+  "(\<forall>q y. suffers q y \<longrightarrow> serves_union q y) \<longrightarrow>
+     (suffers p x \<and> heart p x \<longrightarrow> serves_union p x \<and> mournable p x)"
+  using ST6 by blast
+
+section \<open>What does NOT follow (nitpick must find a countermodel)\<close>
+
+lemma "flourishes s p"   \<comment> \<open>universal salvation is not derivable\<close>
+  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "loves s a b \<longrightarrow> united s a b"   \<comment> \<open>love can go unanswered\<close>
+  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "serves_union p x \<longrightarrow> flourishes s p"   \<comment> \<open>a suffering that serves union does not guarantee it\<close>
+  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "serves_union p x \<longrightarrow> \<not> mournable p x"   \<comment> \<open>defeat does not cancel mourning\<close>
+  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "knows2 s a b \<longrightarrow> close s a b"   \<comment> \<open>knowing someone is not yet being close to them\<close>
+  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "integrated s p \<longrightarrow> flourishes s p"   \<comment> \<open>wholeheartedness alone is not union\<close>
+  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "integrated s p \<and> sle s r \<longrightarrow> integrated r p"   \<comment> \<open>wholeheartedness can be lost\<close>
+  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 2, expect = genuine] oops
+
+section \<open>Left open (satisfiable, and refutable above)\<close>
+
+lemma "(\<exists>p. p \<noteq> God) \<and> (\<forall>s p. flourishes s p)"
+  nitpick[satisfy, user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
+
+end

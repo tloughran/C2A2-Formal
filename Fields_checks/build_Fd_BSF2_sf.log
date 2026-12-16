@@ -1,0 +1,22 @@
+Running Fd_BSF2 ...
+Fd_BSF2 FAILED (see also "isabelle build_log -H Error Fd_BSF2")
+*** Failed to apply initial proof method (line 59 of "~/C2A2-Formal/Fields_checks/broken/BSF2/Fd_BSF2.thy"):
+*** using this:
+***   pursues ?a ?g ⟶ persists (fs ?a) ∧ active (fs ?a)
+*** goal (1 subgoal):
+***  1. ⟦∀s. (∃e. WeaklyCoupled s e) ∧ ManyDOF s ⟶ persists (ff s);
+***      ∀a. ff (la a) = fs a; pursues a g⟧
+***     ⟹ ManyDOF (la a) ∧
+***        (∃e. WeaklyCoupled (la a)
+***              e)
+*** At command "by" (line 59 of "~/C2A2-Formal/Fields_checks/broken/BSF2/Fd_BSF2.thy")
+*** Failed to apply initial proof method (line 54 of "~/C2A2-Formal/Fields_checks/broken/BSF2/Fd_BSF2.thy"):
+*** goal (1 subgoal):
+***  1. ⟦∀s. (∃e. WeaklyCoupled s e) ∧ ManyDOF s ⟶ persists (ff s);
+***      persists (ff s)⟧
+***     ⟹ ManyDOF s ∧
+***        (∃e. WeaklyCoupled s
+***              e)
+*** At command "by" (line 54 of "~/C2A2-Formal/Fields_checks/broken/BSF2/Fd_BSF2.thy")
+Unfinished session(s): Fd_BSF2
+0:00:08 elapsed time, 0:00:06 cpu time, factor 0.79

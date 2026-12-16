@@ -1,0 +1,23 @@
+Running Fr_B2 ...
+*** Timeout
+Fr_B2 FAILED (see also "isabelle build_log -H Error Fr_B2")
+*** exception Interrupt_Breakdown raised
+*** Failed to finish proof (line 131 of "~/C2A2-Formal/Fredrickson_checks/broken/B2/Fr_B2.thy"):
+*** goal (1 subgoal):
+***  1. ⋀a b t.
+***        ⟦⋀a t. positive a t ⟶ broad a t; ⋀a t. negative a t ⟶ narrow a t;
+***         ⋀a t. ¬ (broad a t ∧ narrow a t); ⋀a t. level a t ≤ level a (Suc t);
+***         ⋀a t. broad a t ⟶ True;
+***         ⋀a b t. shared_pos a b t ⟶ positive a t ∧ positive b t;
+***         ⋀a b t. shared_pos a b t ⟶ shared_pos b a t;
+***         ⋀a b t. synchrony a b t ⟶ synchrony b a t;
+***         ⋀a b t. mutual_care a b t ⟶ mutual_care b a t;
+***         ⋀a t. practice a t ⟶ capacity a (Suc t);
+***         ⋀a b t. shared_pos a b t ⟶ capacity a t ∧ capacity b t⟧
+***        ⟹ broad a t ⟶
+***           level a t
+***           < level a
+***              (Suc t)
+*** At command "by" (line 131 of "~/C2A2-Formal/Fredrickson_checks/broken/B2/Fr_B2.thy")
+Unfinished session(s): Fr_B2
+0:02:04 elapsed time, 0:01:52 cpu time, factor 0.90

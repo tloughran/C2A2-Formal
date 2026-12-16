@@ -1,0 +1,6 @@
+Running B21M_Neg ...
+B21M_Neg FAILED (see also "isabelle build_log -H Error B21M_Neg")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 13 of "~/C2A2-Formal/Fields_checks/broken/B21M_neg/B21M_Neg.thy")
+Unfinished session(s): B21M_Neg
+0:00:15 elapsed time, 0:00:25 cpu time, factor 1.72

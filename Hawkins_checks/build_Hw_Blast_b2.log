@@ -1,0 +1,32 @@
+Running Hw_Blast_b2 ...
+Hw_Blast_b2 FAILED (see also "isabelle build_log -H Error Hw_Blast_b2")
+*** Failed to apply initial proof method (line 97 of "~/C2A2-Formal/Hawkins_checks/probe_blast/b2/Hw_Blast_b2.thy"):
+*** using this:
+***     models ?c ?x ⟶ True
+***     component ?p ?x ∧ models ?c ?x ⟶ (∃c'. models c' ?p)
+*** goal (1 subgoal):
+***  1. component p x ∧ models c x ⟶
+***     (∃c' r.
+***         anchored c' p
+***          r)
+*** At command "by" (line 97 of "~/C2A2-Formal/Hawkins_checks/probe_blast/b2/Hw_Blast_b2.thy")
+*** Failed to apply initial proof method (line 90 of "~/C2A2-Formal/Hawkins_checks/probe_blast/b2/Hw_Blast_b2.thy"):
+*** goal (1 subgoal):
+***  1. hwunderstands s x ⟶
+***     (∃c r. hwpart c s ∧
+***            anchored c x
+***             r)
+*** At command "by" (line 90 of "~/C2A2-Formal/Hawkins_checks/probe_blast/b2/Hw_Blast_b2.thy")
+*** Failed to apply initial proof method (line 80 of "~/C2A2-Formal/Hawkins_checks/probe_blast/b2/Hw_Blast_b2.thy"):
+*** goal (1 subgoal):
+***  1. (∃c. hwpart c s ∧ hwactive c) ∧
+***     (∀c. hwpart c s ∧ hwactive c ⟶ hwcandidate c x) ⟶
+***     (∃c r. hwpart c s ∧
+***            anchored c x
+***             r)
+*** At command "by" (line 80 of "~/C2A2-Formal/Hawkins_checks/probe_blast/b2/Hw_Blast_b2.thy")
+Unfinished session(s): Hw_Blast_b2
+0:00:05 elapsed time
+real 6.82
+user 12.84
+sys 1.67

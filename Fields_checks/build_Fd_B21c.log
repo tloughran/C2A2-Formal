@@ -1,0 +1,19 @@
+Running Fd_B21c ...
+Fd_B21c FAILED (see also "isabelle build_log -H Error Fd_B21c")
+*** Failed to apply initial proof method (line 37 of "~/C2A2-Formal/Fields_checks/broken/B21c/Fd_B21c.thy"):
+*** using this:
+***     FPerson (pf ?p)
+***     ¬ free_for ?t ?p ?f ⟹ ¬ FreeForAt (tf ?t) (pf ?p) (lf ?f)
+***     agentic_for ?t ?p ?f ⟹ True
+*** goal (1 subgoal):
+***  1. ⟦(∀f. free_at_once f) ∧ (∃t p f. ¬ free_for t p f ∧ agentic_for t p f);
+***      ∀f. FreeFor Whole f⟧
+***     ⟹ (∀f. FreeFor Whole f) ∧
+***        (∃t s f.
+***            FPerson s ∧
+***            ¬ FreeForAt t s f ∧
+***            AgenticForAt t s
+***             f)
+*** At command "by" (line 37 of "~/C2A2-Formal/Fields_checks/broken/B21c/Fd_B21c.thy")
+Unfinished session(s): Fd_B21c
+0:00:15 elapsed time, 0:00:13 cpu time, factor 0.88

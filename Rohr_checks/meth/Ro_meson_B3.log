@@ -1,0 +1,27 @@
+Running Ro_meson_B3 ...
+Ro_meson_B3 FAILED (see also "isabelle build_log -H Error Ro_meson_B3")
+*** Failed to finish proof (line 91 of "~/C2A2-Formal/Rohr_checks/meth/meson_B3/Ro_meson_B3.thy"):
+*** goal (2 subgoals):
+***  1. ⟦⋀a. reordered a ⟶ True; ⋀a. disordered a ⟶ ordered a;
+***      ⋀a. reordered a ⟶ nondual a; reordered a⟧
+***     ⟹ ordered a
+***  2. ⟦⋀a. reordered a ⟶ True; ⋀a. disordered a ⟶ ordered a;
+***      ⋀a. reordered a ⟶ nondual a; reordered a⟧
+***     ⟹ disordered
+***         a
+*** At command "by" (line 91 of "~/C2A2-Formal/Rohr_checks/meth/meson_B3/Ro_meson_B3.thy")
+*** Failed to finish proof (line 95 of "~/C2A2-Formal/Rohr_checks/meth/meson_B3/Ro_meson_B3.thy"):
+*** goal (2 subgoals):
+***  1. ⟦⋀a. reordered a ⟶ True; ⋀a. disordered a ⟶ ordered a;
+***      ⋀a. reordered a ⟶ nondual a; ∀a. awake a ⟶ reordered a; awake a⟧
+***     ⟹ ordered a
+***  2. ⟦⋀a. reordered a ⟶ True; ⋀a. disordered a ⟶ ordered a;
+***      ⋀a. reordered a ⟶ nondual a; ∀a. awake a ⟶ reordered a; awake a⟧
+***     ⟹ disordered
+***         a
+*** At command "by" (line 95 of "~/C2A2-Formal/Rohr_checks/meth/meson_B3/Ro_meson_B3.thy")
+Unfinished session(s): Ro_meson_B3
+0:00:07 elapsed time
+real 9.06
+user 12.96
+sys 3.02

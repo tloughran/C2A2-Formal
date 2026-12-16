@@ -1,0 +1,21 @@
+Running BFR ...
+BFR FAILED (see also "isabelle build_log -H Error BFR")
+*** Failed to finish proof (line 80 of "~/C2A2-Formal/second_pass/build/bfr/Fredrickson.thy"):
+*** goal (1 subgoal):
+***  1. ∀a b t.
+***        (positive a t ⟶ broad a t) ∧
+***        (negative a t ⟶ narrow a t) ∧
+***        level a t ≤ level a (Suc t) ∧
+***        (broad a t ⟶ level a t < level a (Suc t)) ∧
+***        (shared_pos a b t ⟶ positive a t ∧ positive b t) ∧
+***        (shared_pos a b t ⟶ shared_pos b a t) ∧
+***        (synchrony a b t ⟶ synchrony b a t) ∧
+***        (mutual_care a b t ⟶ mutual_care b a t) ∧
+***        (practice a t ⟶ capacity a (Suc t)) ∧
+***        (shared_pos a b t ⟶ capacity a t ∧ capacity b t) ⟹
+***     broad a t ⟶
+***     ¬ narrow a
+***        t
+*** At command "by" (line 80 of "~/C2A2-Formal/second_pass/build/bfr/Fredrickson.thy")
+Unfinished session(s): BFR
+0:00:05 elapsed time

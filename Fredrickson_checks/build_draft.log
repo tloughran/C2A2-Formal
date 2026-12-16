@@ -1,0 +1,35 @@
+Started at Sun Dec 13 21:05:19 GMT-5 2026 (polyml-5.9.2_arm64_32-darwin on physmini02)
+ISABELLE_TOOL_JAVA_OPTIONS="-Djava.awt.headless=true -Xms512m -Xmx4g -Xss16m"
+ISABELLE_BUILD_OPTIONS=""
+
+ML_PLATFORM="arm64_32-darwin"
+ML_HOME="/Applications/Isabelle2026.app/Contents/Resources/contrib/polyml-5.9.2-6/arm64_32-darwin"
+ML_SYSTEM="polyml-5.9.2"
+ML_OPTIONS="--minheap 500 --enablegcsharing"
+
+Session Pure/Pure
+Session Misc/Tools
+Session HOL/HOL (main)
+Session Unsorted/Fr_Draft
+Running Fr_Draft ...
+Fr_Draft: theory Fr_Draft.Fredrickson_draft
+Fr_Draft: theory Fr_Draft.Fredrickson_draft 100% (10.597s cumulated time)
+Fr_Draft FAILED (see also "isabelle build_log -H Error Fr_Draft")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 117 of "~/C2A2-Formal/Fredrickson_checks/draft/Fredrickson_draft.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 148 of "~/C2A2-Formal/Fredrickson_checks/draft/Fredrickson_draft.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 138 of "~/C2A2-Formal/Fredrickson_checks/draft/Fredrickson_draft.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 143 of "~/C2A2-Formal/Fredrickson_checks/draft/Fredrickson_draft.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 128 of "~/C2A2-Formal/Fredrickson_checks/draft/Fredrickson_draft.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 133 of "~/C2A2-Formal/Fredrickson_checks/draft/Fredrickson_draft.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 122 of "~/C2A2-Formal/Fredrickson_checks/draft/Fredrickson_draft.thy")
+Unfinished session(s): Fr_Draft
+
+Finished at Sun Dec 13 21:05:26 GMT-5 2026
+0:00:07 elapsed time

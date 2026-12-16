@@ -1,0 +1,26 @@
+(* Scratch sessions for the Fredrickson check, 2026-12-13.  Not a ROOT: copy to ROOT
+   here, build with  isabelle build -d .. -d . <session>, then delete ROOT. *)
+session Fr_Draft in "draft" = HOL + theories Fredrickson_draft
+session Fr_Probe in "probe" = HOL + theories Fr_Probe Fr_Probe2
+session Fr in "fr" = HOL + options [timeout = 300] theories Fredrickson
+session McG in "mcg" = HOL + theories McGilchrist
+session Fr_Joint in "joint" = C2A2_Formal + sessions McG Fr theories Fr_Joint
+session Fr_Joint_Draft in "joint_draft" = C2A2_Formal + sessions Fr_Draft theories Fr_Joint_Draft
+session Fr_B1 in "broken/B1" = HOL + options [timeout = 120] theories Fr_B1
+session Fr_B2 in "broken/B2" = HOL + options [timeout = 120] theories Fr_B2
+session Fr_B2b in "broken/B2b" = HOL + options [timeout = 120] theories Fr_B2b
+session Fr_B3 in "broken/B3" = HOL + options [timeout = 120] theories Fr_B3
+session Fr_B4 in "broken/B4" = HOL + options [timeout = 120] theories Fr_B4
+session Fr_B5 in "broken/B5" = HOL + options [timeout = 120] theories Fr_B5
+session Fr_B6 in "broken/B6" = HOL + options [timeout = 120] theories Fr_B6
+session Fr_S1 in "broken1/S1" = HOL + options [timeout = 120] theories Fr_S1
+session Fr_S2 in "broken1/S2" = HOL + options [timeout = 120] theories Fr_S2
+session Fr_S3 in "broken1/S3" = HOL + options [timeout = 120] theories Fr_S3
+session Fr_S4 in "broken1/S4" = HOL + options [timeout = 120] theories Fr_S4
+session Fr_S5a in "broken1/S5a" = HOL + options [timeout = 120] theories Fr_S5a
+session Fr_S5b in "broken1/S5b" = HOL + options [timeout = 120] theories Fr_S5b
+session Fr_S5c in "broken1/S5c" = HOL + options [timeout = 120] theories Fr_S5c
+session Fr_S6 in "broken1/S6" = HOL + options [timeout = 120] theories Fr_S6
+session Fr1 in "single" = HOL + theories Fredrickson
+session Fr_Joint1 in "joint1" = C2A2_Formal + sessions McG Fr1 theories Fr_Joint1
+session Fr_S5a_M7 in "probe/S5a_M7" = HOL + theories Fr_S5a_M7

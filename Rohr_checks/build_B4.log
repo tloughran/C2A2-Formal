@@ -1,0 +1,18 @@
+Running Ro_B4 ...
+Ro_B4 FAILED (see also "isabelle build_log -H Error Ro_B4")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 106 of "~/C2A2-Formal/Rohr_checks/broken/B4/Ro_B4.thy")
+*** Failed to apply initial proof method (line 81 of "~/C2A2-Formal/Rohr_checks/broken/B4/Ro_B4.thy"):
+*** using this:
+***     bears ?x
+***     recognizes ?a ?x ⟶ ¬ excludes ?a ?x
+*** goal (1 subgoal):
+***  1. awake a ⟶
+***     ¬ excludes a
+***        x
+*** At command "by" (line 81 of "~/C2A2-Formal/Rohr_checks/broken/B4/Ro_B4.thy")
+Unfinished session(s): Ro_B4
+0:00:08 elapsed time
+real 10.43
+user 13.70
+sys 3.13

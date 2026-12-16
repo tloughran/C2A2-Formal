@@ -1,0 +1,32 @@
+Started at Sun Dec 13 23:57:16 GMT-5 2026 (polyml-5.9.2_arm64_32-darwin on physmini02)
+ISABELLE_TOOL_JAVA_OPTIONS="-Djava.awt.headless=true -Xms512m -Xmx4g -Xss16m"
+ISABELLE_BUILD_OPTIONS=""
+
+ML_PLATFORM="arm64_32-darwin"
+ML_HOME="/Applications/Isabelle2026.app/Contents/Resources/contrib/polyml-5.9.2-6/arm64_32-darwin"
+ML_SYSTEM="polyml-5.9.2"
+ML_OPTIONS="--minheap 500 --enablegcsharing"
+
+Session Pure/Pure
+Session Misc/Tools
+Session HOL/HOL (main)
+Session Unsorted/C2A2_Formal
+Session Unsorted/Fr
+Session Unsorted/Hw
+Session Unsorted/McG
+Session Unsorted/Hw_Joint
+Running Hw_Joint ...
+Hw_Joint: theory Hw.Hawkins
+Hw_Joint: theory McG.McGilchrist
+Hw_Joint: theory Fr.Fredrickson
+Hw_Joint: theory Hw_Joint.Hw_Joint
+Hw_Joint: theory Fr.Fredrickson 100% (1.612s cumulated time)
+Hw_Joint: theory Hw.Hawkins 100% (6.749s cumulated time)
+Timing Hw_Joint (8 threads, 2.858s elapsed time, 3.642s cpu time, 0.328s GC time, factor 1.27)
+Finished Hw_Joint (0:00:04 elapsed time, 0:00:04 cpu time, factor 1.07)
+
+Finished at Sun Dec 13 23:57:24 GMT-5 2026
+0:00:07 elapsed time, 0:00:04 cpu time, factor 0.58
+real 9.42
+user 21.29
+sys 3.64

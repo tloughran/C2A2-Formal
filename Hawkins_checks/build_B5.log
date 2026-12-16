@@ -1,0 +1,16 @@
+Running Hw_B5 ...
+Hw_B5 FAILED (see also "isabelle build_log -H Error Hw_B5")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 76 of "~/C2A2-Formal/Hawkins_checks/broken/B5/Hw_B5.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 103 of "~/C2A2-Formal/Hawkins_checks/broken/B5/Hw_B5.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 111 of "~/C2A2-Formal/Hawkins_checks/broken/B5/Hw_B5.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 105 of "~/C2A2-Formal/Hawkins_checks/broken/B5/Hw_B5.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 109 of "~/C2A2-Formal/Hawkins_checks/broken/B5/Hw_B5.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 107 of "~/C2A2-Formal/Hawkins_checks/broken/B5/Hw_B5.thy")
+Unfinished session(s): Hw_B5
+0:00:05 elapsed time

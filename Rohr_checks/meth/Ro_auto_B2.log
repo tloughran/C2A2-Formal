@@ -1,0 +1,12 @@
+Running Ro_auto_B2 ...
+Ro_auto_B2 FAILED (see also "isabelle build_log -H Error Ro_auto_B2")
+*** Failed to finish proof (line 81 of "~/C2A2-Formal/Rohr_checks/meth/auto_B2/Ro_auto_B2.thy"):
+*** goal (1 subgoal):
+***  1. ⟦⋀x. bears x; awake a; All (recognizes a); excludes a x⟧
+***     ⟹ False
+*** At command "by" (line 81 of "~/C2A2-Formal/Rohr_checks/meth/auto_B2/Ro_auto_B2.thy")
+Unfinished session(s): Ro_auto_B2
+0:00:05 elapsed time
+real 6.95
+user 12.07
+sys 1.91

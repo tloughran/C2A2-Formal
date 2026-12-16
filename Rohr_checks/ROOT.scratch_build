@@ -1,0 +1,12 @@
+session Ro in "ro" = HOL + options [timeout = 300] theories Rohr
+session McG in "mcg" = HOL + theories McGilchrist
+session Fr in "fr" = HOL + options [timeout = 300] theories Fredrickson
+session Hw in "hw" = HOL + theories Hawkins
+session Ro_Joint in "joint" = C2A2_Formal + sessions McG Fr Hw Ro theories Ro_Joint
+session Ro_B1 in "broken/B1" = HOL + options [timeout = 120] theories Ro_B1
+session Ro_B2 in "broken/B2" = HOL + options [timeout = 120] theories Ro_B2
+session Ro_B3 in "broken/B3" = HOL + options [timeout = 120] theories Ro_B3
+session Ro_B4 in "broken/B4" = HOL + options [timeout = 120] theories Ro_B4
+session Ro_B5 in "broken/B5" = HOL + options [timeout = 120] theories Ro_B5
+session Ro_B6 in "broken/B6" = HOL + options [timeout = 120] theories Ro_B6
+session Ro_B7 in "broken/B7" = HOL + options [timeout = 120] theories Ro_B7

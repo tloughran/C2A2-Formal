@@ -1,0 +1,23 @@
+Running Wr_B5 ...
+Wr_B5 FAILED (see also "isabelle build_log -H Error Wr_B5")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 111 of "~/C2A2-Formal/Wright_checks/broken/B5/Wr_B5.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 75 of "~/C2A2-Formal/Wright_checks/broken/B5/Wr_B5.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 103 of "~/C2A2-Formal/Wright_checks/broken/B5/Wr_B5.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 105 of "~/C2A2-Formal/Wright_checks/broken/B5/Wr_B5.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 109 of "~/C2A2-Formal/Wright_checks/broken/B5/Wr_B5.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 107 of "~/C2A2-Formal/Wright_checks/broken/B5/Wr_B5.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 101 of "~/C2A2-Formal/Wright_checks/broken/B5/Wr_B5.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 99 of "~/C2A2-Formal/Wright_checks/broken/B5/Wr_B5.thy")
+Unfinished session(s): Wr_B5
+0:00:06 elapsed time
+real 8.99
+user 13.86
+sys 2.52

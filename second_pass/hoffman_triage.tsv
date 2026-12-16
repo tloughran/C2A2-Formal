@@ -1,0 +1,36 @@
+prs	class	props	note
+PRS-05	O	-	Application (AI). Substrate-independent criterion from perception-decision-action loops; that decomposition is withdrawn by PRS-29, and HO4 already leaves open what counts as an agent.
+PRS-06	O	-	Application (ethics). Grades agency 'to some degree'; cagent is yes-or-no (noted in md), but the claim itself is moral status, out of scope.
+PRS-09	O	-	Metric (lambda-2 eigenvalue), a number over Markov kernels; kernels are not formalized (header).
+PRS-10	X	-	Header 'NOT formalized': 'trace blankets subsume Markov blankets (that belongs to a later integration with Friston)'; Q2 parked until papers read (RULINGS_LEDGER s.7).
+PRS-11	X	-	Header 'NOT formalized': the derivation of quantum theory. Its interpretive half (observer-dependence lives in the interface) bears on open A6, noted in md.
+PRS-12	X	-	Header 'NOT formalized': the Markov kernels, and the derivation of quantum theory or of the amplituhedron.
+PRS-19	O	-	Institutions (TRACE Institute).
+PRS-20	O	-	Program describing itself (canonical voice, co-authorship).
+PRS-23	Q	HO3	Hoffman's Law: a TOE must start from a theory of mind. Its ontology is HO3 with spacetime_is_not_fundamental; it adds a methodological gate over theories that the file has no vocabulary for (no type of theories). Extends, does not restate.
+PRS-26	O	-	Application (altered states) and research extension; nearest formal item is retuned (Hoffman_Time), which describes, not predicts.
+PRS-28	X	-	Header 'NOT formalized': the eight conjectures.
+PRS-29	X	-	Header 'NOT formalized': the Markov kernels. cagent is primitive, so withdrawing the perception/decision/action split changes no axiom; see md on the word 'perceptual'.
+PRS-31	X	-	Header excludes the trace-blanket/FEP relation (later Friston integration); this extends CROSS-032 to surprise minimization. Q2 parked (RULINGS_LEDGER s.7).
+PRS-32	O	-	Method (formalism as question-triage; no contemplative data).
+PRS-33	O	-	Application (AI architecture). Its diagnosis, the brain is an interface representation, is already spacetime_is_not_fundamental.
+PRS-35	O	-	Formal result linking trace logic to Lebesgue logic (motivation and lineage); kernel-level mathematics, not a principle.
+PRS-38	O	-	Method (study design for DMT report data); predictions announced, not specified.
+PRS-39	O	-	Institutions (collaboration program).
+PRS-40	O	-	Application (UAP). The reframing is spacetime_is_not_fundamental and HO1 applied; nothing new in principle.
+PRS-44	O	-	Reception (public framing of the psychedelics work).
+PRS-45	O	-	Formal result (Lebesgue logic, Bayes as meet); the theory has no probabilities (header Limitation).
+PRS-47	X	-	Header excludes interface theory vs active inference (later Friston integration); Q2 parked (RULINGS_LEDGER s.7). The triplet itself leaves exact vs structural open.
+PRS-49	O	-	Program describing its falsification surface (working systems).
+PRS-50	O	-	Institutions (outreach).
+PRS-51	O	-	Reception (public metaphors).
+PRS-52	O	-	Application (AI architecture); placeholder, episode not watched.
+PRS-54	O	-	Formal result (trace complexity, visible vs hidden cost); kernel-level. Flags a Wolfram bounded-observer link (W2 territory) but adds no principle.
+PRS-55	Q	no	Row 'no universal trace order': 'globally non-Boolean' agrees with the check; 'locally Boolean' (traces below an agent form a Boolean algebra, Thm 7.5) is structure the preorder HO8a/HO8b does not state. A theorem of his math, not a principle.
+PRS-56	O	-	Formal result (separation from HMMs/MDPs); comparison of formalisms.
+PRS-57	O	-	History/lineage (Eleusis framing), institutional.
+PRS-59	O	-	Speculative one-sentence abstract question (selection derived from agent dynamics); see md on HO5's primitive 'shaped'.
+PRS-61	O	-	History/lineage (Plato, Plotinus, Leibniz).
+PRS-64	X	-	Header 'NOT formalized': the eight conjectures (Minkowski space from Markov chains) and the Markov kernels.
+PRS-65	O	-	Application (AI). 'Zero surprise' glosses the trace relation already behind HO8.
+PRS-67	X	-	Header 'NOT formalized': the eight conjectures (here as the falsification condition, with a 2027-28 check date).

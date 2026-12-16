@@ -1,0 +1,21 @@
+Started at Mon Dec 14 00:47:25 GMT-5 2026 (polyml-5.9.2_arm64_32-darwin on physmini02)
+ISABELLE_TOOL_JAVA_OPTIONS="-Djava.awt.headless=true -Xms512m -Xmx4g -Xss16m"
+ISABELLE_BUILD_OPTIONS=""
+
+ML_PLATFORM="arm64_32-darwin"
+ML_HOME="/Applications/Isabelle2026.app/Contents/Resources/contrib/polyml-5.9.2-6/arm64_32-darwin"
+ML_SYSTEM="polyml-5.9.2"
+ML_OPTIONS="--minheap 500 --enablegcsharing"
+
+Session Pure/Pure
+Session Misc/Tools
+Session HOL/HOL (main)
+Session Unsorted/Ah_Draft
+Running Ah_Draft ...
+Ah_Draft: theory Ah_Draft.ArkaniHamed_draft
+Timing Ah_Draft (8 threads, 3.550s elapsed time, 1.556s cpu time, 0.261s GC time, factor 0.44)
+Finished Ah_Draft (0:00:05 elapsed time)
+
+Finished at Mon Dec 14 00:47:34 GMT-5 2026
+0:00:09 elapsed time
+exit 0

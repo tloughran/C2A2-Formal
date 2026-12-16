@@ -1,0 +1,8 @@
+Running Fr_B6 ...
+Fr_B6 FAILED (see also "isabelle build_log -H Error Fr_B6")
+*** Failed to finish proof (line 221 of "~/C2A2-Formal/Fredrickson_checks/broken/B6/Fr_B6.thy"):
+*** goal (1 subgoal):
+***  1. ⋀t. 0 < t
+*** At command "by" (line 221 of "~/C2A2-Formal/Fredrickson_checks/broken/B6/Fr_B6.thy")
+Unfinished session(s): Fr_B6
+0:00:05 elapsed time

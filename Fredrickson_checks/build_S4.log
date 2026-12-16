@@ -1,0 +1,27 @@
+Cleaned Fr_S4
+Running Fr_S4 ...
+Fr_S4 FAILED (see also "isabelle build_log -H Error Fr_S4")
+*** Failed to apply initial proof method (line 122 of "~/C2A2-Formal/Fredrickson_checks/broken1/S4/Fr_S4.thy"):
+*** goal (1 subgoal):
+***  1. negative a t ⟶
+***     ¬ (a ≠ b ∧
+***        synchrony a b t ∧
+***        mutual_care a b
+***         t)
+*** At command "by" (line 122 of "~/C2A2-Formal/Fredrickson_checks/broken1/S4/Fr_S4.thy")
+*** Failed to apply initial proof method (line 126 of "~/C2A2-Formal/Fredrickson_checks/broken1/S4/Fr_S4.thy"):
+*** goal (1 subgoal):
+***  1. a ≠ b ∧ synchrony a b t ∧ mutual_care a b t ⟶
+***     capacity a t ∧
+***     capacity b
+***      t
+*** At command "by" (line 126 of "~/C2A2-Formal/Fredrickson_checks/broken1/S4/Fr_S4.thy")
+*** Failed to apply initial proof method (line 102 of "~/C2A2-Formal/Fredrickson_checks/broken1/S4/Fr_S4.thy"):
+*** goal (1 subgoal):
+***  1. a ≠ b ∧ synchrony a b t ∧ mutual_care a b t ⟶
+***     broad a t ∧
+***     broad b
+***      t
+*** At command "by" (line 102 of "~/C2A2-Formal/Fredrickson_checks/broken1/S4/Fr_S4.thy")
+Unfinished session(s): Fr_S4
+0:00:05 elapsed time

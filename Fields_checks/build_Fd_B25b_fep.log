@@ -1,0 +1,20 @@
+Running Fd_B25b ...
+*** Timeout
+Fd_B25b FAILED (see also "isabelle build_log -H Error Fd_B25b")
+*** exception Interrupt_Breakdown raised
+*** Failed to apply initial proof method (line 36 of "~/C2A2-Formal/Fields_checks/broken/B25b/Fd_B25b.thy"):
+*** using this:
+***     pursues ?a ?g ⟶ persists (fs ?a) ∧ active (fs ?a)
+***     ∀a. ff (la a) = fs a
+***     (∃e. Observable ?s e) = persists (ff ?s)
+***     True
+***     blanket ?s ∧ persists ?s ⟶ conforms ?s
+***     persists ?s ⟶ blanket ?s
+*** goal (1 subgoal):
+***  1. pursues a g ⟹
+***     (∃e. Observable (la a) e) ∧
+***     (∃e. Sustainable (la a)
+***           e)
+*** At command "by" (line 36 of "~/C2A2-Formal/Fields_checks/broken/B25b/Fd_B25b.thy")
+Unfinished session(s): Fd_B25b
+0:02:05 elapsed time, 0:02:03 cpu time, factor 0.99

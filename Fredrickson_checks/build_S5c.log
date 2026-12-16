@@ -1,0 +1,8 @@
+Cleaned Fr_S5c
+Running Fr_S5c ...
+Fr_S5c FAILED (see also "isabelle build_log -H Error Fr_S5c")
+*** Axioms other than FR: Fr_S5c.FR, Fr_S5c.FR_BAD
+*** 
+*** At command "ML" (line 247 of "~/C2A2-Formal/Fredrickson_checks/broken1/S5c/Fr_S5c.thy")
+Unfinished session(s): Fr_S5c
+0:00:07 elapsed time

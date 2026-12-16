@@ -1,0 +1,78 @@
+prs	class	props	note
+PRS-02	O	-	method (DCM)
+PRS-09	A	-	A1: consciousness needs a self-referential generative model under a blanket (Whyte et al.); states sufficiency, A1 takes only the necessity direction. CALL
+PRS-10	Q	FR5 FR6	widens: reasoning (model selection) as a third mode of free energy minimisation beside action (FR5) and perception (FR6); the theory has no constant for it. AI framing is O
+PRS-11	O	-	method (control engineering)
+PRS-12	O	-	AI application
+PRS-13	O	-	clinical application (trauma, metastability)
+PRS-14	O	-	clinical application (symptoms as Bayesian self-trapping)
+PRS-15	O	-	application (OODA loop)
+PRS-16	X	-	expected free energy as risk plus ambiguity is quantitative; Friston.thy header: plain HOL has no probabilities, free energy is not computed
+PRS-17	O	-	application (discriminatory cognition)
+PRS-18	O	-	C2A2 application (ZBS as community metric)
+PRS-19	O	-	method (online filtering)
+PRS-20	O	-	method / quantitative result (timescale hierarchy in one filter)
+PRS-21	A	-	A1 support: consciousness identified with a self-referential loop with epistemic depth. CALL
+PRS-24	O	-	AI application (agency phenotyping); graded agency is consonant with the spectrum ruling, not a new principle
+PRS-26	O	-	method (ODEM)
+PRS-27	O	-	method; substrate independence at implementation level only
+PRS-28	O	-	psychiatry application (precision)
+PRS-29	O	-	program describing itself
+PRS-30	O	-	derived model result (attractor networks emerge from the FEP)
+PRS-31	O	-	empirical result
+PRS-32	O	-	method / resource (normative atlas)
+PRS-35	O	-	biological hypothesis (dreaming as complexity minimisation)
+PRS-36	O	-	psychiatry application
+PRS-37	O	-	derived model result (sequence learning)
+PRS-38	O	-	method / meta-science (adversarial collaboration)
+PRS-39	O	-	method / meta-science (evidence pooling)
+PRS-40	O	-	meta-science; bears on MacIntyre/Loughran comparison, not on a Friston proposition
+PRS-45	O	-	AI method (test-time scaling)
+PRS-46	O	-	AI method
+PRS-47	O	-	empirical benchmark
+PRS-48	O	-	interpretive gloss on brain circuitry
+PRS-49	O	-	derived result (confirmation bias is optimal)
+PRS-50	O	-	derived result
+PRS-51	O	-	derived result / method
+PRS-52	O	-	method (renormalising generative models)
+PRS-53	O	-	program describing itself (reproducibility)
+PRS-54	O	-	program describing itself (code vs equations)
+PRS-58	O	-	empirical result
+PRS-59	O	-	empirical result
+PRS-60	O	-	application (paleoanthropology)
+PRS-61	O	-	application (cultural evolution)
+PRS-62	O	-	conditional assumption (phenomenology is a function of beliefs), not asserted; would bear on A1
+PRS-63	O	-	method (making the assumption falsifiable)
+PRS-64	O	-	neural implementation model
+PRS-65	O	-	modelling implication (Alzheimer, psychedelics)
+PRS-66	O	-	AI method (DR-FREE)
+PRS-67	O	-	speculative hypothesis, authors' aspiration, no evidence
+PRS-68	O	-	AI design claim (interoceptive AI)
+PRS-69	O	-	AI design claim
+PRS-70	O	-	consciousness neuroscience hypothesis (complexity vs entropy)
+PRS-71	X	-	phenomenal content as model complexity is a quantity; Friston.thy header: free energy (and its complexity term) is not computed. Bears on A1 only as a measure
+PRS-72	O	-	empirical result
+PRS-73	O	-	agent's interpretation of an empirical result
+PRS-75	Q	FR4	preferences over paths (homeorhesis), not resting states: FR4 and expects range over states, so an itinerant thing that never settles is untouched by FR4. See mis-statements
+PRS-76	O	-	modelling result (planning slots); planning demarcation is ledger item 4.5 (PRS-34), not re-raised
+PRS-77	O	-	modelling result
+PRS-78	O	-	predictions
+PRS-79	Q	FR1	[Q by Claude review 2026-12-15, was C: states the principle for any random dynamical system, wider than FR1] Resource: any random dynamical system can be described as minimising free energy (as-if register, PRS-42); note 'any RDS' is wider than FR1's antecedent, cf. the open lemma conforms -> persists. History is O
+PRS-80	O	-	method (structure learning as Bayesian model selection)
+PRS-81	O	-	program agenda
+PRS-82	O	-	application (macroeconomics); supports the FR4 path point of PRS-75
+PRS-83	O	-	application (finance)
+PRS-85	A	-	A1 support: consciousness bound to a mortal, self-maintaining (persisting) system; hedged ('may'). CALL
+PRS-86	O	-	AI application; agency requires belief functionals with explicit precision = planning line, ledger 4.5, not re-raised
+PRS-87	A	-	A1 main support: modelling oneself as author of one's sensations is a prerequisite for consciousness; type I/II psychopathology part is O. CALL
+PRS-88	Q	type	the theory takes things (sys) as given; Friston: carving the world into things, selves and others is learned inference at many scales, and selfhood is a fragile hypothesis
+PRS-89	O	-	method (embodied DCM)
+PRS-90	O	-	method
+PRS-91	Q	FR8	alignment as mutual predictability of agents with each other AND their non-agent niche: widens FR8's mutual tracking beyond agents, consonant with the earth-and-moon ruling. AI framing is O
+PRS-92	O	-	hypothesis credited to Bach (self depends on other) plus AI alignment application; would refine A1
+PRS-93	O	-	application (education, AI)
+PRS-94	O	-	AI application; planning line, ledger 4.5, not re-raised
+PRS-100	O	-	AI alignment application; preferences as learned priors (theory has no learning)
+PRS-101	O	-	clinical application (digital twins)
+PRS-102	O	-	method / software
+PRS-103	O	-	program describing itself (infrastructure)

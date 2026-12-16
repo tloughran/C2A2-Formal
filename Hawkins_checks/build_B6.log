@@ -1,0 +1,6 @@
+Running Hw_B6 ...
+Hw_B6 FAILED (see also "isabelle build_log -H Error Hw_B6")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 108 of "~/C2A2-Formal/Hawkins_checks/broken/B6/Hw_B6.thy")
+Unfinished session(s): Hw_B6
+0:00:08 elapsed time

@@ -1,0 +1,11 @@
+Running Fd_B2 ...
+Fd_B2 FAILED (see also "isabelle build_log -H Error Fd_B2")
+*** Failed to apply initial proof method (line 111 of "~/C2A2-Formal/Fields_checks/broken/B2/Fd_B2.thy"):
+*** goal (1 subgoal):
+***  1. Observable s e ⟹
+***     Exchanges s e ∧
+***     ¬ Destroys e
+***        s
+*** At command "by" (line 111 of "~/C2A2-Formal/Fields_checks/broken/B2/Fd_B2.thy")
+Unfinished session(s): Fd_B2
+0:00:08 elapsed time

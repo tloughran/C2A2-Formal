@@ -1,0 +1,15 @@
+Running Wr_meson_bW3 ...
+Wr_meson_bW3 FAILED (see also "isabelle build_log -H Error Wr_meson_bW3")
+*** Failed to finish proof (line 83 of "~/C2A2-Formal/Wright_checks/meth/meson_bW3/Wr_meson_bW3.thy"):
+*** goal (1 subgoal):
+***  1. ⟦⋀a c. knows a c ⟶ wrtrue c;
+***      ⋀a c. knows a c ∧ self_disclosing c ⟶ True; knows a c;
+***      self_disclosing c⟧
+***     ⟹ invested a
+***         c
+*** At command "by" (line 83 of "~/C2A2-Formal/Wright_checks/meth/meson_bW3/Wr_meson_bW3.thy")
+Unfinished session(s): Wr_meson_bW3
+0:00:07 elapsed time
+real 9.40
+user 13.25
+sys 2.93

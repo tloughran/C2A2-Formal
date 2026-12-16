@@ -1,0 +1,3 @@
+Running McG2 ...
+Finished McG2 (0:00:04 elapsed time)
+0:00:09 elapsed time

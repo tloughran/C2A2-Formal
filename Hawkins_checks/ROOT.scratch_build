@@ -1,0 +1,17 @@
+session Hw_Draft in "draft" = HOL + options [timeout = 300] theories Hawkins_draft
+session Hw_Draft_x in "draft_x" = HOL + options [timeout = 300] theories Hawkins_draft_x
+session Hw in "hw" = HOL + options [timeout = 300] theories Hawkins
+session Hw_B1 in "broken/B1" = HOL + options [timeout = 120] theories Hw_B1
+session Hw_B2 in "broken/B2" = HOL + options [timeout = 120] theories Hw_B2
+session Hw_B3 in "broken/B3" = HOL + options [timeout = 120] theories Hw_B3
+session Hw_B4 in "broken/B4" = HOL + options [timeout = 120] theories Hw_B4
+session Hw_B5 in "broken/B5" = HOL + options [timeout = 120] theories Hw_B5
+session Hw_B6 in "broken/B6" = HOL + options [timeout = 120] theories Hw_B6
+session Hw_B2b in "broken/B2b" = HOL + options [timeout = 120] theories Hw_B2b
+session Hw_Probe in "probe" = Hw + theories Hw_Probe
+session McG in "mcg" = HOL + theories McGilchrist
+session Fr in "fr" = HOL + options [timeout = 300] theories Fredrickson
+session Hw_Joint in "joint" = C2A2_Formal + sessions McG Fr Hw theories Hw_Joint
+session Hw_Blast_ok in "probe_blast/ok" = HOL + options [timeout = 120] theories Hw_Blast_ok
+session Hw_Blast_b2 in "probe_blast/b2" = HOL + options [timeout = 120] theories Hw_Blast_b2
+session Hw_B2c in "broken/B2c" = HOL + options [timeout = 120] theories Hw_B2c

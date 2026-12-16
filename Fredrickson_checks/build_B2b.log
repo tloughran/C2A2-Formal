@@ -1,0 +1,21 @@
+Running Fr_B2b ...
+Fr_B2b FAILED (see also "isabelle build_log -H Error Fr_B2b")
+*** Failed to finish proof (line 127 of "~/C2A2-Formal/Fredrickson_checks/broken/B2b/Fr_B2b.thy"):
+*** goal (1 subgoal):
+***  1. ⋀a b t.
+***        ⟦⋀a t. positive a t ⟶ broad a t; ⋀a t. negative a t ⟶ narrow a t;
+***         ⋀a t. ¬ (broad a t ∧ narrow a t); ⋀a t. level a t ≤ level a (Suc t);
+***         ⋀a t. broad a t ⟶ True;
+***         ⋀a b t. shared_pos a b t ⟶ positive a t ∧ positive b t;
+***         ⋀a b t. shared_pos a b t ⟶ shared_pos b a t;
+***         ⋀a b t. synchrony a b t ⟶ synchrony b a t;
+***         ⋀a b t. mutual_care a b t ⟶ mutual_care b a t;
+***         ⋀a t. practice a t ⟶ capacity a (Suc t);
+***         ⋀a b t. shared_pos a b t ⟶ capacity a t ∧ capacity b t⟧
+***        ⟹ broad a t ⟶
+***           level a t
+***           < level a
+***              (Suc t)
+*** At command "by" (line 127 of "~/C2A2-Formal/Fredrickson_checks/broken/B2b/Fr_B2b.thy")
+Unfinished session(s): Fr_B2b
+0:00:05 elapsed time

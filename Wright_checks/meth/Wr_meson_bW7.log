@@ -1,0 +1,14 @@
+Running Wr_meson_bW7 ...
+Wr_meson_bW7 FAILED (see also "isabelle build_log -H Error Wr_meson_bW7")
+*** Failed to finish proof (line 87 of "~/C2A2-Formal/Wright_checks/meth/meson_bW7/Wr_meson_bW7.thy"):
+*** goal (1 subgoal):
+***  1. ⟦⋀a c. faithful_improv a c ∧ consummated ⟶ True; faithful_improv a c;
+***      consummated; inaugurated⟧
+***     ⟹ preserved
+***         c
+*** At command "by" (line 87 of "~/C2A2-Formal/Wright_checks/meth/meson_bW7/Wr_meson_bW7.thy")
+Unfinished session(s): Wr_meson_bW7
+0:00:07 elapsed time
+real 9.52
+user 14.01
+sys 3.55

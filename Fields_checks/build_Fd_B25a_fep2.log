@@ -1,0 +1,41 @@
+Running Fd_B25a ...
+Fd_B25a FAILED (see also "isabelle build_log -H Error Fd_B25a")
+*** Failed to apply initial proof method (line 80 of "~/C2A2-Formal/Fields_checks/broken/B25a/Fd_B25a.thy"):
+*** using this:
+***     True
+***     Observable ?s ?e ⟹ Exchanges ?s ?e ∧ ¬ Destroys ?e ?s
+*** goal (1 subgoal):
+***  1. persists (ff s) ⟹
+***     ∃e. Exchanges s e ∧
+***         ¬ Destroys e
+***            s
+*** At command "by" (line 80 of "~/C2A2-Formal/Fields_checks/broken/B25a/Fd_B25a.thy")
+*** Failed to apply initial proof method (line 67 of "~/C2A2-Formal/Fields_checks/broken/B25a/Fd_B25a.thy"):
+*** using this:
+***     Observable s e
+***     True
+*** goal (1 subgoal):
+***  1. persists
+***      (ff s)
+*** At command "by" (line 67 of "~/C2A2-Formal/Fields_checks/broken/B25a/Fd_B25a.thy")
+*** Failed to apply initial proof method (line 58 of "~/C2A2-Formal/Fields_checks/broken/B25a/Fd_B25a.thy"):
+*** using this:
+***     Observable s e
+***     True
+*** goal (1 subgoal):
+***  1. persists
+***      (ff s)
+*** At command "by" (line 58 of "~/C2A2-Formal/Fields_checks/broken/B25a/Fd_B25a.thy")
+*** Failed to apply initial proof method (line 40 of "~/C2A2-Formal/Fields_checks/broken/B25a/Fd_B25a.thy"):
+*** using this:
+***     persists (ff (la a))
+***     conforms (ff (la a))
+***     True
+***     (∃e. Sustainable ?s e) = conforms (ff ?s)
+*** goal (1 subgoal):
+***  1. (∃e. Observable (la a) e) ∧
+***     (∃e. Sustainable (la a)
+***           e)
+*** At command "by" (line 40 of "~/C2A2-Formal/Fields_checks/broken/B25a/Fd_B25a.thy")
+Unfinished session(s): Fd_B25a
+0:00:07 elapsed time, 0:00:06 cpu time, factor 0.89

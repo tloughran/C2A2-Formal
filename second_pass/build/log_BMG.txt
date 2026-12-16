@@ -1,0 +1,23 @@
+Running BMG ...
+BMG FAILED (see also "isabelle build_log -H Error BMG")
+*** Failed to apply initial proof method (line 109 of "~/C2A2-Formal/second_pass/build/bmg/McGilchrist.thy"):
+*** using this:
+***     mgvalue ?x ⟶ mgreal ?x
+***     ∃x. mgvalue x
+***     mgvalue ?x ∧ disclosed ?a ?m ?x ⟶ ?m = ?m
+*** goal (1 subgoal):
+***  1. ∃x. mgreal x ∧
+***         (∀a. ¬ disclosed a LH
+***                 x)
+*** At command "by" (line 109 of "~/C2A2-Formal/second_pass/build/bmg/McGilchrist.thy")
+*** Failed to apply initial proof method (line 89 of "~/C2A2-Formal/second_pass/build/bmg/McGilchrist.thy"):
+*** using this:
+***     mgvalue ?x ∧ disclosed ?a ?m ?x ⟶ ?m = ?m
+***     self_referring ?a ∧ disclosed ?a ?m ?x ⟶ ?m = LH
+*** goal (1 subgoal):
+***  1. self_referring a ∧ mgvalue x ⟶
+***     ¬ disclosed a m
+***        x
+*** At command "by" (line 89 of "~/C2A2-Formal/second_pass/build/bmg/McGilchrist.thy")
+Unfinished session(s): BMG
+0:00:07 elapsed time

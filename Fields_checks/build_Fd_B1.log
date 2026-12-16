@@ -1,0 +1,23 @@
+Running Fd_B1 ...
+Fd_B1 FAILED (see also "isabelle build_log -H Error Fd_B1")
+*** Failed to apply initial proof method (line 117 of "~/C2A2-Formal/Fields_checks/broken/B1/Fd_B1.thy"):
+*** goal (1 subgoal):
+***  1. ⟦Observable s e; MutableForm s; LimitedFE s; ¬ Uniform e⟧
+***     ⟹ Layered
+***         s
+*** At command "by" (line 117 of "~/C2A2-Formal/Fields_checks/broken/B1/Fd_B1.thy")
+*** Failed to apply initial proof method (line 122 of "~/C2A2-Formal/Fields_checks/broken/B1/Fd_B1.thy"):
+*** goal (1 subgoal):
+***  1. ⟦Observable s e; Uniform e⟧
+***     ⟹ BoundaryOpt
+***         s
+*** At command "by" (line 122 of "~/C2A2-Formal/Fields_checks/broken/B1/Fd_B1.thy")
+*** Failed to apply initial proof method (line 111 of "~/C2A2-Formal/Fields_checks/broken/B1/Fd_B1.thy"):
+*** goal (1 subgoal):
+***  1. Observable s e ⟹
+***     Exchanges s e ∧
+***     ¬ Destroys e
+***        s
+*** At command "by" (line 111 of "~/C2A2-Formal/Fields_checks/broken/B1/Fd_B1.thy")
+Unfinished session(s): Fd_B1
+0:00:09 elapsed time

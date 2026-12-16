@@ -1,0 +1,12 @@
+Running Fd_BNLF ...
+Fd_BNLF FAILED (see also "isabelle build_log -H Error Fd_BNLF")
+*** Failed to apply initial proof method (line 154 of "~/C2A2-Formal/Fields_checks/broken/BNLF/Fd_BNLF.thy"):
+*** using this:
+***   (∀a w. npart a w = subsys (nf a) (nf w)) ∧
+***   (∀a b. (∃t. couples t a b) = tracks (nf a) (nf b))
+*** goal (1 subgoal):
+***  1. (⋀w. nf w = s ⟹ thesis) ⟹
+***     thesis
+*** At command "by" (line 154 of "~/C2A2-Formal/Fields_checks/broken/BNLF/Fd_BNLF.thy")
+Unfinished session(s): Fd_BNLF
+0:00:16 elapsed time, 0:00:18 cpu time, factor 1.15

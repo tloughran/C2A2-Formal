@@ -1,0 +1,20 @@
+Running Hw_B1 ...
+Hw_B1 FAILED (see also "isabelle build_log -H Error Hw_B1")
+*** Failed to apply initial proof method (line 83 of "~/C2A2-Formal/Hawkins_checks/broken/B1/Hw_B1.thy"):
+*** goal (1 subgoal):
+***  1. ((∃c. hwpart c s ∧ hwactive c) ∧
+***      (∀c. hwpart c s ∧ hwactive c ⟶ hwcandidate c x)) ∧
+***     hwpart c s ∧ hwactive c ⟶
+***     models c
+***      x
+*** At command "by" (line 83 of "~/C2A2-Formal/Hawkins_checks/broken/B1/Hw_B1.thy")
+*** Failed to apply initial proof method (line 80 of "~/C2A2-Formal/Hawkins_checks/broken/B1/Hw_B1.thy"):
+*** goal (1 subgoal):
+***  1. (∃c. hwpart c s ∧ hwactive c) ∧
+***     (∀c. hwpart c s ∧ hwactive c ⟶ hwcandidate c x) ⟶
+***     (∃c r. hwpart c s ∧
+***            anchored c x
+***             r)
+*** At command "by" (line 80 of "~/C2A2-Formal/Hawkins_checks/broken/B1/Hw_B1.thy")
+Unfinished session(s): Hw_B1
+0:00:05 elapsed time

@@ -1,0 +1,30 @@
+session Fd in "fd" = HOL + options [timeout = 300] theories Fields_Anthropic_FEP
+session Fd_Probe in "probe" = Fd + theories Fd_Probe
+session Fd_B1 in "broken/B1" = HOL + options [timeout = 120] theories Fd_B1
+session Fd_B2 in "broken/B2" = HOL + options [timeout = 120] theories Fd_B2
+session Fd_B3 in "broken/B3" = HOL + options [timeout = 120] theories Fd_B3
+session McG in "mcg" = HOL + theories McGilchrist
+session Fr in "fr" = HOL + options [timeout = 300] theories Fredrickson
+session Hw in "hw" = HOL + theories Hawkins
+session Ro in "ro" = HOL + theories Rohr
+session Wr in "wr" = HOL + options [timeout = 300] theories Wright
+session Cf in "cf" = HOL + options [timeout = 300] theories Fields_Anthropic_FEP
+session Fd_Joint in "joint" = C2A2_Formal + sessions McG Fr Hw Ro Wr Cf Cft Cfi Csf Cfep Cno theories Fd_Joint
+session Cft in "cft" = Cf + options [timeout = 300] theories Fields_Anthropic_FEP_Time
+session Fd_BT1 in "broken/BT1" = Cf + options [timeout = 120] theories Fd_BT1
+session Cfi in "cfi" = C2A2_Formal + options [timeout = 300] sessions Cf Cft theories C2A2_Integration_Fields
+session Fd_B21b in "broken/B21b" = C2A2_Formal + options [timeout = 120] sessions Cf Cft theories Fd_B21b
+session Fd_B21c in "broken/B21c" = C2A2_Formal + options [timeout = 120] sessions Cf Cft theories Fd_B21c
+session Csf in "csf" = C2A2_Formal + options [timeout = 300] sessions Cf theories C2A2_Integration_SameFEP
+session Fd_BSF2 in "broken/BSF2" = C2A2_Formal + options [timeout = 120] sessions Cf theories Fd_BSF2
+session Cfep in "cfep" = Csf + options [timeout = 300] theories C2A2_Integration_FEP
+session Fd_B25a in "broken/B25a" = Csf + options [timeout = 120] theories Fd_B25a
+session Fd_B25b in "broken/B25b" = Csf + options [timeout = 120] theories Fd_B25b
+session Cno in "cno" = Cfep + options [timeout = 600] theories C2A2_Nested_Observation
+session Fd_BNO6 in "broken/BNO6" = Cfep + options [timeout = 120] theories Fd_BNO6
+session Fd_BNLF in "broken/BNLF" = Cfep + options [timeout = 120] theories Fd_BNLF
+session B21M in "b21m" = C2A2_Formal + options [timeout = 300] theories B21_MacIntyre_Joint
+session B21M_Neg in "broken/B21M_neg" = C2A2_Formal + options [timeout = 120] theories B21M_Neg
+session Hfi in "hfi" = C2A2_Formal + options [timeout = 300] theories C2A2_Hoffman_Informative
+session BHF1a in "broken/BHF1a" = C2A2_Formal + options [timeout = 120] theories BHF1a
+session BHF1b in "broken/BHF1b" = C2A2_Formal + options [timeout = 120] theories BHF1b

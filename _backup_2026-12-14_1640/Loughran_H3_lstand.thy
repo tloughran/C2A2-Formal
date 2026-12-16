@@ -1,0 +1,381 @@
+theory Loughran
+  imports Main
+begin
+
+text \<open>C2A2 v0.3 -- Tom Loughran: the tradition-enriched informed-desire account
+  of the good.  DRAFT by Claude, 2026-12-09, from Tom's spoken statements of the
+  accelerator-detector concept and "Three Rival Versions of Non-Moral Goodness"
+  (which I have not read in full).  For Tom to correct.
+
+  v0.2 changes, from Tom's rulings of 2026-12-09 (18:20 and 18:59):
+  (1) TIME IS ORDERED AND BRANCHES.  A time is a state of a community's
+      information.  le t u reads "u is t, or lies later on a course open from
+      t".  The past is fixed (TI4); the future is not.
+  (2) MATURITY IS DATED, AND CAN BE LOST (revised 2026-12-10).  v0.2 assumed
+      that maturity and historical awareness, once reached, are kept (LO5,
+      LO6).  Tom withdrew that: a catastrophic injury, bodily or moral, can
+      undo maturity, and a mature member can convert to another tradition.
+      Keeping is now a named condition, "steady", ordinary but not guaranteed.
+  (3) THE WAGER.  better_us G t A B is a claim made at t about every course
+      open from t: wherever some member of G has become dually mature, every
+      dually mature member prefers A; and at least one such course is open.
+  (4) CURRENT JUDGMENT.  judges G t A B is what v0.1 called better_us: the
+      agreement, at t itself, of the members of G who are dually mature at t.
+      It is provisional: a later judgment on the same course supersedes it.\<close>
+
+typedecl person
+typedecl trad      \<comment> \<open>traditions, each with a way of life one can inhabit\<close>
+typedecl doctrine  \<comment> \<open>a theory of the good (e.g. Rawls's)\<close>
+typedecl time      \<comment> \<open>states of a community's information, ordered by le, branching toward the future\<close>
+
+consts
+  le      :: "time \<Rightarrow> time \<Rightarrow> bool"              \<comment> \<open>le t u: u is t itself, or later on a course open from t\<close>
+  mature  :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> bool"   \<comment> \<open>at t, p is a mature member of A\<close>
+  hist    :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> bool"   \<comment> \<open>at t, p knows how A's inquiry actually formed it\<close>
+  rival   :: "trad \<Rightarrow> trad \<Rightarrow> bool"
+  prefers :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool"
+             \<comment> \<open>at t, p, as formed, prefers to inhabit A over B: "A is better for p at t"\<close>
+  holds   :: "time \<Rightarrow> trad \<Rightarrow> doctrine \<Rightarrow> bool"   \<comment> \<open>at t, A holds d\<close>
+  tenable :: "time \<Rightarrow> person \<Rightarrow> doctrine \<Rightarrow> bool" \<comment> \<open>at t, p can rationally hold d\<close>
+  whole   :: "time \<Rightarrow> person \<Rightarrow> bool"              \<comment> \<open>at t, p is wholehearted: not divided against himself in will\<close>
+  fearful :: "time \<Rightarrow> person \<Rightarrow> bool"              \<comment> \<open>at t, p is fearful\<close>
+  adheres :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> bool"   \<comment> \<open>at t, p lives by A, mature in it or not\<close>
+  dialogic :: "time \<Rightarrow> person \<Rightarrow> bool"             \<comment> \<open>at t, p is capable of dialogue\<close>
+  hist_some :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> bool" \<comment> \<open>at t, p has some grasp of how A's inquiry formed it (hist is the full grasp)\<close>
+  adv_le  :: "time \<Rightarrow> trad \<Rightarrow> person \<Rightarrow> person \<Rightarrow> bool"
+             \<comment> \<open>adv_le t A p q: at t, q is at least as far advanced in A as p.  The scale is the tradition's own: its mature members may set it (belts, degrees), and scores on the 40-step tests are one indicator.\<close>
+
+definition dual :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>the richly informed standpoint, at t: mature membership in both\<close>
+  "dual t p A B \<equiv> mature t p A \<and> mature t p B \<and> A \<noteq> B"
+
+definition informed :: "person set \<Rightarrow> time \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>t is a fully informed time for G about A and B: some member is dually mature (Tom: "some", not "all")\<close>
+  "informed G t A B \<equiv> \<exists>p\<in>G. dual t p A B"
+
+definition judges :: "person set \<Rightarrow> time \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>G's current judgment at t: t is fully informed, and every member dually mature at t prefers A at t\<close>
+  "judges G t A B \<equiv> informed G t A B \<and> (\<forall>p\<in>G. dual t p A B \<longrightarrow> prefers t p A B)"
+
+definition better_us :: "person set \<Rightarrow> time \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>"better for us", the wager made at t: some course open from t reaches a fully informed time, and at every fully informed time on every open course G judges for A\<close>
+  "better_us G t A B \<equiv> (\<exists>u. le t u \<and> informed G u A B) \<and> (\<forall>u. le t u \<and> informed G u A B \<longrightarrow> judges G u A B)"
+
+definition split :: "person set \<Rightarrow> time \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>Rosati's scenario inside G at t: two fully informed formations, opposite verdicts\<close>
+  "split G t A B \<equiv> \<exists>p\<in>G. \<exists>q\<in>G. dual t p A B \<and> dual t q A B \<and> prefers t p A B \<and> prefers t q B A"
+
+definition converge :: "person set \<Rightarrow> time \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>order of formation does not matter: at t the dually mature of G agree\<close>
+  "converge G t A B \<equiv> \<forall>p\<in>G. \<forall>q\<in>G. dual t p A B \<and> dual t q A B \<longrightarrow> (prefers t p A B \<longleftrightarrow> prefers t q A B)"
+
+axiomatization where
+  TI1:  "le t t" and
+  TI2:  "le t u \<and> le u v \<longrightarrow> le t v" and
+  TI3:  "le t u \<and> le u t \<longrightarrow> t = u" and
+  TI4:  "le t v \<and> le u v \<longrightarrow> le t u \<or> le u t" and
+        \<comment> \<open>Time is ordered; the past of any time is a single line.  Nothing says the future is: courses may branch.\<close>
+  LO1:  "prefers t p A B \<longrightarrow> \<not> prefers t p B A" and
+  LO2a: "rival A B \<longrightarrow> rival B A" and
+  LO2b: "\<not> rival A A" and
+  LO3:  "mature t p A \<longrightarrow> hist t p A" and
+        \<comment> \<open>No mature membership without historical awareness; otherwise the tradition is dead.\<close>
+  LO4:  "holds t A d \<and> \<not> holds t B d \<and> rival A B \<and> dual t p A B \<and> prefers t p B A \<longrightarrow> \<not> tenable t p d" and
+        \<comment> \<open>Outvoting, at a time: formed in both, preferring the rival now, while the rival rejects the doctrine now, you cannot rationally hold it now.\<close>
+  LO7:  "mature t p A \<longrightarrow> whole t p" and
+        \<comment> \<open>Wholeheartedness is a mark of maturity (Tom, 2026-12-10).  A divided heart can come near to a tradition but cannot yet know what it is like to be in it: Augustine before the garden.\<close>
+  LO8:  "\<not> whole t p \<longrightarrow> fearful t p" and
+        \<comment> \<open>The divided are fearful (Tom, 2026-12-10).\<close>
+  LO9:  "mature t p A \<longrightarrow> adheres t p A" and
+        \<comment> \<open>Mature members are among a tradition's adherents.\<close>
+  LO10a: "adv_le t A p p" and
+  LO10b: "adv_le t A p q \<and> adv_le t A q r \<longrightarrow> adv_le t A p r" and
+  LO10:  "mature t q A \<and> adheres t p A \<longrightarrow> adv_le t A p q" and
+        \<comment> \<open>Advancement within a tradition is ordered, and a mature member is at least as far advanced as any adherent (Tom, 2026-12-10).  Not assumed: that any two adherents can be ranked.\<close>
+  LO11a: "hist t p A \<longrightarrow> hist_some t p A" and
+  LO11:  "hist_some t p A \<and> le t u \<and> (\<forall>v. le t v \<and> le v u \<longrightarrow> dialogic v p) \<longrightarrow> hist_some u p A" and
+        \<comment> \<open>Some grasp of a tradition's history endures, even through loss of maturity and through conversion, as long as the member remains capable of dialogue (Tom, 2026-12-10).  The FULL grasp may endure but is not guaranteed to: a view of history belongs to an accepted whole, and if the whole changes the view may.\<close>
+  LO12:  "mature t p A \<longrightarrow> dialogic t p"
+        \<comment> \<open>Outside the capability of dialogue a person has no role with evidentiary implications (Tom, 2026-12-10).  Claude's rendering: such a person is not a mature member, so is counted in no judgment.\<close>
+
+definition foremost :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>"most advanced thus far": an adherent whom no adherent of A is ahead of at t\<close>
+  "foremost t p A \<equiv> adheres t p A \<and> (\<forall>q. adheres t q A \<longrightarrow> adv_le t A q p)"
+
+definition steady :: "time \<Rightarrow> bool" where
+  \<comment> \<open>from t on, on every open course, maturity once reached is kept: no catastrophic loss and no conversion away.  A condition, NOT an axiom.\<close>
+  "steady t \<equiv> \<forall>u v p A. le t u \<and> le u v \<and> mature u p A \<longrightarrow> mature v p A"
+
+definition dividing :: "trad \<Rightarrow> bool" where
+  \<comment> \<open>a tradition that keeps its own adherents divided (Tom's example: MacIntyre's liberalism transformed into a tradition)\<close>
+  "dividing A \<equiv> \<forall>t p. adheres t p A \<longrightarrow> \<not> whole t p"
+
+text \<open>Deliberately NOT assumed: that the dually mature always prefer one side
+  (they may find no conflict, or a third idea); that they converge; that a
+  preference, a doctrine or its tenability persists from one time to a later one;
+  that anyone ever becomes dually mature; that time is a single line; that
+  maturity, once reached, is kept.\<close>
+
+section \<open>Consistency\<close>
+
+lemma True nitpick[satisfy, user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, expect = genuine] oops
+lemma "\<exists>t p A B d. dual t p A B \<and> rival A B \<and> holds t A d \<and> \<not> holds t B d \<and> prefers t p B A"
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, expect = genuine] oops
+lemma "\<exists>t u v. le t u \<and> le t v \<and> \<not> le u v \<and> \<not> le v u"   \<comment> \<open>the future can branch\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 3, expect = genuine] oops
+
+section \<open>Rosati's objection, as a derivable contradiction\<close>
+
+text \<open>The naive account lets any one fully informed verdict settle the good
+  absolutely (bN, with no perceiver and no time).  With asymmetry of "better"
+  and one split, it is inconsistent.\<close>
+
+lemma dual_sym: "dual t p B A \<longleftrightarrow> dual t p A B" unfolding dual_def by auto
+
+theorem Rosati:
+  assumes naive: "\<forall>t p A B. dual t p A B \<and> prefers t p A B \<longrightarrow> bN A B"
+      and asym:  "\<forall>A B. bN A B \<longrightarrow> \<not> bN B A"
+      and sp:    "split G t A B"
+  shows False
+proof -
+  from sp obtain p q where "dual t p A B" "dual t q A B" "prefers t p A B" "prefers t q B A"
+    unfolding split_def by blast
+  moreover have "dual t q B A" using \<open>dual t q A B\<close> dual_sym by blast
+  ultimately have "bN A B" "bN B A" using naive by blast+
+  thus False using asym by blast
+qed
+
+section \<open>Stability of maturity: ordinary, not guaranteed\<close>
+
+theorem maturity_accumulates: "steady t \<and> dual t p A B \<and> le t u \<longrightarrow> dual u p A B"
+  unfolding dual_def steady_def using TI1 by blast
+
+theorem informed_stays_informed: "steady t \<and> informed G t A B \<and> le t u \<longrightarrow> informed G u A B"
+  unfolding informed_def using maturity_accumulates by blast
+
+lemma "mature t p A \<and> le t u \<longrightarrow> mature u p A"   \<comment> \<open>maturity can be lost\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 2, expect = genuine] oops
+lemma "\<exists>t u p A B. le t u \<and> mature t p A \<and> \<not> mature u p A \<and> mature u p B"   \<comment> \<open>conversion: mature in one tradition, later mature in another and no longer in the first\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 2, expect = genuine] oops
+lemma "\<exists>t p A. steady t \<and> mature t p A"   \<comment> \<open>the steady case is consistent too\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, expect = genuine] oops
+
+theorem dual_needs_history: "dual t p A B \<longrightarrow> hist t p A \<and> hist t p B"
+  unfolding dual_def using LO3 by blast
+
+section \<open>Current judgment\<close>
+
+lemma informed_sym: "informed G t B A \<longleftrightarrow> informed G t A B"
+  unfolding informed_def using dual_sym by blast
+
+lemma judges_asym: "judges G t A B \<longrightarrow> \<not> judges G t B A"
+  unfolding judges_def informed_def using LO1 dual_sym by blast
+
+theorem split_blocks_judgment:  \<comment> \<open>no contradiction under a split, but no judgment either way\<close>
+  "split G t A B \<longrightarrow> informed G t A B \<and> \<not> judges G t A B \<and> \<not> judges G t B A"
+  unfolding split_def judges_def informed_def using LO1 dual_sym by blast
+
+theorem split_excludes_convergence: "split G t A B \<longrightarrow> \<not> converge G t A B"
+  unfolding split_def converge_def using LO1 by blast
+
+theorem convergence_gives_judgment:
+  "converge G t A B \<and> p \<in> G \<and> dual t p A B \<and> prefers t p A B \<longrightarrow> judges G t A B"
+  unfolding converge_def judges_def informed_def by blast
+
+theorem outvoted:  \<comment> \<open>"it's been outvoted by you": at t, some mature member of A in G cannot hold d\<close>
+  "judges G t B A \<and> rival A B \<and> holds t A d \<and> \<not> holds t B d \<longrightarrow>
+     (\<exists>p\<in>G. mature t p A \<and> \<not> tenable t p d) \<and> (\<forall>p\<in>G. dual t p A B \<longrightarrow> \<not> tenable t p d)"
+proof (intro impI)
+  assume a: "judges G t B A \<and> rival A B \<and> holds t A d \<and> \<not> holds t B d"
+  have all: "\<forall>p\<in>G. dual t p A B \<longrightarrow> \<not> tenable t p d"
+    using a LO4 dual_sym unfolding judges_def by blast
+  from a obtain p where "p \<in> G" "dual t p A B"
+    unfolding judges_def informed_def using dual_sym by blast
+  hence "mature t p A \<and> \<not> tenable t p d" using all unfolding dual_def by blast
+  thus "(\<exists>p\<in>G. mature t p A \<and> \<not> tenable t p d) \<and> (\<forall>p\<in>G. dual t p A B \<longrightarrow> \<not> tenable t p d)"
+    using all \<open>p \<in> G\<close> by blast
+qed
+
+section \<open>The wager: "better for us"\<close>
+
+theorem wager_shows_when_informed:  \<comment> \<open>a true wager is already the current judgment wherever the group is informed\<close>
+  "better_us G t A B \<and> le t u \<and> informed G u A B \<longrightarrow> judges G u A B"
+  unfolding better_us_def by blast
+
+theorem wager_test:  \<comment> \<open>how a wager is refuted: one later dually mature member who prefers the other side\<close>
+  "le t u \<and> p \<in> G \<and> dual u p A B \<and> prefers u p B A \<longrightarrow> \<not> better_us G t A B"
+  unfolding better_us_def judges_def informed_def using LO1 by blast
+
+theorem wager_asym: "better_us G t A B \<longrightarrow> \<not> better_us G t B A"
+  unfolding better_us_def using judges_asym informed_sym by blast
+
+theorem wager_persists:  \<comment> \<open>a true wager stays true on every course that can still reach a fully informed time\<close>
+  "better_us G t A B \<and> le t u \<and> (\<exists>v. le u v \<and> informed G v A B) \<longrightarrow> better_us G u A B"
+  unfolding better_us_def using TI2 by blast
+
+theorem judgment_stands_iff_wager:
+  \<comment> \<open>a current judgment is never superseded by a contrary one exactly when the wager is true\<close>
+  "judges G t A B \<longrightarrow>
+     (better_us G t A B \<longleftrightarrow> (\<forall>u. le t u \<and> informed G u A B \<longrightarrow> judges G u A B))"
+  unfolding better_us_def judges_def using TI1 by blast
+
+theorem diverging_courses_defeat_the_wager:
+  \<comment> \<open>if two courses open from t end in opposite judgments, neither side is "better for us" at t\<close>
+  "le t u \<and> le t v \<and> judges G u A B \<and> judges G v B A \<longrightarrow> \<not> better_us G t A B \<and> \<not> better_us G t B A"
+  by (metis better_us_def judges_asym judges_def informed_sym)
+
+theorem split_defeats_the_wager:
+  "split G t A B \<longrightarrow> \<not> better_us G t A B \<and> \<not> better_us G t B A"
+  by (metis TI1 better_us_def split_blocks_judgment informed_sym)
+
+section \<open>Perceiver-relativity: "better for us" belongs to the group named\<close>
+
+theorem subgroup_inherits:  \<comment> \<open>a subgroup that can itself become informed inherits the larger group's wager\<close>
+  "better_us G t A B \<and> H \<subseteq> G \<and> (\<exists>u. le t u \<and> informed H u A B) \<longrightarrow> better_us H t A B"
+  unfolding better_us_def judges_def informed_def by blast
+
+theorem singleton_is_prefers:  \<comment> \<open>"better for me, now" is the one-member case of current judgment\<close>
+  "dual t p A B \<longrightarrow> (judges {p} t A B \<longleftrightarrow> prefers t p A B)"
+  unfolding judges_def informed_def by blast
+
+lemma "better_us G t A B \<longrightarrow> better_us H t A B"   \<comment> \<open>one group's wager does not bind another group\<close>
+  nitpick[user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, expect = genuine] oops
+lemma "\<exists>G H t A B. better_us G t A B \<and> better_us H t B A"   \<comment> \<open>two groups can hold opposite true wagers at once\<close>
+  nitpick[satisfy, user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, expect = genuine] oops
+
+section \<open>Provisional judgment: a later judgment supersedes an earlier one\<close>
+
+lemma "judges G t A B \<and> le t u \<longrightarrow> judges G u A B"   \<comment> \<open>a current judgment does not persist of itself\<close>
+  nitpick[user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 2, expect = genuine] oops
+lemma "\<exists>G t u A B. le t u \<and> judges G t A B \<and> judges G u B A"   \<comment> \<open>the same group can reverse its judgment later\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 2, expect = genuine] oops
+lemma "judges G t A B \<longrightarrow> better_us G t A B"   \<comment> \<open>so a current judgment is not yet a won wager\<close>
+  nitpick[user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 2, expect = genuine] oops
+lemma "\<exists>G t A B. better_us G t A B \<and> \<not> informed G t A B"
+  \<comment> \<open>a wager can be true before anyone is dually mature: it is about a state not yet actual\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 2, expect = genuine] oops
+lemma "\<not> tenable t p d \<and> le t u \<longrightarrow> \<not> tenable u p d"      \<comment> \<open>an outvoted doctrine may become tenable again\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 2, expect = genuine] oops
+lemma "\<exists>G t u v A B. le t u \<and> le t v \<and> judges G u A B \<and> judges G v B A"
+  \<comment> \<open>two courses open from one time can end in opposite judgments\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 3, expect = genuine] oops
+
+section \<open>The empirical question: both outcomes are consistent with the axioms\<close>
+
+lemma "\<exists>G t A B. split G t A B"                          \<comment> \<open>order of formation may matter ...\<close>
+  nitpick[satisfy, user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, expect = genuine] oops
+lemma "\<exists>G t A B. converge G t A B \<and> better_us G t A B"  \<comment> \<open>... or it may not\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, expect = genuine] oops
+lemma "converge G t A B"                                  \<comment> \<open>so convergence is not a theorem\<close>
+  nitpick[user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, expect = genuine] oops
+
+section \<open>Wholeheartedness as a mark of maturity (Tom, 2026-12-10)\<close>
+
+text \<open>LO7 settles who counts.  A divided person is not dually mature, so she is
+  neither counted in a group's judgment nor able to block it.  Where maturity
+  is steady, so is the wholeheartedness of the mature.\<close>
+
+theorem divided_is_not_mature: "\<not> whole t p \<longrightarrow> \<not> mature t p A"
+  using LO7 by blast
+
+theorem dually_mature_are_wholehearted: "dual t p A B \<longrightarrow> whole t p"
+  unfolding dual_def using LO7 by blast
+
+theorem divided_are_not_counted:  \<comment> \<open>a divided member is outside the informed standpoint altogether\<close>
+  "\<not> whole t p \<longrightarrow> \<not> dual t p A B"
+  unfolding dual_def using LO7 by blast
+
+theorem judgment_rests_on_the_wholehearted:
+  "judges G t A B \<longrightarrow> (\<exists>p\<in>G. dual t p A B \<and> whole t p \<and> prefers t p A B)"
+  unfolding judges_def informed_def dual_def using LO7 by blast
+
+theorem the_mature_stay_wholehearted: "steady t \<and> mature t p A \<and> le t u \<longrightarrow> whole u p"
+  unfolding steady_def using TI1 LO7 by blast
+
+theorem dividing_tradition_has_no_mature_members: "dividing A \<longrightarrow> \<not> mature t p A"
+  unfolding dividing_def using LO7 LO9 by blast
+
+theorem adherents_of_a_dividing_tradition_are_fearful: "dividing A \<and> adheres t p A \<longrightarrow> fearful t p"
+  unfolding dividing_def using LO8 by blast
+
+lemma "\<exists>A t p. dividing A \<and> adheres t p A"   \<comment> \<open>a dividing tradition with adherents can exist\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, expect = genuine] oops
+
+lemma "\<exists>t u p A. le t u \<and> \<not> whole t p \<and> \<not> mature t p A \<and> mature u p A"
+  \<comment> \<open>Augustine: divided and not yet mature at one time, whole and mature at a later one\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 2, expect = genuine] oops
+lemma "whole t p \<longrightarrow> mature t p A"   \<comment> \<open>wholeheartedness is a mark of maturity, not the whole of it\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, expect = genuine] oops
+lemma "whole t p \<and> le t u \<longrightarrow> whole u p"   \<comment> \<open>outside maturity, wholeheartedness is not guaranteed to last\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 2, expect = genuine] oops
+
+theorem tradition_of_the_divided_has_no_mature_members:
+  \<comment> \<open>Tom's corollary, 2026-12-10: if everyone at t is divided, no tradition has a mature member at t\<close>
+  "(\<forall>p. \<not> whole t p) \<longrightarrow> (\<forall>p A. \<not> mature t p A)"
+  using LO7 by blast
+
+lemma "\<exists>A B p t. mature t p B \<and> (\<forall>u q. \<not> mature u q A)"
+  \<comment> \<open>some traditions may have no mature members at any time, while another has one\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, expect = genuine] oops
+
+section \<open>Advancement, and what endures (Tom, 2026-12-10)\<close>
+
+theorem the_mature_are_foremost: "mature t p A \<longrightarrow> foremost t p A"
+  unfolding foremost_def using LO9 LO10 by blast
+
+theorem history_outlasts_maturity:
+  \<comment> \<open>whoever was once a mature member keeps some grasp of that tradition's history ever after\<close>
+  "mature t p A \<and> le t u \<and> (\<forall>v. le t v \<and> le v u \<longrightarrow> dialogic v p) \<longrightarrow> hist_some u p A"
+  using LO3 LO11a LO11 by blast
+
+theorem outside_dialogue_not_counted: "\<not> dialogic t p \<longrightarrow> \<not> dual t p A B"
+  unfolding dual_def using LO12 by blast
+
+lemma "hist_some t p A \<and> le t u \<longrightarrow> hist_some u p A"   \<comment> \<open>beyond the capability of dialogue, even a partial grasp may go\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 2, expect = genuine] oops
+lemma "\<exists>t A p q. p \<noteq> q \<and> adheres t p A \<and> adheres t q A \<and> (\<forall>x y. adheres t x A \<and> adheres t y A \<longrightarrow> adv_le t A x y \<or> adv_le t A y x)"
+  \<comment> \<open>a single ladder is possible, though not required\<close>
+  nitpick[satisfy, user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, expect = genuine] oops
+
+lemma "\<exists>t p A. foremost t p A \<and> (\<forall>u q. \<not> mature u q A)"
+  \<comment> \<open>a tradition can have a most-advanced-thus-far member and no mature member at any time\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, expect = genuine] oops
+lemma "foremost t p A \<longrightarrow> mature t p A"   \<comment> \<open>being furthest along is not yet maturity\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, expect = genuine] oops
+lemma "adheres t p A \<and> adheres t q A \<longrightarrow> adv_le t A p q \<or> adv_le t A q p"   \<comment> \<open>two adherents need not be rankable\<close>
+  nitpick[user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, expect = genuine] oops
+lemma "hist t p A \<and> le t u \<longrightarrow> hist u p A"   \<comment> \<open>the full grasp of history can be lost\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 2, expect = genuine] oops
+lemma "\<exists>t u p A B. le t u \<and> mature t p A \<and> \<not> mature u p A \<and> mature u p B \<and> hist u p A"
+  \<comment> \<open>... and can also survive conversion whole\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 2, expect = genuine] oops
+
+section \<open>H3 Observer-relative lunch (Tom's ruling, 2026-12-14)\<close>
+
+text \<open>Loughran's resolution, stated by Tom 2026-12-14 (pending as proposal
+  PROP-2026-12-14-LF1): from the all-at-once standpoint every form is free
+  lunch; for some observer travelling through it, some form is agentic work
+  instead.  Same definition as ObserverRelativeLunch in Chris_Fields.thy, by
+  Tom's ruling that it go in both theories.  This theory had no observer
+  vocabulary, so the types and constants below are new and local; no bridge
+  to Chris_Fields or Wolfram is asserted.  A definition only: nothing here
+  assumes it.\<close>
+
+typedecl lstand  \<comment> \<open>a standpoint from which a form is explained\<close>
+typedecl lform   \<comment> \<open>a form (morphology, architecture, way of life)\<close>
+
+consts
+  all_at_once :: lstand                     \<comment> \<open>the all-at-once standpoint\<close>
+  free_for    :: "lstand \<Rightarrow> lform \<Rightarrow> bool"  \<comment> \<open>f needs no history from this standpoint\<close>
+  agentic_for :: "lstand \<Rightarrow> lform \<Rightarrow> bool"  \<comment> \<open>f is agentic work from this standpoint\<close>
+
+definition observer_relative_lunch :: bool where
+  "observer_relative_lunch \<equiv> (\<forall>f. free_for all_at_once f) \<and>
+     (\<exists>ob f. ob \<noteq> all_at_once \<and> \<not> free_for ob f \<and> agentic_for ob f)"
+
+lemma observer_relative_lunch  \<comment> \<open>consistent with Loughran's axioms ...\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lstand = 2, card lform = 1, expect = genuine] oops
+lemma observer_relative_lunch  \<comment> \<open>... and not forced by them\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lstand = 1, card lform = 1, expect = genuine] oops
+
+end

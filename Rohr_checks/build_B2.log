@@ -1,0 +1,9 @@
+Running Ro_B2 ...
+*** Timeout
+Ro_B2 FAILED (see also "isabelle build_log -H Error Ro_B2")
+*** exception Interrupt_Breakdown raised
+Unfinished session(s): Ro_B2
+0:02:04 elapsed time, 0:01:48 cpu time, factor 0.88
+real 125.56
+user 110.82
+sys 12.91

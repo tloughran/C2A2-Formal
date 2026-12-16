@@ -1,0 +1,21 @@
+Running BFR2 ...
+BFR2 FAILED (see also "isabelle build_log -H Error BFR2")
+*** Failed to apply initial proof method (line 134 of "~/C2A2-Formal/second_pass/build/bfr2/Fredrickson.thy"):
+*** using this:
+***   positive ?a ?t ⟶ broad ?a ?t
+*** goal (1 subgoal):
+***  1. positive a t ⟶
+***     ¬ narrow a
+***        t
+*** At command "by" (line 134 of "~/C2A2-Formal/second_pass/build/bfr2/Fredrickson.thy")
+*** Failed to apply initial proof method (line 138 of "~/C2A2-Formal/second_pass/build/bfr2/Fredrickson.thy"):
+*** using this:
+***   resonance ?a ?b ?t ⟶ broad ?a ?t ∧ broad ?b ?t
+*** goal (1 subgoal):
+***  1. resonance a b t ⟶
+***     ¬ narrow a t ∧
+***     ¬ narrow b
+***        t
+*** At command "by" (line 138 of "~/C2A2-Formal/second_pass/build/bfr2/Fredrickson.thy")
+Unfinished session(s): BFR2
+0:00:05 elapsed time

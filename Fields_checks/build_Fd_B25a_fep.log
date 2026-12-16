@@ -1,0 +1,30 @@
+Running Fd_B25a ...
+*** Timeout
+Fd_B25a FAILED (see also "isabelle build_log -H Error Fd_B25a")
+*** exception Interrupt_Breakdown raised
+*** Failed to apply initial proof method (line 66 of "~/C2A2-Formal/Fields_checks/broken/B25a/Fd_B25a.thy"):
+*** using this:
+***     True
+***     Observable ?s ?e ⟹ Exchanges ?s ?e ∧ ¬ Destroys ?e ?s
+*** goal (1 subgoal):
+***  1. persists (ff s) ⟹
+***     ∃e. Exchanges s e ∧
+***         ¬ Destroys e
+***            s
+*** At command "by" (line 66 of "~/C2A2-Formal/Fields_checks/broken/B25a/Fd_B25a.thy")
+*** Failed to apply initial proof method (line 36 of "~/C2A2-Formal/Fields_checks/broken/B25a/Fd_B25a.thy"):
+*** using this:
+***     pursues ?a ?g ⟶ persists (fs ?a) ∧ active (fs ?a)
+***     ∀a. ff (la a) = fs a
+***     True
+***     (∃e. Sustainable ?s e) = conforms (ff ?s)
+***     blanket ?s ∧ persists ?s ⟶ conforms ?s
+***     persists ?s ⟶ blanket ?s
+*** goal (1 subgoal):
+***  1. pursues a g ⟹
+***     (∃e. Observable (la a) e) ∧
+***     (∃e. Sustainable (la a)
+***           e)
+*** At command "by" (line 36 of "~/C2A2-Formal/Fields_checks/broken/B25a/Fd_B25a.thy")
+Unfinished session(s): Fd_B25a
+0:02:05 elapsed time, 0:03:52 cpu time, factor 1.86

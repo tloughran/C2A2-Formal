@@ -1,0 +1,13 @@
+Running Ro_simp_B2 ...
+Ro_simp_B2 FAILED (see also "isabelle build_log -H Error Ro_simp_B2")
+*** Failed to finish proof (line 81 of "~/C2A2-Formal/Rohr_checks/meth/simp_B2/Ro_simp_B2.thy"):
+*** goal (1 subgoal):
+***  1. awake a ∧ (∀x. recognizes a x) ⟶
+***     ¬ excludes a
+***        x
+*** At command "by" (line 81 of "~/C2A2-Formal/Rohr_checks/meth/simp_B2/Ro_simp_B2.thy")
+Unfinished session(s): Ro_simp_B2
+0:00:05 elapsed time
+real 7.33
+user 12.66
+sys 2.12

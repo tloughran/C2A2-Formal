@@ -1,0 +1,16 @@
+Running Wr_blast_bW7 ...
+Wr_blast_bW7 FAILED (see also "isabelle build_log -H Error Wr_blast_bW7")
+*** Failed to apply initial proof method (line 87 of "~/C2A2-Formal/Wright_checks/meth/blast_bW7/Wr_blast_bW7.thy"):
+*** using this:
+***     consummated ⟶ inaugurated
+***     faithful_improv ?a ?c ∧ consummated ⟶ True
+*** goal (1 subgoal):
+***  1. faithful_improv a c ∧ consummated ⟶
+***     preserved c ∧
+***     inaugurated
+*** At command "by" (line 87 of "~/C2A2-Formal/Wright_checks/meth/blast_bW7/Wr_blast_bW7.thy")
+Unfinished session(s): Wr_blast_bW7
+0:00:06 elapsed time
+real 8.46
+user 13.53
+sys 2.51

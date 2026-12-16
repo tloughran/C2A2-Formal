@@ -1,0 +1,7 @@
+session McG2 in "mcg" = HOL + options [timeout = 300] theories McGilchrist
+session Fr2 in "fr" = HOL + options [timeout = 300] theories Fredrickson
+session Ro2 in "ro" = HOL + options [timeout = 300] theories Rohr
+session BMG in "bmg" = HOL + options [timeout = 120] theories McGilchrist
+session BFR in "bfr" = HOL + options [timeout = 120] theories Fredrickson
+session BRO in "bro" = HOL + options [timeout = 120] theories Rohr
+session BFR2 in "bfr2" = HOL + options [timeout = 120] theories Fredrickson

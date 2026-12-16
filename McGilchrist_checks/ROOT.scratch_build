@@ -1,0 +1,7 @@
+session McG in "mcg" = HOL +
+  theories McGilchrist
+session McG_Probe in "probe" = McG +
+  theories McG_Probe
+session McG_Joint in "joint" = C2A2_Formal +
+  sessions McG
+  theories McG_Joint

@@ -1,0 +1,15 @@
+Running Ro_B8 ...
+Ro_B8 FAILED (see also "isabelle build_log -H Error Ro_B8")
+*** Failed to apply initial proof method (line 84 of "~/C2A2-Formal/Rohr_checks/broken/B8/Ro_B8.thy"):
+*** using this:
+***   recognizes ?a ?x ⟶ True
+*** goal (1 subgoal):
+***  1. ¬ awake a ⟶
+***     ¬ recognizes a
+***        x
+*** At command "by" (line 84 of "~/C2A2-Formal/Rohr_checks/broken/B8/Ro_B8.thy")
+Unfinished session(s): Ro_B8
+0:00:05 elapsed time
+real 7.23
+user 12.07
+sys 1.94

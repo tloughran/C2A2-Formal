@@ -1,0 +1,10 @@
+Running Fd_B3 ...
+Fd_B3 FAILED (see also "isabelle build_log -H Error Fd_B3")
+*** Failed to apply initial proof method (line 127 of "~/C2A2-Formal/Fields_checks/broken/B3/Fd_B3.thy"):
+*** goal (1 subgoal):
+***  1. Observable s e ∧ Maintains s e ⟹
+***     Sustainable s
+***      e
+*** At command "by" (line 127 of "~/C2A2-Formal/Fields_checks/broken/B3/Fd_B3.thy")
+Unfinished session(s): Fd_B3
+0:00:08 elapsed time

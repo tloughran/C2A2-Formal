@@ -1,0 +1,28 @@
+Running Fr_B3 ...
+Fr_B3 FAILED (see also "isabelle build_log -H Error Fr_B3")
+*** Failed to finish proof (line 131 of "~/C2A2-Formal/Fredrickson_checks/broken/B3/Fr_B3.thy"):
+*** goal (1 subgoal):
+***  1. ⋀a b t.
+***        ⟦⋀a t. positive a t ⟶ broad a t; ⋀a t. negative a t ⟶ narrow a t;
+***         ⋀a t. ¬ (broad a t ∧ narrow a t); ⋀a t. level a t ≤ level a (Suc t);
+***         ⋀a t. broad a t ⟶ level a t < level a (Suc t);
+***         ⋀a b t. shared_pos a b t ⟶ positive a t ∧ positive b t;
+***         ⋀a b t. shared_pos a b t ⟶ shared_pos b a t;
+***         ⋀a b t. synchrony a b t ⟶ synchrony b a t;
+***         ⋀a b t. mutual_care a b t ⟶ mutual_care b a t;
+***         ⋀a t. practice a t ⟶ capacity a (Suc t);
+***         ⋀a b t. shared_pos a b t ⟶ True⟧
+***        ⟹ shared_pos a b t ⟶
+***           capacity a t ∧
+***           capacity b
+***            t
+*** At command "by" (line 131 of "~/C2A2-Formal/Fredrickson_checks/broken/B3/Fr_B3.thy")
+*** Failed to apply initial proof method (line 104 of "~/C2A2-Formal/Fredrickson_checks/broken/B3/Fr_B3.thy"):
+*** goal (1 subgoal):
+***  1. a ≠ b ∧ shared_pos a b t ∧ synchrony a b t ∧ mutual_care a b t ⟶
+***     capacity a t ∧
+***     capacity b
+***      t
+*** At command "by" (line 104 of "~/C2A2-Formal/Fredrickson_checks/broken/B3/Fr_B3.thy")
+Unfinished session(s): Fr_B3
+0:00:04 elapsed time

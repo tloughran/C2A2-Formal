@@ -1,0 +1,133 @@
+
+Theory "Fd.Fields" (in Fd):
+
+Output (line 73 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+consts
+  Viable :: "fsys \<Rightarrow> fenv \<Rightarrow> bool"
+
+Output (line 78 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+consts
+  PursuesGoal :: "fsys \<Rightarrow> fenv \<Rightarrow> bool"
+
+Output (line 86 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+consts
+  Islands :: "bool"
+
+Output (line 93 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+consts
+  LocalSearch :: "bool"
+
+Output (line 102 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+consts
+  ObserverRelativeLunch :: "bool"
+
+Output (line 109 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+theorem T1_window: Observable ?s ?e \<Longrightarrow> Exchanges ?s ?e \<and> \<not> Destroys ?e ?s
+
+Output (line 115 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+theorem
+  T2_neuromorphic_for_free:
+    \<lbrakk>Observable ?s ?e; MutableForm ?s; LimitedFE ?s; \<not> Uniform ?e\<rbrakk>
+    \<Longrightarrow> Layered ?s
+
+Output (line 120 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+theorem T3_sphere: \<lbrakk>Observable ?s ?e; Uniform ?e\<rbrakk> \<Longrightarrow> BoundaryOpt ?s
+
+Output (line 125 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+theorem T4_goals_are_viable: PursuesGoal ?s ?e \<Longrightarrow> Viable ?s ?e
+
+Output (line 131 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+theorem
+  T5_history_converges:
+    \<lbrakk>LocalSearch; HistProc ?p; HistProc ?q; Yields ?p ?f; Yields ?q ?g;
+     Persists ?f; Persists ?g\<rbrakk>
+    \<Longrightarrow> StableForm ?f \<and> StableForm ?g
+
+Output (line 138 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+theorem
+  T6_no_gradual_bridge:
+    \<lbrakk>Islands; StableForm ?f; StableForm ?g; ?f \<noteq> ?g\<rbrakk>
+    \<Longrightarrow> \<not> (\<forall>h. Between ?f ?g h \<longrightarrow> StableForm h)
+
+Output (line 147 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpicking formula...
+
+Output (line 147 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpick found a counterexample for card fenv = 1 and card fsys = 1:
+  Empty assignment
+
+Output (line 152 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpicking formula...
+
+Output (line 152 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpick found a counterexample for card fenv = 1 and card fsys = 1:
+  Free variables:
+    e = f\<^sub>1
+    s = f\<^sub>1
+
+Output (line 158 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpicking formula...
+
+Output (line 158 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpick found a counterexample for card fenv = 1 and card fsys = 2:
+  Skolem constant:
+    s = f\<^sub>1
+
+Output (line 163 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpicking formula...
+
+Output (line 163 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpick found a counterexample for card fenv = 1 and card fsys = 2:
+  Skolem constants:
+    e = f\<^sub>1
+    s = f\<^sub>1
+
+Output (line 169 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpicking formula...
+
+Output (line 169 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpick found a counterexample for card fenv = 1 and card fsys = 1:
+  Free variable:
+    s = f\<^sub>1
+
+Output (line 174 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpicking formula...
+
+Output (line 174 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpick found a counterexample for card fform = 2, card fenv = 1, and
+card fsys = 1:
+  Skolem constants:
+    ??.Islands.f = f\<^sub>1
+    ??.Islands.g = f\<^sub>2
+
+Output (line 178 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpicking formula...
+
+Output (line 178 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpick found a counterexample for card fform = 1, card fproc = 1,
+card fenv = 1, and card fsys = 1:
+  Skolem constants:
+    ??.LocalSearch.f = f\<^sub>1
+    ??.LocalSearch.p = f\<^sub>1
+
+Output (line 186 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpicking formula...
+
+Output (line 186 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpick found a counterexample for card fobs = 2, card fproc = 1,
+card fenv = 1, card fsys = 1, and card fform = 2:
+  Skolem constants:
+    \<lambda>f g. ??.Islands.h =
+      (\<lambda>x. _)
+      (f\<^sub>1 := (\<lambda>x. _)(f\<^sub>1 := f\<^sub>1, f\<^sub>2 := f\<^sub>2), f\<^sub>2 := (\<lambda>x. _)(f\<^sub>1 := f\<^sub>1, f\<^sub>2 := f\<^sub>1))
+    ??.ObserverRelativeLunch.f = f\<^sub>2
+    ??.ObserverRelativeLunch.ob = f\<^sub>1
+
+Output (line 192 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpicking formula...
+
+Output (line 192 of "~/C2A2-Formal/Fields_checks/fd/Fields.thy"):
+Nitpick found a counterexample for card fenv = 1 and card fsys = 1:
+  Free variables:
+    e = f\<^sub>1
+    s = f\<^sub>1

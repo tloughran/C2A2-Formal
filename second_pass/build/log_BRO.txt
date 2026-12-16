@@ -1,0 +1,20 @@
+Running BRO ...
+BRO FAILED (see also "isabelle build_log -H Error BRO")
+*** Failed to apply initial proof method (line 99 of "~/C2A2-Formal/second_pass/build/bro/Rohr.thy"):
+*** using this:
+***     bears ?x
+***     recognizes ?a ?x ⟶ True
+*** goal (1 subgoal):
+***  1. excludes a x ⟶
+***     bears x ∧
+***     ¬ recognizes a
+***        x
+*** At command "by" (line 99 of "~/C2A2-Formal/second_pass/build/bro/Rohr.thy")
+*** Failed to finish proof (line 81 of "~/C2A2-Formal/second_pass/build/bro/Rohr.thy"):
+*** goal (1 subgoal):
+***  1. awake a ∧ (∀x. recognizes a x) ⟶
+***     ¬ excludes a
+***        x
+*** At command "by" (line 81 of "~/C2A2-Formal/second_pass/build/bro/Rohr.thy")
+Unfinished session(s): BRO
+0:00:06 elapsed time

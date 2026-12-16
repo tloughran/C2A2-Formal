@@ -1,0 +1,13 @@
+Running Wr_B2 ...
+Wr_B2 FAILED (see also "isabelle build_log -H Error Wr_B2")
+*** Failed to finish proof (line 79 of "~/C2A2-Formal/Wright_checks/broken/B2/Wr_B2.thy"):
+*** goal (1 subgoal):
+***  1. knows a c ⟶
+***     framed a
+***      c
+*** At command "by" (line 79 of "~/C2A2-Formal/Wright_checks/broken/B2/Wr_B2.thy")
+Unfinished session(s): Wr_B2
+0:00:05 elapsed time
+real 7.43
+user 12.42
+sys 2.15

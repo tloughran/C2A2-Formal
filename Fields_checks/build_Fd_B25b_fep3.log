@@ -1,0 +1,23 @@
+Running Fd_B25b ...
+Fd_B25b FAILED (see also "isabelle build_log -H Error Fd_B25b")
+*** Failed to apply initial proof method (line 77 of "~/C2A2-Formal/Fields_checks/broken/B25b/Fd_B25b.thy"):
+*** using this:
+***     ∃e. Sustainable s e
+***     True
+*** goal (1 subgoal):
+***  1. conforms
+***      (ff s)
+*** At command "by" (line 77 of "~/C2A2-Formal/Fields_checks/broken/B25b/Fd_B25b.thy")
+*** Failed to apply initial proof method (line 40 of "~/C2A2-Formal/Fields_checks/broken/B25b/Fd_B25b.thy"):
+*** using this:
+***     persists (ff (la a))
+***     conforms (ff (la a))
+***     (∃e. Observable ?s e) = persists (ff ?s)
+***     True
+*** goal (1 subgoal):
+***  1. (∃e. Observable (la a) e) ∧
+***     (∃e. Sustainable (la a)
+***           e)
+*** At command "by" (line 40 of "~/C2A2-Formal/Fields_checks/broken/B25b/Fd_B25b.thy")
+Unfinished session(s): Fd_B25b
+0:00:09 elapsed time, 0:00:06 cpu time, factor 0.74

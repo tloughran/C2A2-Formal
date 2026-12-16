@@ -1,0 +1,13 @@
+Running Wr_B10 ...
+Wr_B10 FAILED (see also "isabelle build_log -H Error Wr_B10")
+*** Failed to finish proof (line 87 of "~/C2A2-Formal/Wright_checks/broken/B10/Wr_B10.thy"):
+*** goal (1 subgoal):
+***  1. improvises a c ∧ novel c ⟶
+***     fits
+***      c
+*** At command "by" (line 87 of "~/C2A2-Formal/Wright_checks/broken/B10/Wr_B10.thy")
+Unfinished session(s): Wr_B10
+0:00:09 elapsed time
+real 11.98
+user 14.57
+sys 4.50

@@ -1,0 +1,98 @@
+prs	class	props	note
+PRS-01	C	HW1 HW4 HW5	Problem/Solution: understanding needs a world model in reference frames; that is understanding_needs_frame (HW1+HW4+HW5). AI-programme framing is O
+PRS-02	C	percept	Resource = the percept definition: many parallel models voting, no central homunculus (cf. M4). Solution is AI application
+PRS-03	O	-	AGI agenda / application
+PRS-04	C	HW1	Resource only: every column orients its models in reference frames (HW1). Solution is C2A2 inter-tradition method (O)
+PRS-05	O	-	C2A2 application; temporal-sequence principle is HTM-era and the header says no time index (see md)
+PRS-06	O	-	neuroanatomy; heterarchy needs connectivity constants the theory lacks
+PRS-07	O	-	AI design principle
+PRS-08	O	-	empirical result (Monty data efficiency)
+PRS-09	O	-	software release / program
+PRS-10	C	HW2 percept	Resource only: modules each build complete models and reach consensus by voting. Solution is C2A2 describing itself (O)
+PRS-11	C	HW1	Resource only: reference frames organize all knowledge (HW1; hwob covers concepts). Solution is PRS-as-frames, program self-description
+PRS-12	O	-	cross-tradition bridge (Hoffman); veridicality not in vocabulary
+PRS-13	A	-	Resource: learning requires predict-act-update; passive ingestion cannot substitute. See A1 (learning needs movement). Also compresses HW3. Solution is C2A2 redesign
+PRS-14	O	-	speculative Fredrickson bridge
+PRS-15	C	HW2	Resource only: each column holds a COMPLETE model, not a fragment (the models reading HW2 relies on). Solution is a speculative Kastrup bridge, and its consciousness claim is outside header scope
+PRS-16	O	-	numbers (compute savings)
+PRS-17	A	-	Solution: core HTM claim that intelligence requires movement; see A1. Rest is empirical validation
+PRS-18	C	text_no_frame HW4	LLMs lack reference-frame models built through action = HWH1 with HW4. HWH1 stays optional: ruling 1 already open, not re-raised
+PRS-19	X	-	header Not formalized: thalamus as reference-frame transformer (rival Friston precision-weighting); ledger ruling 2
+PRS-22	O	-	institutions / history
+PRS-23	O	-	empirical result (shape bias); structural reading needs feature/location constants
+PRS-24	O	-	empirical result; mechanism sketch is the agent's own reading, flagged
+PRS-25	O	-	program describing itself (recruitment)
+PRS-26	Q	percept	decomposes voting into four problems; percept treats voting as one unanimity step (narrows; voting-rule ruling 3 already open)
+PRS-27	O	-	open mechanism; pose not in vocabulary
+PRS-28	O	-	open problem (model forking / classes)
+PRS-29	Q	percept	voting may need a shared location frame from overlapping modules; percept does not require columns to share a frame (leaves open)
+PRS-30	Q	percept	shared coordinate scaffold makes pose voting well-defined; percept is silent on frames shared across columns (leaves open, speculative)
+PRS-31	O	-	neuroscience literature on how frames are realized
+PRS-32	O	-	empirical neuroscience
+PRS-33	O	-	speculative mechanism (anchoring without distal cues)
+PRS-34	O	-	program history / version boundary
+PRS-35	O	-	program method (predictions), unread section
+PRS-36	O	-	benchmark / method
+PRS-37	C	HW1	Resource: the same reference-frame algorithm applies to abstract as to physical spaces; hwob already covers concepts, so HW1 says it. Solution is benchmark scoping
+PRS-38	O	-	Monty roadmap; planning and goals not in vocabulary
+PRS-39	O	-	empirical (one-shot anchoring)
+PRS-40	Q	HW1	several frames can coexist for one environment; HW1 asserts existence of a frame, not uniqueness, so consistent (leaves open)
+PRS-41	O	-	architecture design (scale)
+PRS-42	O	-	empirical
+PRS-43	O	-	hardware result
+PRS-44	O	-	engineering barrier
+PRS-45	O	-	hardware
+PRS-46	O	-	empirical support for cortex-wide frames
+PRS-47	O	-	speculative mechanism; agent's reading
+PRS-48	O	-	computational mechanism (Vector-HaSH)
+PRS-49	O	-	program describing itself
+PRS-50	O	-	open question (attention shape)
+PRS-51	O	-	speculative; link to abstraction is the agent's reading
+PRS-52	O	-	attention mechanism
+PRS-53	O	-	method / early empirical
+PRS-54	Q	HW3	prediction error also drives attention (curiosity); HW3 names only learning. Extends, speculative
+PRS-55	O	-	open brainstorm (target poses)
+PRS-56	O	-	empirical (saliency policy)
+PRS-57	O	-	mechanism (model-free bootstrap)
+PRS-58	O	-	mechanism (burst + saliency)
+PRS-59	O	-	open hypotheses (attention substrate)
+PRS-60	Q	HW3	prediction error as the single quantity grounding pre-model policies too; extends HW3 beyond learning, speculative
+PRS-61	O	-	policy / empirical
+PRS-62	Q	percept	voting needs a shared location reference but columns anchor independently; percept leaves frame-sharing open (open problem in the programme)
+PRS-63	O	-	program progress ledger
+PRS-64	O	-	empirical / roadmap
+PRS-65	O	-	roadmap
+PRS-66	O	-	program onramp
+PRS-67	C	HW6	Resource: lower modules model children, higher modules store child IDs at locations = HW6. Results are empirical. See md for HW6 system-scope issue
+PRS-68	Q	HW3	poor prediction triggers new hypotheses (inference, not learning); HW3 silent on this, consistent
+PRS-69	O	-	program self-assessment
+PRS-70	O	-	attention prototype
+PRS-71	O	-	open design question
+PRS-72	O	-	Monty mechanism (merge/split)
+PRS-73	O	-	benchmark integration
+PRS-74	O	-	benchmark integration
+PRS-75	O	-	software prototype
+PRS-76	O	-	Monty mechanism
+PRS-77	Q	HW3 HW6	prediction error locates seams to split components; fits HW3 read broadly and makes HW6's component relation learned, not given (speculative, TBP team)
+PRS-78	O	-	open disagreement; Hawkins attribution unverified
+PRS-79	O	-	messaging protocol change
+PRS-80	O	-	engineering claim (single buffer frame)
+PRS-81	O	-	open engineering question
+PRS-82	O	-	empirical test of composition (PRS-20/HW6)
+PRS-83	Q	percept HW2	negative evidence removes candidates; theory has no link from mismatch to dropping hwcandidate (leaves open, speculative)
+PRS-84	Q	HW6	when a part is a component versus morphology is open; HW6 takes component as given
+PRS-85	O	-	roadmap priority
+PRS-86	O	-	planned mechanism (timing)
+PRS-87	O	-	mechanism (binding delay)
+PRS-88	O	-	research agenda
+PRS-89	O	-	open research item
+PRS-90	O	-	open; object identity under scaling not in vocabulary
+PRS-91	O	-	open (deformation)
+PRS-92	O	-	proposed architecture (invariants)
+PRS-93	O	-	open (affordances)
+PRS-94	O	-	pose mechanism (top-down)
+PRS-95	O	-	open (parent-child inference loop; not a component cycle, so HW7 untouched)
+PRS-96	Q	HW6	Hawkins: every column alternates between parent and child roles, no fixed dividing line; HW6 does not tie levels to columns, so consistent (leaves open)
+PRS-97	O	-	speculative empirical link (sleep)
+PRS-98	O	-	open question (cross-modal)
+PRS-99	O	-	software / attention implementation

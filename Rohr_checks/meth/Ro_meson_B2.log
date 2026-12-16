@@ -1,0 +1,13 @@
+Running Ro_meson_B2 ...
+Ro_meson_B2 FAILED (see also "isabelle build_log -H Error Ro_meson_B2")
+*** Failed to finish proof (line 81 of "~/C2A2-Formal/Rohr_checks/meth/meson_B2/Ro_meson_B2.thy"):
+*** goal (1 subgoal):
+***  1. ⟦⋀x. bears x; ⋀a x. recognizes a x ⟶ True; awake a;
+***      ∀x. bears x ⟶ recognizes a x; excludes a x⟧
+***     ⟹ False
+*** At command "by" (line 81 of "~/C2A2-Formal/Rohr_checks/meth/meson_B2/Ro_meson_B2.thy")
+Unfinished session(s): Ro_meson_B2
+0:00:05 elapsed time
+real 6.95
+user 12.47
+sys 2.02

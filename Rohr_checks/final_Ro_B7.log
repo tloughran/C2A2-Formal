@@ -1,0 +1,9 @@
+Running Ro_B7 ...
+Ro_B7 FAILED (see also "isabelle build_log -H Error Ro_B7")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 103 of "~/C2A2-Formal/Rohr_checks/broken/B7/Ro_B7.thy")
+Unfinished session(s): Ro_B7
+0:00:05 elapsed time
+real 7.44
+user 12.75
+sys 2.03
