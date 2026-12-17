@@ -18,7 +18,13 @@ text \<open>C2A2 v0.3 -- Donald Hoffman: the interface theory of perception and
   subsume Markov blankets" (that belongs to a later integration with Friston).
 
   Limitation.  Fitness-Beats-Truth is a theorem of evolutionary game theory
-  about probabilities.  Here it is a yes-or-no axiom (HO5).\<close>
+  about probabilities.  Here it is a yes-or-no axiom (HO5).
+
+  Note (added 2026-12-16, second pass; comment only).  icon_of and HO5 are
+  glossed below with the word "perceptual".  The current conscious-agent
+  formalism withdraws the division of an agent into perception, decision and
+  action (PRS-29): an agent is a space of possible experiences with a single
+  kernel.  Read "perceptual interface" as the agent's interface simply.\<close>
 
 typedecl hob   \<comment> \<open>anything Hoffman's theory speaks of: conscious agents, and the items on their interfaces\<close>
 

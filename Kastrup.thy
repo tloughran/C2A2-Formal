@@ -21,7 +21,15 @@ text \<open>C2A2 v0.3 -- Bernardo Kastrup: analytic idealism.  DRAFT by Claude,
   that belongs to a later integration with Friston).  No time, no causation.
 
   Limitation.  Dissociation is yes-or-no here.  PRS-55 suggests it may come
-  in degrees; nothing below depends on its being sharp except KA3.\<close>
+  in degrees; nothing below depends on its being sharp except KA3.
+
+  Limitation (added 2026-12-16, second pass; comment only).  The axioms state
+  analytic idealism flatly.  Kastrup is reported to hold it as provisional:
+  "a step in the right direction", not a full account of reality (PRS-94, a
+  host's paraphrase, marked speculative in the vault), and as "the pointing
+  finger", to be given up if certain named findings came in (PRS-107).
+  Nothing below marks the axioms as provisional: that is a fact about how he
+  holds them, not a further axiom.\<close>
 
 typedecl kob   \<comment> \<open>anything Kastrup's theory speaks of: the universal mind, its alters, and what appears\<close>
 
