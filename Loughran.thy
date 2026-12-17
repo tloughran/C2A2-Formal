@@ -107,7 +107,7 @@ definition steady :: "time \<Rightarrow> bool" where
   "steady t \<equiv> \<forall>u v p A. le t u \<and> le u v \<and> mature u p A \<longrightarrow> mature v p A"
 
 definition dividing :: "trad \<Rightarrow> bool" where
-  \<comment> \<open>a tradition that keeps its own adherents divided (Tom's example: MacIntyre's liberalism transformed into a tradition)\<close>
+  \<comment> \<open>a grouping that keeps its own adherents divided.  Tom's example was MacIntyre's liberalism "transformed into a tradition"; ruled 2026-12-17 15:54: such a grouping is not a tradition in the full sense, and is called one insofar as it seems and acts like one\<close>
   "dividing A \<equiv> \<forall>t p. adheres t p A \<longrightarrow> \<not> whole t p"
 
 text \<open>Deliberately NOT assumed: that the dually mature always prefer one side
@@ -525,7 +525,20 @@ text \<open>Tom, 2026-12-16 19:45, on that theorem: a tradition is defined by wh
   of us are) and united with some others, with the contours of that group
   just not fully recognized."  So heap is NOT dividing.  A heap is a grouping
   that lacks the unity of a tradition; a wholly dividing grouping is the
-  limiting case.  unified is a new primitive with no axiom on it yet.\<close>
+  limiting case.  unified is a new primitive with no axiom on it yet.
+
+  CHANGED 2026-12-17 (Tom, 15:54): "unified in this sense is agreement on
+  core (= MM-shared) principles, and relationships capable of sustaining
+  collaboration based on those core principles.  (This characterization of
+  relationships is essential, and I am remiss in not having made it explicit
+  until now.)"  So unified is no longer a primitive: it is defined below,
+  at a time, from agreed_on (moved up from the track-record section) and a
+  new primitive, sustaining, which has no axiom.  heap follows it and is at a
+  time too.  Same message: "If all members are divided, there is [no] stable
+  agreement, and thus no tradition, and thus no track record.  This can seem
+  to be otherwise, but the incoherence of putative MM commitments will
+  fracture in contradiction."  (Claude reads the missing "no" in.)  What was
+  the hypothesis wholly_dividing_is_heap is therefore now a theorem.\<close>
 
 definition lies_within :: "trad \<Rightarrow> trad \<Rightarrow> bool" where
   \<comment> \<open>C lies within A: whoever lives by C lives by A\<close>
@@ -536,25 +549,40 @@ theorem what_lies_within_a_wholly_dividing_grouping_is_wholly_dividing:
   "dividing A \<and> lies_within C A \<longrightarrow> dividing C"
   unfolding dividing_def lies_within_def by blast
 
-consts
-  unified :: "trad \<Rightarrow> bool"   \<comment> \<open>A holds enough in common to be a tradition proper ("a tradition is defined by what it holds in common")\<close>
+definition agreed_on :: "time \<Rightarrow> trad \<Rightarrow> lthing \<Rightarrow> bool" where
+  \<comment> \<open>at u, x is held in common by A's mature members: at least two, and every one of them experiences x.  Only their agreement is evidentiary (Tom, 2026-12-17).  What they so share is A's core\<close>
+  "agreed_on u A x \<equiv> shared_by {p. mature u p A} u x"
 
-definition heap :: "trad \<Rightarrow> bool" where
-  \<comment> \<open>a grouping without the unity of a tradition: "a mere heap", a tradition only in a pros hen sense\<close>
-  "heap A \<equiv> \<not> unified A"
+consts
+  sustaining :: "time \<Rightarrow> trad \<Rightarrow> bool"   \<comment> \<open>at t, the relationships among A's mature members are capable of sustaining collaboration on what they agree on.  A primitive with NO axiom\<close>
+
+definition unified :: "time \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>at t, A has the unity of a tradition proper: its mature members agree on something, and their relationships can sustain collaboration on it (Tom, 2026-12-17 15:54)\<close>
+  "unified t A \<equiv> (\<exists>x. agreed_on t A x) \<and> sustaining t A"
+
+definition heap :: "time \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>at t, a grouping without the unity of a tradition: "a mere heap", a tradition only in a pros hen sense\<close>
+  "heap t A \<equiv> \<not> unified t A"
 
 definition wholly_dividing_is_heap :: bool where
-  \<comment> \<open>a hypothesis, not asserted: a grouping that divides every adherent is a heap\<close>
-  "wholly_dividing_is_heap \<equiv> \<forall>A. dividing A \<longrightarrow> heap A"
+  \<comment> \<open>a grouping that divides every adherent is a heap at every time.  A hypothesis until 2026-12-17; now proved, next\<close>
+  "wholly_dividing_is_heap \<equiv> \<forall>A t. dividing A \<longrightarrow> heap t A"
 
-lemma "\<exists>A C t p. C \<noteq> A \<and> heap A \<and> lies_within C A \<and> unified C \<and> mature t p C"
+theorem a_wholly_dividing_grouping_is_a_heap: wholly_dividing_is_heap
+  \<comment> \<open>the divided are not mature (LO7), so nobody's agreement counts and there is no core\<close>
+  unfolding wholly_dividing_is_heap_def heap_def unified_def agreed_on_def shared_by_def
+  using dividing_tradition_has_no_mature_members by blast
+
+lemma "\<exists>A C t p. C \<noteq> A \<and> heap t A \<and> lies_within C A \<and> unified t C \<and> mature t p C"
   \<comment> \<open>a genuine tradition inside a heap, with a mature (so wholehearted) member\<close>
-  nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, expect = genuine] oops
-lemma "\<exists>A C D. rivals_meetable \<and> wholly_dividing_is_heap \<and> heap A \<and> lies_within C A \<and> lies_within D A \<and> unified C \<and> unified D \<and> rival C D"
+  nitpick[satisfy, user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "\<exists>A C D t. rivals_meetable \<and> heap t A \<and> lies_within C A \<and> lies_within D A \<and> unified t C \<and> unified t D \<and> rival C D"
   \<comment> \<open>two traditions inside one heap, rivals to each other and meetable: "there may be rivals in such groups"\<close>
-  nitpick[satisfy, user_axioms, card person = 1, card trad = 3, card doctrine = 1, card time = 1, expect = genuine] oops
-lemma "heap A \<longrightarrow> dividing A"   \<comment> \<open>a heap need not divide every member\<close>
-  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, expect = genuine] oops
+  nitpick[satisfy, user_axioms, box = false, card person = 2, card trad = 3, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "heap t A \<longrightarrow> dividing A"   \<comment> \<open>a heap need not divide every member\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "(\<exists>x. agreed_on t A x) \<longrightarrow> unified t A"   \<comment> \<open>agreement on a core is not yet unity: the relationships are a further matter\<close>
+  nitpick[user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 
 lemma "rivals_meetable \<and> (\<exists>A B. rival A B)"   \<comment> \<open>consistent, with a pair of rivals\<close>
   nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
@@ -585,9 +613,9 @@ text \<open>Tom's worry, 20:31: "haven't we required that all traditions become
   (real_against, holds_up), unchanged above.  It is no longer the test of
   whether something is a tradition.
 
-  Limitations.  (a) put_to_test is a primitive with NO axiom: what a test
-  consists of is not stated.  A meeting with a rival is the paradigm case, but
-  "meeting" is itself open (H4), so it is not defined as dual maturity here.
+  Limitations.  (a) [superseded 2026-12-17, see the last paragraph]
+  put_to_test was a primitive with NO axiom: what a test consists of was not
+  stated.
   The theorems below hold whatever a test is; the checks show only
   consistency.  (b) "Agreement" is carried by every mature member
   experiencing the same lthing, as at level 1; agreeing "axiomatically" and
@@ -620,14 +648,32 @@ text \<open>Tom's worry, 20:31: "haven't we required that all traditions become
   give no evidence, and the 12-16 liberalism check now needs two
   wholehearted mature members beside the divided leader; (4) the record says
   nothing of what the other adherents hold: "not a complete description".
-  Consequences (2) and (3) have NOT been put to Tom.\<close>
+  Consequences (2) and (3) have NOT been put to Tom.
 
-consts
-  put_to_test :: "time \<Rightarrow> trad \<Rightarrow> lthing \<Rightarrow> bool"  \<comment> \<open>at u, A's agreement on x meets a challenge ("a game").  What a challenge consists of is not stated\<close>
+  RULED 2026-12-17 (Tom, 15:54).  Consequences (1) to (3) accepted: "MM only
+  in the evidentiary record"; a grouping all of whose members are divided has
+  no stable agreement, "and thus no tradition, and thus no track record";
+  liberalism "is thus not a tradition in the full sense, but can seem like
+  one and have many of the marks of traditions: just not coherent MM
+  agreement".  And: "tested in this sense is equivalent to dually mature
+  member interactions with outcomes".  So put_to_test is now DEFINED: A's
+  agreement is tested at u when somebody is at u a mature member both of A
+  and of a rival of A.  The outcome is whether that person still shares x
+  (test_passed).  Consequences, checked below: a record needs a rival; every
+  test inside a record is passed, because the tester is one of A's mature
+  members and they agree throughout; a test can be failed, and then the
+  agreement, and the record, end there.  Limitation (d) is superseded too:
+  unified is defined above.  NOT ruled: whether a track record should also
+  require the relationships (sustaining), that is, unity throughout the
+  stretch and not agreement only.  As built it requires agreement only.\<close>
 
-definition agreed_on :: "time \<Rightarrow> trad \<Rightarrow> lthing \<Rightarrow> bool" where
-  \<comment> \<open>at u, x is held in common by A's mature members: at least two, and every one of them experiences x.  Only their agreement is evidentiary (Tom, 2026-12-17)\<close>
-  "agreed_on u A x \<equiv> shared_by {p. mature u p A} u x"
+definition put_to_test :: "time \<Rightarrow> trad \<Rightarrow> lthing \<Rightarrow> bool" where
+  \<comment> \<open>at u, A's agreement on x meets a challenge ("a game"): somebody is a mature member both of A and of a rival of A (Tom, 2026-12-17 15:54).  The same meeting tests everything A's mature members agree on, so x does not appear on the right\<close>
+  "put_to_test u A x \<equiv> \<exists>B p. rival A B \<and> dual u p A B"
+
+definition test_passed :: "time \<Rightarrow> trad \<Rightarrow> lthing \<Rightarrow> bool" where
+  \<comment> \<open>the outcome: at u there is such a meeting, and everyone dually mature in A and a rival still shares x\<close>
+  "test_passed u A x \<equiv> put_to_test u A x \<and> (\<forall>B p. rival A B \<and> dual u p A B \<longrightarrow> experiences u p x)"
 
 definition track_record :: "trad \<Rightarrow> time \<Rightarrow> time \<Rightarrow> lthing \<Rightarrow> bool" where
   \<comment> \<open>from s to t, A's mature members agreed on x throughout, and the agreement was tested at least once\<close>
@@ -671,8 +717,20 @@ theorem what_all_adherents_share_the_mature_agree_on:  \<comment> \<open>added 2
   "shared_by {p. adheres u p A} u x \<and> (\<exists>p q. p \<noteq> q \<and> mature u p A \<and> mature u q A) \<longrightarrow> agreed_on u A x"
   unfolding agreed_on_def shared_by_def using LO9 by blast
 
+theorem a_record_passes_its_tests:  \<comment> \<open>added 2026-12-17: the tester is one of A's mature members, and they agree throughout\<close>
+  "track_record A s t x \<and> le s u \<and> le u t \<and> put_to_test u A x \<longrightarrow> test_passed u A x"
+  unfolding track_record_def agreed_on_def shared_by_def test_passed_def dual_def by blast
+
+theorem a_record_needs_a_rival:  \<comment> \<open>added 2026-12-17: no rival, no game\<close>
+  "has_record t A \<longrightarrow> (\<exists>B. rival A B)"
+  unfolding has_record_def track_record_def put_to_test_def by blast
+
+lemma "put_to_test u A x \<longrightarrow> test_passed u A x"   \<comment> \<open>a test can be failed\<close>
+  nitpick[user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "has_record t A \<longrightarrow> unified t A"   \<comment> \<open>as built, a record does not need the relationships: NOT ruled\<close>
+  nitpick[user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 lemma "\<exists>A s t x. track_record A s t x"   \<comment> \<open>a track record is possible\<close>
-  nitpick[satisfy, user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+  nitpick[satisfy, user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 lemma "\<exists>A s t x. s \<noteq> t \<and> le s t \<and> (\<forall>u. le s u \<and> le u t \<longrightarrow> agreed_on u A x) \<and> \<not> has_record t A"
   \<comment> \<open>old, agreed throughout, never tested: no record\<close>
   nitpick[satisfy, user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 2, card lthing = 1, expect = genuine] oops
@@ -680,10 +738,10 @@ lemma "\<exists>A C t. C \<noteq> A \<and> lies_within C A \<and> has_record t C
   \<comment> \<open>a core with a record inside a larger grouping that has none (Tom, 20:00 and 20:22)\<close>
   nitpick[satisfy, user_axioms, box = false, card person = 3, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 lemma "track_record A s t x \<and> le t v \<longrightarrow> has_record v A"   \<comment> \<open>a record can end: some measure of survival, not permanence\<close>
-  nitpick[user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 2, card lthing = 1, expect = genuine] oops
+  nitpick[user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 2, card lthing = 1, expect = genuine] oops
 lemma "track_record A s t x \<and> rival A B \<longrightarrow> real_against {p. adheres t p A} t x A B"
   \<comment> \<open>the split: a tradition with a record need not be real all things considered\<close>
-  nitpick[user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+  nitpick[user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 2, card lthing = 1, expect = genuine] oops
 lemma "real_against G t x A B \<longrightarrow> has_record t A"   \<comment> \<open>nor does the forward-looking ideal confer a record\<close>
   nitpick[user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 lemma "agreed_on u A x \<longrightarrow> (\<forall>p. adheres u p A \<longrightarrow> experiences u p x)"
@@ -691,9 +749,9 @@ lemma "agreed_on u A x \<longrightarrow> (\<forall>p. adheres u p A \<longrighta
   nitpick[user_axioms, card person = 3, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 lemma "\<exists>A t p. foremost t p A \<and> \<not> whole t p \<and> has_record t A"
   \<comment> \<open>a record, and a leading member who is divided, so foremost and not mature: possible now only beside two wholehearted mature members (changed 2026-12-17)\<close>
-  nitpick[satisfy, user_axioms, card person = 3, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+  nitpick[satisfy, user_axioms, box = false, card person = 3, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 lemma "\<exists>A s t s' t' x. track_record A s t x \<and> track_record A s' t' x \<and> \<not> stretch_within s t s' t' \<and> \<not> stretch_within s' t' s t"
   \<comment> \<open>no precise clock: two records need not be comparable in length\<close>
-  nitpick[satisfy, user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 2, card lthing = 1, expect = genuine] oops
+  nitpick[satisfy, user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 2, card lthing = 1, expect = genuine] oops
 
 end

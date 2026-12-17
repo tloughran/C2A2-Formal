@@ -11,7 +11,7 @@
    "none": 129
   },
   "loughran": {
-   "props": 35,
+   "props": 41,
    "sourced": 12,
    "unsourced": [
     "TI1-TI4",
@@ -33,6 +33,12 @@
     "never_tested_no_record",
     "a_record_needs_mature_members",
     "a_wholly_dividing_grouping_has_no_record",
+    "put_to_test",
+    "test_passed",
+    "unified",
+    "a_wholly_dividing_grouping_is_a_heap",
+    "a_record_passes_its_tests",
+    "a_record_needs_a_rival",
     "a_record_grows",
     "a_tested_part_of_a_record_is_a_record",
     "record without the wager",
@@ -1938,7 +1944,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 628
+    "line": 552
    },
    {
     "id": "track_record",
@@ -1947,7 +1953,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 632
+    "line": 678
    },
    {
     "id": "has_record",
@@ -1956,7 +1962,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 636
+    "line": 682
    },
    {
     "id": "stretch_within",
@@ -1965,7 +1971,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 640
+    "line": 686
    },
    {
     "id": "never_tested_no_record",
@@ -1974,7 +1980,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 644
+    "line": 690
    },
    {
     "id": "a_record_needs_mature_members",
@@ -1983,7 +1989,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 662
+    "line": 708
    },
    {
     "id": "a_wholly_dividing_grouping_has_no_record",
@@ -1992,7 +1998,61 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 666
+    "line": 712
+   },
+   {
+    "id": "put_to_test",
+    "kind": "definition",
+    "plain": "A grouping's agreement is tested when somebody is a mature member both of it and of a rival (Tom, 2026-12-17).",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 670
+   },
+   {
+    "id": "test_passed",
+    "kind": "definition",
+    "plain": "The outcome of a test: everyone dually mature in the grouping and a rival still shares the thing agreed on.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 674
+   },
+   {
+    "id": "unified",
+    "kind": "definition",
+    "plain": "Unity of a tradition, at a time: the mature members agree on a core, and their relationships can sustain collaboration on it (Tom, 2026-12-17).",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 559
+   },
+   {
+    "id": "a_wholly_dividing_grouping_is_a_heap",
+    "kind": "theorem",
+    "plain": "A grouping that divides every adherent is a heap at every time: no mature members, so no core.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 571
+   },
+   {
+    "id": "a_record_passes_its_tests",
+    "kind": "theorem",
+    "plain": "Every test inside a record is passed: the tester is one of the mature members, and they agree throughout.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 720
+   },
+   {
+    "id": "a_record_needs_a_rival",
+    "kind": "theorem",
+    "plain": "No rival, no test, no record.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 724
    },
    {
     "id": "a_record_grows",
@@ -2001,7 +2061,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 651
+    "line": 697
    },
    {
     "id": "a_tested_part_of_a_record_is_a_record",
@@ -2010,7 +2070,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 655
+    "line": 701
    },
    {
     "id": "record without the wager",

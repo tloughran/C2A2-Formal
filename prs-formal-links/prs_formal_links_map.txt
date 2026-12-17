@@ -143,6 +143,12 @@ stretch_within | definition | One stretch of the past lies inside another: the o
 never_tested_no_record | theorem | Old but never tested gives no record: a team that never had a game. | |
 a_record_needs_mature_members | theorem | A record needs at least two mature members. | |
 a_wholly_dividing_grouping_has_no_record | theorem | A grouping that divides every adherent has no mature member and so no record. | |
+put_to_test | definition | A grouping's agreement is tested when somebody is a mature member both of it and of a rival (Tom, 2026-12-17). | |
+test_passed | definition | The outcome of a test: everyone dually mature in the grouping and a rival still shares the thing agreed on. | |
+unified | definition | Unity of a tradition, at a time: the mature members agree on a core, and their relationships can sustain collaboration on it (Tom, 2026-12-17). | |
+a_wholly_dividing_grouping_is_a_heap | theorem | A grouping that divides every adherent is a heap at every time: no mature members, so no core. | |
+a_record_passes_its_tests | theorem | Every test inside a record is passed: the tester is one of the mature members, and they agree throughout. | |
+a_record_needs_a_rival | theorem | No rival, no test, no record. | |
 a_record_grows | theorem | A record lengthens for as long as the agreement goes on. | |
 a_tested_part_of_a_record_is_a_record | theorem | Any part of a record that contains a test is itself a record. | |
 record without the wager | check | A tradition with a track record need not be real all things considered, and need have no mature member. | |
