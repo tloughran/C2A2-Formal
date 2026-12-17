@@ -137,7 +137,7 @@ holds_up | definition | Level 2: all things considered real for a group: shared 
 no_private_perception | theorem | You can experience privately but you cannot perceive privately. | |
 the mirage | check | A group can share a perception that does not hold up. | |
 agreed_on | definition | A grouping agrees on something when its mature members, at least two, all have the experience; only their agreement is evidentiary (Tom, 2026-12-16; changed 2026-12-17). | |
-track_record | definition | Being a tradition looks backward and comes in degrees: over a stretch of the actual past the mature members agreed throughout, and the agreement was tested at least once. | |
+track_record | definition | Being a tradition looks backward and comes in degrees: over a stretch of the actual past the mature members agreed and collaborated throughout (unity), and the agreement was tested at least once. | |
 has_record | definition | At a time, a grouping has some track record reaching up to it: some measure of survival. | |
 stretch_within | definition | One stretch of the past lies inside another: the ordering of records by length, with no clock. | |
 never_tested_no_record | theorem | Old but never tested gives no record: a team that never had a game. | |
@@ -149,6 +149,12 @@ unified | definition | Unity of a tradition, at a time: the mature members agree
 a_wholly_dividing_grouping_is_a_heap | theorem | A grouping that divides every adherent is a heap at every time: no mature members, so no core. | |
 a_record_passes_its_tests | theorem | Every test inside a record is passed: the tester is one of the mature members, and they agree throughout. | |
 a_record_needs_a_rival | theorem | No rival, no test, no record. | |
+a_record_needs_unity | theorem | A record needs unity, theoretical (agreement) and practical (collaboration), up to the time it reaches. | |
+sustaining | definition | The practical side of unity: every mature member stands in collaborative relationships with the others. | |
+actual_adherent | definition | The second sense of adherent: lives by the tradition, rejects none of its core, and collaborates; need not yet share all of the core (Tom, 2026-12-17). | |
+sharing_excludes_rejecting | hypothesis | Nobody rejects what he shares. Not assumed. | |
+the_mature_of_a_unified_tradition_are_actual_adherents | theorem | Given that hypothesis, every mature member of a unified tradition is an actual adherent. | |
+a_test_is_against_a_rival_that_is_met | theorem | Only a rival that can be met figures in a test. | |
 a_record_grows | theorem | A record lengthens for as long as the agreement goes on. | |
 a_tested_part_of_a_record_is_a_record | theorem | Any part of a record that contains a test is itself a record. | |
 record without the wager | check | A tradition with a track record need not be real all things considered, and need have no mature member. | |

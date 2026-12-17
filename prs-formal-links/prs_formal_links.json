@@ -11,7 +11,7 @@
    "none": 129
   },
   "loughran": {
-   "props": 41,
+   "props": 47,
    "sourced": 12,
    "unsourced": [
     "TI1-TI4",
@@ -39,6 +39,12 @@
     "a_wholly_dividing_grouping_is_a_heap",
     "a_record_passes_its_tests",
     "a_record_needs_a_rival",
+    "a_record_needs_unity",
+    "sustaining",
+    "actual_adherent",
+    "sharing_excludes_rejecting",
+    "the_mature_of_a_unified_tradition_are_actual_adherents",
+    "a_test_is_against_a_rival_that_is_met",
     "a_record_grows",
     "a_tested_part_of_a_record_is_a_record",
     "record without the wager",
@@ -1949,11 +1955,11 @@
    {
     "id": "track_record",
     "kind": "definition",
-    "plain": "Being a tradition looks backward and comes in degrees: over a stretch of the actual past the mature members agreed throughout, and the agreement was tested at least once.",
+    "plain": "Being a tradition looks backward and comes in degrees: over a stretch of the actual past the mature members agreed and collaborated throughout (unity), and the agreement was tested at least once.",
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 678
+    "line": 730
    },
    {
     "id": "has_record",
@@ -1962,7 +1968,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 682
+    "line": 734
    },
    {
     "id": "stretch_within",
@@ -1971,7 +1977,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 686
+    "line": 738
    },
    {
     "id": "never_tested_no_record",
@@ -1980,7 +1986,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 690
+    "line": 742
    },
    {
     "id": "a_record_needs_mature_members",
@@ -1989,7 +1995,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 708
+    "line": 760
    },
    {
     "id": "a_wholly_dividing_grouping_has_no_record",
@@ -1998,7 +2004,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 712
+    "line": 764
    },
    {
     "id": "put_to_test",
@@ -2007,7 +2013,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 670
+    "line": 722
    },
    {
     "id": "test_passed",
@@ -2016,7 +2022,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 674
+    "line": 726
    },
    {
     "id": "unified",
@@ -2025,7 +2031,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 559
+    "line": 564
    },
    {
     "id": "a_wholly_dividing_grouping_is_a_heap",
@@ -2034,7 +2040,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 571
+    "line": 576
    },
    {
     "id": "a_record_passes_its_tests",
@@ -2043,7 +2049,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 720
+    "line": 772
    },
    {
     "id": "a_record_needs_a_rival",
@@ -2052,7 +2058,61 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 724
+    "line": 776
+   },
+   {
+    "id": "a_record_needs_unity",
+    "kind": "theorem",
+    "plain": "A record needs unity, theoretical (agreement) and practical (collaboration), up to the time it reaches.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 782
+   },
+   {
+    "id": "sustaining",
+    "kind": "definition",
+    "plain": "The practical side of unity: every mature member stands in collaborative relationships with the others.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 560
+   },
+   {
+    "id": "actual_adherent",
+    "kind": "definition",
+    "plain": "The second sense of adherent: lives by the tradition, rejects none of its core, and collaborates; need not yet share all of the core (Tom, 2026-12-17).",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 605
+   },
+   {
+    "id": "sharing_excludes_rejecting",
+    "kind": "hypothesis",
+    "plain": "Nobody rejects what he shares. Not assumed.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 608
+   },
+   {
+    "id": "the_mature_of_a_unified_tradition_are_actual_adherents",
+    "kind": "theorem",
+    "plain": "Given that hypothesis, every mature member of a unified tradition is an actual adherent.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 612
+   },
+   {
+    "id": "a_test_is_against_a_rival_that_is_met",
+    "kind": "theorem",
+    "plain": "Only a rival that can be met figures in a test.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 790
    },
    {
     "id": "a_record_grows",
@@ -2061,7 +2121,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 697
+    "line": 749
    },
    {
     "id": "a_tested_part_of_a_record_is_a_record",
@@ -2070,7 +2130,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 701
+    "line": 753
    },
    {
     "id": "record without the wager",

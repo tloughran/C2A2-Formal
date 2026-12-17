@@ -2,7 +2,7 @@
 
 As of 2026-12-15. Vault commit `cd9b983`; theory files as in ROOT on 2026-12-14 (16 thinkers). Rows for McGilchrist, Fredrickson, Hawkins, Rohr, Wright and Fields were added 2026-12-15 by transcribing the PRS ids their theory files cite in comments (`inline_rows.py`); they were not re-matched against the triplets, so the coverage shown for those six is a floor. The "What the matching shows" section below was written for the first ten thinkers on 2026-12-11 and has not been revised.
 
-Of the 1342 PRS triplets the vault holds for the 16 thinkers formalized so far, 331 are compressed by at least one formal proposition, 123 more qualify or contest one, and 888 have no formal counterpart yet. Going the other way, 227 of the 289 listed propositions (axioms, definitions, bridges, named assumptions and a few results) have at least one PRS source; the rest come from Tom's rulings or are structural. This document is the one place where triplets and propositions are joined; it takes over from the "Sources:" notes in `Wolfram.thy` and the Sources column in the accounting doc.
+Of the 1342 PRS triplets the vault holds for the 16 thinkers formalized so far, 331 are compressed by at least one formal proposition, 123 more qualify or contest one, and 888 have no formal counterpart yet. Going the other way, 227 of the 295 listed propositions (axioms, definitions, bridges, named assumptions and a few results) have at least one PRS source; the rest come from Tom's rulings or are structural. This document is the one place where triplets and propositions are joined; it takes over from the "Sources:" notes in `Wolfram.thy` and the Sources column in the accounting doc.
 
 ## How to read this
 
@@ -18,7 +18,7 @@ Of the 1342 PRS triplets the vault holds for the 16 thinkers formalized so far, 
 | Thinker | Propositions listed | With a PRS source | Theorems | Triplets in vault | Compressed | Qualify or contest only | No formal counterpart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Levin | 13 | 13 | 10 | 187 | 44 | 14 | 129 |
-| Loughran | 41 | 12 | 49 | 19 | 9 | 0 | 10 |
+| Loughran | 47 | 12 | 52 | 19 | 9 | 0 | 10 |
 | MacIntyre | 8 | 8 | 3 | 8 | 3 | 2 | 3 |
 | Friston | 13 | 13 | 5 | 106 | 23 | 8 | 75 |
 | Stump | 11 | 11 | 7 | 50 | 19 | 4 | 27 |
@@ -33,7 +33,7 @@ Of the 1342 PRS triplets the vault holds for the 16 thinkers formalized so far, 
 | Rohr | 13 | 13 | 6 | 132 | 28 | 15 | 89 |
 | Wright | 10 | 10 | 6 | 100 | 17 | 13 | 70 |
 | Fields | 14 | 11 | 7 | 12 | 9 | 1 | 2 |
-| All 16 | 229 | 187 | 160 | 1342 | 331 | 123 | 888 |
+| All 16 | 235 | 187 | 163 | 1342 | 331 | 123 | 888 |
 
 The integration files add 60 bridges and named assumptions (40 with a PRS source) and 85 theorems. A triplet counts as compressed if any proposition compresses it, a bridge included.
 
@@ -351,20 +351,26 @@ These are the largest uncovered groups that read as first principles, so they ar
 | no_private_perception (Loughran.thy:438) | theorem | You can experience privately but you cannot perceive privately. | none in the vault |  |
 | the mirage | check | A group can share a perception that does not hold up. | none in the vault |  |
 | agreed_on (Loughran.thy:552) | definition | A grouping agrees on something when its mature members, at least two, all have the experience; only their agreement is evidentiary (Tom, 2026-12-16; changed 2026-12-17). | none in the vault |  |
-| track_record (Loughran.thy:678) | definition | Being a tradition looks backward and comes in degrees: over a stretch of the actual past the mature members agreed throughout, and the agreement was tested at least once. | none in the vault |  |
-| has_record (Loughran.thy:682) | definition | At a time, a grouping has some track record reaching up to it: some measure of survival. | none in the vault |  |
-| stretch_within (Loughran.thy:686) | definition | One stretch of the past lies inside another: the ordering of records by length, with no clock. | none in the vault |  |
-| never_tested_no_record (Loughran.thy:690) | theorem | Old but never tested gives no record: a team that never had a game. | none in the vault |  |
-| a_record_needs_mature_members (Loughran.thy:708) | theorem | A record needs at least two mature members. | none in the vault |  |
-| a_wholly_dividing_grouping_has_no_record (Loughran.thy:712) | theorem | A grouping that divides every adherent has no mature member and so no record. | none in the vault |  |
-| put_to_test (Loughran.thy:670) | definition | A grouping's agreement is tested when somebody is a mature member both of it and of a rival (Tom, 2026-12-17). | none in the vault |  |
-| test_passed (Loughran.thy:674) | definition | The outcome of a test: everyone dually mature in the grouping and a rival still shares the thing agreed on. | none in the vault |  |
-| unified (Loughran.thy:559) | definition | Unity of a tradition, at a time: the mature members agree on a core, and their relationships can sustain collaboration on it (Tom, 2026-12-17). | none in the vault |  |
-| a_wholly_dividing_grouping_is_a_heap (Loughran.thy:571) | theorem | A grouping that divides every adherent is a heap at every time: no mature members, so no core. | none in the vault |  |
-| a_record_passes_its_tests (Loughran.thy:720) | theorem | Every test inside a record is passed: the tester is one of the mature members, and they agree throughout. | none in the vault |  |
-| a_record_needs_a_rival (Loughran.thy:724) | theorem | No rival, no test, no record. | none in the vault |  |
-| a_record_grows (Loughran.thy:697) | theorem | A record lengthens for as long as the agreement goes on. | none in the vault |  |
-| a_tested_part_of_a_record_is_a_record (Loughran.thy:701) | theorem | Any part of a record that contains a test is itself a record. | none in the vault |  |
+| track_record (Loughran.thy:730) | definition | Being a tradition looks backward and comes in degrees: over a stretch of the actual past the mature members agreed and collaborated throughout (unity), and the agreement was tested at least once. | none in the vault |  |
+| has_record (Loughran.thy:734) | definition | At a time, a grouping has some track record reaching up to it: some measure of survival. | none in the vault |  |
+| stretch_within (Loughran.thy:738) | definition | One stretch of the past lies inside another: the ordering of records by length, with no clock. | none in the vault |  |
+| never_tested_no_record (Loughran.thy:742) | theorem | Old but never tested gives no record: a team that never had a game. | none in the vault |  |
+| a_record_needs_mature_members (Loughran.thy:760) | theorem | A record needs at least two mature members. | none in the vault |  |
+| a_wholly_dividing_grouping_has_no_record (Loughran.thy:764) | theorem | A grouping that divides every adherent has no mature member and so no record. | none in the vault |  |
+| put_to_test (Loughran.thy:722) | definition | A grouping's agreement is tested when somebody is a mature member both of it and of a rival (Tom, 2026-12-17). | none in the vault |  |
+| test_passed (Loughran.thy:726) | definition | The outcome of a test: everyone dually mature in the grouping and a rival still shares the thing agreed on. | none in the vault |  |
+| unified (Loughran.thy:564) | definition | Unity of a tradition, at a time: the mature members agree on a core, and their relationships can sustain collaboration on it (Tom, 2026-12-17). | none in the vault |  |
+| a_wholly_dividing_grouping_is_a_heap (Loughran.thy:576) | theorem | A grouping that divides every adherent is a heap at every time: no mature members, so no core. | none in the vault |  |
+| a_record_passes_its_tests (Loughran.thy:772) | theorem | Every test inside a record is passed: the tester is one of the mature members, and they agree throughout. | none in the vault |  |
+| a_record_needs_a_rival (Loughran.thy:776) | theorem | No rival, no test, no record. | none in the vault |  |
+| a_record_needs_unity (Loughran.thy:782) | theorem | A record needs unity, theoretical (agreement) and practical (collaboration), up to the time it reaches. | none in the vault |  |
+| sustaining (Loughran.thy:560) | definition | The practical side of unity: every mature member stands in collaborative relationships with the others. | none in the vault |  |
+| actual_adherent (Loughran.thy:605) | definition | The second sense of adherent: lives by the tradition, rejects none of its core, and collaborates; need not yet share all of the core (Tom, 2026-12-17). | none in the vault |  |
+| sharing_excludes_rejecting (Loughran.thy:608) | hypothesis | Nobody rejects what he shares. Not assumed. | none in the vault |  |
+| the_mature_of_a_unified_tradition_are_actual_adherents (Loughran.thy:612) | theorem | Given that hypothesis, every mature member of a unified tradition is an actual adherent. | none in the vault |  |
+| a_test_is_against_a_rival_that_is_met (Loughran.thy:790) | theorem | Only a rival that can be met figures in a test. | none in the vault |  |
+| a_record_grows (Loughran.thy:749) | theorem | A record lengthens for as long as the agreement goes on. | none in the vault |  |
+| a_tested_part_of_a_record_is_a_record (Loughran.thy:753) | theorem | Any part of a record that contains a test is itself a record. | none in the vault |  |
 | record without the wager | check | A tradition with a track record need not be real all things considered, and need have no mature member. | none in the vault |  |
 | conversion is possible | check | A mature member of one tradition can later be mature in another and no longer in the first. | [PRS-06](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/loughran/prs_triplets.md?plain=1#L65), [PRS-15](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/loughran/prs_triplets.md?plain=1#L146) |  |
 | Rosati (Loughran.thy:135) | theorem | Letting any one fully informed verdict settle the good absolutely is inconsistent once two such verdicts split. | none in the vault |  |
@@ -411,17 +417,20 @@ These are the largest uncovered groups that read as first principles, so they ar
 | real_against_sym (Loughran.thy:470) |  | real_against, dual, informed, judges |  |
 | a_dividing_tradition_is_nobodys_rival (Loughran.thy:504) | if meeting means dual maturity, a tradition that keeps its own adherents divided can be met by no one, so it is no one's rival | dual, dividing, LO7, LO9 |  |
 | what_lies_within_a_wholly_dividing_grouping_is_wholly_dividing (Loughran.thy:547) | dividing says EVERY adherent is divided, so it passes to every part. This is about the limiting case only, NOT about heaps in general (Tom, 20:00) | dividing |  |
-| a_wholly_dividing_grouping_is_a_heap (Loughran.thy:571) | the divided are not mature (LO7), so nobody's agreement counts and there is no core | LO7, unified, agreed_on, shared_by, dividing, LO9 |  |
-| never_tested_no_record (Loughran.thy:690) | "a team that's old but never had a game" | track_record |  |
-| a_record_is_agreed_throughout (Loughran.thy:694) |  | track_record |  |
-| a_record_grows (Loughran.thy:697) | a record lengthens for as long as the agreement goes on; this is where the single line of the past (TI4) is used | TI1-TI4, track_record |  |
-| a_tested_part_of_a_record_is_a_record (Loughran.thy:701) |  | track_record, stretch_within, TI1-TI4 |  |
-| stretch_within_trans (Loughran.thy:705) |  | stretch_within, TI1-TI4 |  |
-| a_record_needs_mature_members (Loughran.thy:708) | added 2026-12-17: only mature members' agreement is evidentiary, and it takes two to share | has_record, track_record, agreed_on, shared_by, TI1-TI4 |  |
-| a_wholly_dividing_grouping_has_no_record (Loughran.thy:712) | added 2026-12-17: whoever is divided is not mature (LO7), so a grouping that divides every adherent has no mature member and no record | LO7, has_record, track_record, agreed_on, shared_by, TI1-TI4, LO9, dividing |  |
-| what_all_adherents_share_the_mature_agree_on (Loughran.thy:716) | added 2026-12-17: the 12-16 notion gives today's, where there are two mature members; not the other way round (check below) | agreed_on, shared_by, LO9 |  |
-| a_record_passes_its_tests (Loughran.thy:720) | added 2026-12-17: the tester is one of A's mature members, and they agree throughout | track_record, agreed_on, shared_by, test_passed, dual |  |
-| a_record_needs_a_rival (Loughran.thy:724) | added 2026-12-17: no rival, no game | has_record, track_record, put_to_test |  |
+| a_wholly_dividing_grouping_is_a_heap (Loughran.thy:576) | the divided are not mature (LO7), so nobody's agreement counts and there is no core | LO7, unified, agreed_on, shared_by, dividing, LO9 |  |
+| the_mature_of_a_unified_tradition_are_actual_adherents (Loughran.thy:612) |  | unified, sustaining, actual_adherent, agreed_on, shared_by, LO9 |  |
+| never_tested_no_record (Loughran.thy:742) | "a team that's old but never had a game" | track_record |  |
+| a_record_is_agreed_throughout (Loughran.thy:746) |  | track_record |  |
+| a_record_grows (Loughran.thy:749) | a record lengthens for as long as the agreement goes on; this is where the single line of the past (TI4) is used | TI1-TI4, track_record |  |
+| a_tested_part_of_a_record_is_a_record (Loughran.thy:753) |  | track_record, stretch_within, TI1-TI4 |  |
+| stretch_within_trans (Loughran.thy:757) |  | stretch_within, TI1-TI4 |  |
+| a_record_needs_mature_members (Loughran.thy:760) | added 2026-12-17: only mature members' agreement is evidentiary, and it takes two to share | has_record, track_record, agreed_on, shared_by, TI1-TI4 |  |
+| a_wholly_dividing_grouping_has_no_record (Loughran.thy:764) | added 2026-12-17: whoever is divided is not mature (LO7), so a grouping that divides every adherent has no mature member and no record | LO7, has_record, track_record, agreed_on, shared_by, TI1-TI4, LO9, dividing |  |
+| what_all_adherents_share_the_mature_agree_on (Loughran.thy:768) | added 2026-12-17: the 12-16 notion gives today's, where there are two mature members; not the other way round (check below) | agreed_on, shared_by, LO9 |  |
+| a_record_passes_its_tests (Loughran.thy:772) | added 2026-12-17: the tester is one of A's mature members, and they agree throughout | track_record, agreed_on, shared_by, test_passed, dual |  |
+| a_record_needs_a_rival (Loughran.thy:776) | added 2026-12-17: no rival, no game | has_record, track_record, put_to_test |  |
+| a_record_needs_unity (Loughran.thy:782) | added 2026-12-17 16:23: "track record requires unity" | has_record, track_record, unified, TI1-TI4 |  |
+| a_test_is_against_a_rival_that_is_met (Loughran.thy:790) | meeting and testing are one notion (Tom, 16:23): only a rival that can be met figures in evidence | put_to_test |  |
 
 ### Every triplet, with the propositions that compress it
 

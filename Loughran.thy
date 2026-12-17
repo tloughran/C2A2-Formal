@@ -554,7 +554,12 @@ definition agreed_on :: "time \<Rightarrow> trad \<Rightarrow> lthing \<Rightarr
   "agreed_on u A x \<equiv> shared_by {p. mature u p A} u x"
 
 consts
-  sustaining :: "time \<Rightarrow> trad \<Rightarrow> bool"   \<comment> \<open>at t, the relationships among A's mature members are capable of sustaining collaboration on what they agree on.  A primitive with NO axiom\<close>
+  collaborates :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> bool"   \<comment> \<open>at t, p's relationships with A's mature members are capable of sustaining collaboration on what those members agree on.  A primitive with NO axiom\<close>
+  rejects      :: "time \<Rightarrow> person \<Rightarrow> lthing \<Rightarrow> bool"  \<comment> \<open>at t, p disagrees with x.  Not sharing x is NOT rejecting it: p may not yet have entertained it, or be in via, thinking it through (Tom, 2026-12-17 16:23).  NO axiom\<close>
+
+definition sustaining :: "time \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>the practical side of unity: at t every mature member of A stands in collaborative relationships with the others.  "Agreement is the theoretical side; collaboration is the practical side."  Only the relationships among the mature are evidentiary; keeping a tradition ALIVE needs more (with apprentices, students, maturing members), and "a tradition can be a tradition and still die out" (Tom, 16:23).  A primitive until 16:23; Claude's choice to define it from collaborates\<close>
+  "sustaining t A \<equiv> \<forall>p. mature t p A \<longrightarrow> collaborates t p A"
 
 definition unified :: "time \<Rightarrow> trad \<Rightarrow> bool" where
   \<comment> \<open>at t, A has the unity of a tradition proper: its mature members agree on something, and their relationships can sustain collaboration on it (Tom, 2026-12-17 15:54)\<close>
@@ -583,6 +588,39 @@ lemma "heap t A \<longrightarrow> dividing A"   \<comment> \<open>a heap need no
   nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 lemma "(\<exists>x. agreed_on t A x) \<longrightarrow> unified t A"   \<comment> \<open>agreement on a core is not yet unity: the relationships are a further matter\<close>
   nitpick[user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+
+text \<open>The two senses of adherent (Tom, 2026-12-16 20:11, ruled essential
+  20:22; defined 2026-12-17 16:23): "adherents have no disagreements on core
+  principles, plus collaborative relationships.  Seems a workable definition
+  to me.  But I may not disagree because I have not yet entertained some
+  principle, or am in via, thinking it through ... still an adherent."
+  adheres stays as the apparent sense (lives by A).  actual_adherent is the
+  second sense.  It asks for NO REJECTION of the core, not for sharing it.
+  Claude's choices, not ruled: an actual adherent is also an adherent in the
+  apparent sense; there must be a core to be an actual adherent of; and
+  "what one shares one does not reject" is left as a hypothesis, not an
+  axiom, though without it a mature member is not provably an actual
+  adherent.\<close>
+
+definition actual_adherent :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> bool" where
+  "actual_adherent t p A \<equiv> adheres t p A \<and> (\<exists>x. agreed_on t A x) \<and> (\<forall>x. agreed_on t A x \<longrightarrow> \<not> rejects t p x) \<and> collaborates t p A"
+
+definition sharing_excludes_rejecting :: bool where
+  \<comment> \<open>a hypothesis, not asserted: nobody rejects what he shares\<close>
+  "sharing_excludes_rejecting \<equiv> \<forall>t p x. experiences t p x \<longrightarrow> \<not> rejects t p x"
+
+theorem the_mature_of_a_unified_tradition_are_actual_adherents:
+  "sharing_excludes_rejecting \<and> unified t A \<and> mature t p A \<longrightarrow> actual_adherent t p A"
+  unfolding sharing_excludes_rejecting_def unified_def sustaining_def actual_adherent_def agreed_on_def shared_by_def
+  using LO9 by blast
+
+lemma "\<exists>t p A x. actual_adherent t p A \<and> agreed_on t A x \<and> \<not> experiences t p x \<and> \<not> mature t p A"
+  \<comment> \<open>in via: an actual adherent, not mature, who does not yet share a core principle and does not reject it\<close>
+  nitpick[satisfy, user_axioms, box = false, card person = 3, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "adheres t p A \<longrightarrow> actual_adherent t p A"   \<comment> \<open>the two senses come apart\<close>
+  nitpick[user_axioms, box = false, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "unified t A \<and> mature t p A \<longrightarrow> actual_adherent t p A"   \<comment> \<open>without the hypothesis this does not follow: nothing yet says the mature do not reject what they share\<close>
+  nitpick[user_axioms, box = false, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 
 lemma "rivals_meetable \<and> (\<exists>A B. rival A B)"   \<comment> \<open>consistent, with a pair of rivals\<close>
   nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
@@ -665,7 +703,21 @@ text \<open>Tom's worry, 20:31: "haven't we required that all traditions become
   agreement, and the record, end there.  Limitation (d) is superseded too:
   unified is defined above.  NOT ruled: whether a track record should also
   require the relationships (sustaining), that is, unity throughout the
-  stretch and not agreement only.  As built it requires agreement only.\<close>
+  stretch and not agreement only.  As built it requires agreement only.
+
+  RULED 2026-12-17 (Tom, 16:23): "relationship requirement must also be met.
+  These principles are both theoretical and practical: agreement is the
+  theoretical side; collaboration is the practical side."  "Track record
+  requires unity."  So a record now needs agreement AND sustaining at every
+  time of its stretch.  Also ruled: one dually mature member is enough for a
+  test; the outcome of a test is whether the tester still shares the core
+  ("not trivial and not previously recognized by me"); meeting a rival and
+  testing against it are one notion.  On H4 he wrote: "disagree with the
+  hypothesis, I think.  Every rival in the relevant, potentially evidentiary
+  sense, can be met; otherwise, they are not possibly evidentiary."  Claude
+  could not tell whether this asserts H4 for every rival or only for those
+  that figure in evidence, so H4 is still NOT asserted; meetable is defined
+  below and every rival that figures in a test is shown to be met.\<close>
 
 definition put_to_test :: "time \<Rightarrow> trad \<Rightarrow> lthing \<Rightarrow> bool" where
   \<comment> \<open>at u, A's agreement on x meets a challenge ("a game"): somebody is a mature member both of A and of a rival of A (Tom, 2026-12-17 15:54).  The same meeting tests everything A's mature members agree on, so x does not appear on the right\<close>
@@ -676,8 +728,8 @@ definition test_passed :: "time \<Rightarrow> trad \<Rightarrow> lthing \<Righta
   "test_passed u A x \<equiv> put_to_test u A x \<and> (\<forall>B p. rival A B \<and> dual u p A B \<longrightarrow> experiences u p x)"
 
 definition track_record :: "trad \<Rightarrow> time \<Rightarrow> time \<Rightarrow> lthing \<Rightarrow> bool" where
-  \<comment> \<open>from s to t, A's mature members agreed on x throughout, and the agreement was tested at least once\<close>
-  "track_record A s t x \<equiv> le s t \<and> (\<forall>u. le s u \<and> le u t \<longrightarrow> agreed_on u A x) \<and> (\<exists>u. le s u \<and> le u t \<and> put_to_test u A x)"
+  \<comment> \<open>from s to t, A's mature members agreed on x and stood in collaborative relationships throughout (unity, theoretical and practical), and the agreement was tested at least once\<close>
+  "track_record A s t x \<equiv> le s t \<and> (\<forall>u. le s u \<and> le u t \<longrightarrow> agreed_on u A x \<and> sustaining u A) \<and> (\<exists>u. le s u \<and> le u t \<and> put_to_test u A x)"
 
 definition has_record :: "time \<Rightarrow> trad \<Rightarrow> bool" where
   \<comment> \<open>at t, A has some track record reaching up to t: "some measure of survival"\<close>
@@ -695,7 +747,7 @@ theorem a_record_is_agreed_throughout: "track_record A s t x \<and> le s u \<and
   unfolding track_record_def by blast
 
 theorem a_record_grows:  \<comment> \<open>a record lengthens for as long as the agreement goes on; this is where the single line of the past (TI4) is used\<close>
-  "track_record A s t x \<and> le t v \<and> (\<forall>u. le t u \<and> le u v \<longrightarrow> agreed_on u A x) \<longrightarrow> track_record A s v x"
+  "track_record A s t x \<and> le t v \<and> (\<forall>u. le t u \<and> le u v \<longrightarrow> agreed_on u A x \<and> sustaining u A) \<longrightarrow> track_record A s v x"
   unfolding track_record_def by (meson TI2 TI4)
 
 theorem a_tested_part_of_a_record_is_a_record:
@@ -727,8 +779,17 @@ theorem a_record_needs_a_rival:  \<comment> \<open>added 2026-12-17: no rival, n
 
 lemma "put_to_test u A x \<longrightarrow> test_passed u A x"   \<comment> \<open>a test can be failed\<close>
   nitpick[user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
-lemma "has_record t A \<longrightarrow> unified t A"   \<comment> \<open>as built, a record does not need the relationships: NOT ruled\<close>
-  nitpick[user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+theorem a_record_needs_unity:  \<comment> \<open>added 2026-12-17 16:23: "track record requires unity"\<close>
+  "has_record t A \<longrightarrow> unified t A"
+  unfolding has_record_def track_record_def unified_def using TI1 by blast
+
+definition meetable :: "trad \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>A and B can be met: on some course, at some time, somebody is dually mature in the two\<close>
+  "meetable A B \<equiv> \<exists>t p. dual t p A B"
+
+theorem a_test_is_against_a_rival_that_is_met:  \<comment> \<open>meeting and testing are one notion (Tom, 16:23): only a rival that can be met figures in evidence\<close>
+  "put_to_test u A x \<longrightarrow> (\<exists>B. rival A B \<and> meetable A B)"
+  unfolding put_to_test_def meetable_def by blast
 lemma "\<exists>A s t x. track_record A s t x"   \<comment> \<open>a track record is possible\<close>
   nitpick[satisfy, user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 lemma "\<exists>A s t x. s \<noteq> t \<and> le s t \<and> (\<forall>u. le s u \<and> le u t \<longrightarrow> agreed_on u A x) \<and> \<not> has_record t A"
