@@ -11,7 +11,7 @@
    "none": 129
   },
   "loughran": {
-   "props": 25,
+   "props": 33,
    "sourced": 12,
    "unsourced": [
     "TI1-TI4",
@@ -26,6 +26,14 @@
     "holds_up",
     "no_private_perception",
     "the mirage",
+    "agreed_on",
+    "track_record",
+    "has_record",
+    "stretch_within",
+    "never_tested_no_record",
+    "a_record_grows",
+    "a_tested_part_of_a_record_is_a_record",
+    "record without the wager",
     "Rosati"
    ],
    "triplets": 19,
@@ -1916,6 +1924,78 @@
     "id": "the mirage",
     "kind": "check",
     "plain": "A group can share a perception that does not hold up.",
+    "src": [],
+    "qual": [],
+    "file": null,
+    "line": null
+   },
+   {
+    "id": "agreed_on",
+    "kind": "definition",
+    "plain": "A grouping agrees on something when its whole body of adherents, at least two, all have the experience (Tom, 2026-12-16).",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 612
+   },
+   {
+    "id": "track_record",
+    "kind": "definition",
+    "plain": "Being a tradition looks backward and comes in degrees: over a stretch of the actual past the adherents agreed throughout, and the agreement was tested at least once.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 616
+   },
+   {
+    "id": "has_record",
+    "kind": "definition",
+    "plain": "At a time, a grouping has some track record reaching up to it: some measure of survival.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 620
+   },
+   {
+    "id": "stretch_within",
+    "kind": "definition",
+    "plain": "One stretch of the past lies inside another: the ordering of records by length, with no clock.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 624
+   },
+   {
+    "id": "never_tested_no_record",
+    "kind": "theorem",
+    "plain": "Old but never tested gives no record: a team that never had a game.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 628
+   },
+   {
+    "id": "a_record_grows",
+    "kind": "theorem",
+    "plain": "A record lengthens for as long as the agreement goes on.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 635
+   },
+   {
+    "id": "a_tested_part_of_a_record_is_a_record",
+    "kind": "theorem",
+    "plain": "Any part of a record that contains a test is itself a record.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 639
+   },
+   {
+    "id": "record without the wager",
+    "kind": "check",
+    "plain": "A tradition with a track record need not be real all things considered, and need have no mature member.",
     "src": [],
     "qual": [],
     "file": null,

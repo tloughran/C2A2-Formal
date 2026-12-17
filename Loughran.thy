@@ -561,4 +561,110 @@ lemma "rivals_meetable \<and> (\<exists>A B. rival A B)"   \<comment> \<open>con
 lemma rivals_meetable   \<comment> \<open>not forced by the axioms as they stand\<close>
   nitpick[user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 
+section \<open>Track record: what makes a grouping a tradition (Tom, 2026-12-16 20:31; agreed 21:02)\<close>
+
+text \<open>Tom's worry, 20:31: "haven't we required that all traditions become
+  ultimately stable traditions?  That seems too strong ... just as stability
+  has a frequency (stands for so long: on whose timescale?), so must surviving
+  challenge have a clock, and not a precise one.  It's a spectrum ... some
+  measure of survival is always present in any claim to tradition.  'Old, but
+  never been tested ever' can only be characteristic of partial conditions for
+  the emergence of tradition.  A team that's old but never had a game ... not
+  obviously a team."
+
+  Agreed 21:02: two things that level 2 ran together are separated.
+
+  BEING A TRADITION looks backward and comes in degrees.  A grouping has a
+  track record over a stretch of the actual past (from s to t; the past of t
+  is a single line by TI4) when its whole body of adherents agreed on x at
+  every time in the stretch, and the agreement was put to a test at least
+  once in it.  One stretch is at least as long as another when it contains it
+  (stretch_within): an ordering, no clock.
+
+  REAL, ALL THINGS CONSIDERED looks forward and is an ideal: the wager
+  (real_against, holds_up), unchanged above.  It is no longer the test of
+  whether something is a tradition.
+
+  Limitations.  (a) put_to_test is a primitive with NO axiom: what a test
+  consists of is not stated.  A meeting with a rival is the paradigm case, but
+  "meeting" is itself open (H4), so it is not defined as dual maturity here.
+  The theorems below hold whatever a test is; the checks show only
+  consistency.  (b) "Agreement" is carried by every adherent experiencing the
+  same lthing, as at level 1; agreeing "axiomatically" and "relationally" is
+  not expressed.  (c) Tom's two senses of adherent (20:11, ruled essential
+  20:22) get no new predicate: when a core C lies within a larger grouping A,
+  the adherents of C are the actual adherents and the adherents of A the
+  apparent ones.  Division among persons is the failure of agreed_on;
+  division within a person is not whole.  (d) unified / heap are left as they
+  were.  Whether "has a track record" should replace unified is not ruled.
+  (e) Definitions only: no axiom is added.
+
+  Foremost (Tom, 21:02: "yes to foremost").  LO7 stands: a mature member is
+  wholehearted.  The leading members of a tradition that divides its own
+  adherents within themselves (Tom's case: liberalism) are therefore foremost,
+  most advanced thus far, and not mature.  Nothing new is needed for this;
+  the checks below show that such a tradition can still have a track
+  record.\<close>
+
+consts
+  put_to_test :: "time \<Rightarrow> trad \<Rightarrow> lthing \<Rightarrow> bool"  \<comment> \<open>at u, A's agreement on x meets a challenge ("a game").  What a challenge consists of is not stated\<close>
+
+definition agreed_on :: "time \<Rightarrow> trad \<Rightarrow> lthing \<Rightarrow> bool" where
+  \<comment> \<open>at u, x is held in common by A's whole body of adherents: at least two, and every one of them experiences x\<close>
+  "agreed_on u A x \<equiv> shared_by {p. adheres u p A} u x"
+
+definition track_record :: "trad \<Rightarrow> time \<Rightarrow> time \<Rightarrow> lthing \<Rightarrow> bool" where
+  \<comment> \<open>from s to t, A's adherents agreed on x throughout, and the agreement was tested at least once\<close>
+  "track_record A s t x \<equiv> le s t \<and> (\<forall>u. le s u \<and> le u t \<longrightarrow> agreed_on u A x) \<and> (\<exists>u. le s u \<and> le u t \<and> put_to_test u A x)"
+
+definition has_record :: "time \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>at t, A has some track record reaching up to t: "some measure of survival"\<close>
+  "has_record t A \<equiv> \<exists>s x. track_record A s t x"
+
+definition stretch_within :: "time \<Rightarrow> time \<Rightarrow> time \<Rightarrow> time \<Rightarrow> bool" where
+  \<comment> \<open>the stretch from s' to t' lies inside the stretch from s to t\<close>
+  "stretch_within s' t' s t \<equiv> le s s' \<and> le s' t' \<and> le t' t"
+
+theorem never_tested_no_record:  \<comment> \<open>"a team that's old but never had a game"\<close>
+  "(\<forall>u. \<not> put_to_test u A x) \<longrightarrow> \<not> track_record A s t x"
+  unfolding track_record_def by blast
+
+theorem a_record_is_agreed_throughout: "track_record A s t x \<and> le s u \<and> le u t \<longrightarrow> agreed_on u A x"
+  unfolding track_record_def by blast
+
+theorem a_record_grows:  \<comment> \<open>a record lengthens for as long as the agreement goes on; this is where the single line of the past (TI4) is used\<close>
+  "track_record A s t x \<and> le t v \<and> (\<forall>u. le t u \<and> le u v \<longrightarrow> agreed_on u A x) \<longrightarrow> track_record A s v x"
+  unfolding track_record_def by (meson TI2 TI4)
+
+theorem a_tested_part_of_a_record_is_a_record:
+  "track_record A s t x \<and> stretch_within s' t' s t \<and> (\<exists>u. le s' u \<and> le u t' \<and> put_to_test u A x) \<longrightarrow> track_record A s' t' x"
+  unfolding track_record_def stretch_within_def by (meson TI2)
+
+theorem stretch_within_trans: "stretch_within a b c d \<and> stretch_within c d e f \<longrightarrow> stretch_within a b e f"
+  unfolding stretch_within_def by (meson TI2)
+
+lemma "\<exists>A s t x. track_record A s t x"   \<comment> \<open>a track record is possible\<close>
+  nitpick[satisfy, user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "\<exists>A s t x. s \<noteq> t \<and> le s t \<and> (\<forall>u. le s u \<and> le u t \<longrightarrow> agreed_on u A x) \<and> \<not> has_record t A"
+  \<comment> \<open>old, agreed throughout, never tested: no record\<close>
+  nitpick[satisfy, user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 2, card lthing = 1, expect = genuine] oops
+lemma "\<exists>A C t. C \<noteq> A \<and> lies_within C A \<and> has_record t C \<and> \<not> has_record t A"
+  \<comment> \<open>a core with a record inside a larger grouping that has none (Tom, 20:00 and 20:22)\<close>
+  nitpick[satisfy, user_axioms, box = false, card person = 3, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "track_record A s t x \<and> le t v \<longrightarrow> has_record v A"   \<comment> \<open>a record can end: some measure of survival, not permanence\<close>
+  nitpick[user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 2, card lthing = 1, expect = genuine] oops
+lemma "track_record A s t x \<and> rival A B \<longrightarrow> real_against {p. adheres t p A} t x A B"
+  \<comment> \<open>the split: a tradition with a record need not be real all things considered\<close>
+  nitpick[user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "real_against G t x A B \<longrightarrow> has_record t A"   \<comment> \<open>nor does the forward-looking ideal confer a record\<close>
+  nitpick[user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "has_record t A \<longrightarrow> (\<exists>p. mature t p A)"   \<comment> \<open>a tradition with a record need have no mature member\<close>
+  nitpick[user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "\<exists>A t p. foremost t p A \<and> \<not> whole t p \<and> has_record t A"
+  \<comment> \<open>liberalism on Tom's ruling: a record, and a leading member who is divided, so foremost and not mature\<close>
+  nitpick[satisfy, user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "\<exists>A s t s' t' x. track_record A s t x \<and> track_record A s' t' x \<and> \<not> stretch_within s t s' t' \<and> \<not> stretch_within s' t' s t"
+  \<comment> \<open>no precise clock: two records need not be comparable in length\<close>
+  nitpick[satisfy, user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 2, card lthing = 1, expect = genuine] oops
+
 end

@@ -136,6 +136,14 @@ real_against | definition | The perception wager against one rival tradition: so
 holds_up | definition | Level 2: all things considered real for a group: shared now and real against every rival of its tradition (stable against all comers). | |
 no_private_perception | theorem | You can experience privately but you cannot perceive privately. | |
 the mirage | check | A group can share a perception that does not hold up. | |
+agreed_on | definition | A grouping agrees on something when its whole body of adherents, at least two, all have the experience (Tom, 2026-12-16). | |
+track_record | definition | Being a tradition looks backward and comes in degrees: over a stretch of the actual past the adherents agreed throughout, and the agreement was tested at least once. | |
+has_record | definition | At a time, a grouping has some track record reaching up to it: some measure of survival. | |
+stretch_within | definition | One stretch of the past lies inside another: the ordering of records by length, with no clock. | |
+never_tested_no_record | theorem | Old but never tested gives no record: a team that never had a game. | |
+a_record_grows | theorem | A record lengthens for as long as the agreement goes on. | |
+a_tested_part_of_a_record_is_a_record | theorem | Any part of a record that contains a test is itself a record. | |
+record without the wager | check | A tradition with a track record need not be real all things considered, and need have no mature member. | |
 conversion is possible | check | A mature member of one tradition can later be mature in another and no longer in the first. | 6 15 |
 Rosati | theorem | Letting any one fully informed verdict settle the good absolutely is inconsistent once two such verdicts split. | |
 @arkanihamed

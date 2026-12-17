@@ -255,3 +255,9 @@ Source: full-read triage of the 580 triplets the first pass (12-10/11, first lin
 | Levin | LV6 has one failure mode (decoupling); PRS-184 adds wrong goal content (bad set point) | 184, 128, 48 | Free |
 | Levin | Aging as a still-coupled collective whose set point decays cannot be stated without time | 48, 51 | With "time in Levin" |
 | Levin | PRS-151 ("how much and what kind") favours the partial-order reading of the spectrum | 151 | Evidence for section 1 (spectrum) |
+
+## 10. Loughran: track record vs the wager (added 2026-12-16, 21:10)
+
+**RULED 2026-12-16 21:02 (Tom: "agreed, as you've described it; yes to foremost").** Being a tradition is backward-looking and graded (a track record: agreed throughout a stretch of the actual past, tested at least once); real all things considered is the forward-looking wager, no longer the test of tradition; LO7 stands and the leading members of a self-dividing tradition are `foremost`, not mature; H4 `rivals_meetable` stays a hypothesis. Built in `Loughran.thy` (last section), definitions only, clean build exit 0. This is section 1 (strict vs graded) answered "graded" in his own theory.
+
+Left open by the build, not ruled: what a test consists of (`put_to_test` is a bare primitive); whether "has a track record" replaces `unified`; whether a record should need agreement of the WHOLE body of adherents (as built) or of a core within it; whether the gloss on `dividing` (liberalism as its example) should move.

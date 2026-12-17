@@ -1,0 +1,15 @@
+Running Obj_Broken3 ...
+Obj_Broken3 FAILED (see also "isabelle build_log -H Error Obj_Broken3")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 650 of "~/C2A2-Formal/Fields_checks/obj/broken3/Loughran.thy")
+*** Failed to apply initial proof method (line 630 of "~/C2A2-Formal/Fields_checks/obj/broken3/Loughran.thy"):
+*** goal (1 subgoal):
+***  1. (∀u. ¬ put_to_test u A x) ⟶
+***     ¬ (le s t ∧
+***        (∀u. le s u ∧ le u t ⟶
+***             agreed_on u A
+***              x))
+*** At command "by" (line 630 of "~/C2A2-Formal/Fields_checks/obj/broken3/Loughran.thy")
+Unfinished session(s): Obj_Broken3
+0:00:32 elapsed time, 0:00:53 cpu time, factor 1.67
+EXIT 1
