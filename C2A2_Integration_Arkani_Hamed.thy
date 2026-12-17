@@ -8,8 +8,11 @@ text \<open>C2A2 v0.4 -- Arkani-Hamed against Wolfram and Hoffman: spacetime wit
 
   NO new bridge axiom.  A1-A10 are definitions, assumed only inside the
   theorems that name them.  A2 and A6 were restated and A9, A10 added on
-  2026-12-17.  Tom has ruled on the restating of A2 and A6 and on nothing
-  else here.
+  2026-12-17.  Tom's rulings that day: A2 and A6 speak of variation across
+  kinds only (13:46); "every construct varies across kinds" is too strong
+  (14:02), so A2 and A6 now speak of items in space and time only, and his
+  own wording, "some constructs vary across kinds", is a theorem below; A10
+  stays here as an assumption and not in Wolfram.thy (14:02).
 
   Result in one line: all three hold that spacetime is not fundamental, and
   the collision this file used to prove between them is gone.  For Wolfram
@@ -39,9 +42,9 @@ definition wa_same_spacetime :: bool where
   \<comment> \<open>A1: Wolfram and Arkani-Hamed mean the same by "an item in space and time"\<close>
   "wa_same_spacetime \<equiv> \<forall>x. wspatiotemporal x \<longleftrightarrow> aspatiotemporal (wa x)"
 
-definition constructs_vary_across_kinds :: bool where
-  \<comment> \<open>A2 (restated 2026-12-17): what an observer makes of its sample is there for that kind of observer and not for every kind\<close>
-  "constructs_vary_across_kinds \<equiv> \<forall>x a. construct_of x a \<longrightarrow> varies_across_kinds (wa x)"
+definition spacetime_varies_across_kinds :: bool where
+  \<comment> \<open>A2 (restated 2026-12-17, twice): items in space and time are there for observers like us and not for every kind of observer.  Says nothing of other constructs: some may be common to every kind\<close>
+  "spacetime_varies_across_kinds \<equiv> \<forall>x. wspatiotemporal x \<longrightarrow> varies_across_kinds (wa x)"
 
 definition wa_same_fundamental :: bool where
   \<comment> \<open>A3: the two mean the same by "fundamental"\<close>
@@ -55,9 +58,9 @@ definition ha_same_spacetime :: bool where
   \<comment> \<open>A5: Hoffman and Arkani-Hamed mean the same by "an item in space and time"\<close>
   "ha_same_spacetime \<equiv> \<forall>x. spatiotemporal x \<longleftrightarrow> aspatiotemporal (ha x)"
 
-definition icons_vary_across_kinds :: bool where
-  \<comment> \<open>A6 (restated 2026-12-17): an icon is there for one kind of agent and not for every kind\<close>
-  "icons_vary_across_kinds \<equiv> \<forall>x a. icon_of x a \<longrightarrow> varies_across_kinds (ha x)"
+definition hspacetime_varies_across_kinds :: bool where
+  \<comment> \<open>A6 (restated 2026-12-17, twice): items in space and time are there for one kind of agent and not for every kind.  Says nothing of other icons\<close>
+  "hspacetime_varies_across_kinds \<equiv> \<forall>x. spatiotemporal x \<longrightarrow> varies_across_kinds (ha x)"
 
 definition ha_same_fundamental :: bool where
   \<comment> \<open>A7: the two mean the same by "fundamental"\<close>
@@ -82,17 +85,17 @@ lemma True
 lemma "wa_same_spacetime \<and> wa_same_fundamental \<and> ruliad_is_a_geometry \<and> (\<exists>x. wspatiotemporal x)"
   \<comment> \<open>one spacetime, one sense of "fundamental", and the ruliad as the geometry behind it\<close>
   nitpick[satisfy, user_axioms, card hob = 1, card kob = 1, card wob = 3, card aob = 3, card atheory = 1, card htime = 1, card ktime = 1, card wtime = 1, expect = genuine] oops
-lemma "constructs_vary_across_kinds \<and> (\<exists>x. wspatiotemporal x)"   \<comment> \<open>A2 alone is harmless\<close>
+lemma "spacetime_varies_across_kinds \<and> (\<exists>x. wspatiotemporal x)"   \<comment> \<open>A2 alone is harmless\<close>
   nitpick[satisfy, user_axioms, card hob = 1, card kob = 1, card wob = 3, card aob = 2, card atheory = 1, card htime = 1, card ktime = 1, card wtime = 1, expect = genuine] oops
-lemma "wa_same_spacetime \<and> constructs_vary_across_kinds \<and> like_us_agree_up_to_frame \<and> (\<exists>x. wspatiotemporal x)"
+lemma "wa_same_spacetime \<and> spacetime_varies_across_kinds \<and> like_us_agree_up_to_frame \<and> (\<exists>x. wspatiotemporal x)"
   \<comment> \<open>THE COLLISION IS GONE: one spacetime, made by observers like us and by no other kind, the same for all of them up to frame, and fixed by a geometry\<close>
   nitpick[satisfy, user_axioms, card hob = 1, card kob = 1, card wob = 3, card aob = 2, card atheory = 1, card htime = 1, card ktime = 1, card wtime = 1, expect = genuine] oops
 lemma "ha_same_spacetime \<and> ha_same_fundamental \<and> geometries_are_agents \<and> (\<exists>x. spatiotemporal x)"
   \<comment> \<open>physics from consciousness: an item in space and time derived from a geometry that is an agent\<close>
   nitpick[satisfy, user_axioms, card hob = 2, card kob = 1, card wob = 1, card aob = 2, card atheory = 1, card htime = 1, card ktime = 1, card wtime = 1, expect = genuine] oops
-lemma "icons_vary_across_kinds \<and> (\<exists>x. spatiotemporal x)"   \<comment> \<open>A6 alone is harmless\<close>
+lemma "hspacetime_varies_across_kinds \<and> (\<exists>x. spatiotemporal x)"   \<comment> \<open>A6 alone is harmless\<close>
   nitpick[satisfy, user_axioms, card hob = 2, card kob = 1, card wob = 1, card aob = 2, card atheory = 1, card htime = 1, card ktime = 1, card wtime = 1, expect = genuine] oops
-lemma "ha_same_spacetime \<and> icons_vary_across_kinds \<and> (\<exists>x. spatiotemporal x)"
+lemma "ha_same_spacetime \<and> hspacetime_varies_across_kinds \<and> (\<exists>x. spatiotemporal x)"
   \<comment> \<open>the same for Hoffman: one spacetime, icons for one kind of agent, fixed by a geometry\<close>
   nitpick[satisfy, user_axioms, card hob = 2, card kob = 1, card wob = 1, card aob = 2, card atheory = 1, card htime = 1, card ktime = 1, card wtime = 1, expect = genuine] oops
 
@@ -100,15 +103,15 @@ section \<open>Where Arkani-Hamed would part from the other two, and only under 
 
 theorem collision_only_under_A9_wolfram:
   \<comment> \<open>Wolfram's spacetime is there for observers like us and not for every kind; if what a geometry fixes is there for every kind, the two are not one spacetime\<close>
-  "wa_same_spacetime \<and> constructs_vary_across_kinds \<and> no_parameter_no_variation \<and> (\<exists>x. wspatiotemporal x) \<longrightarrow> False"
-  unfolding wa_same_spacetime_def constructs_vary_across_kinds_def no_parameter_no_variation_def
-  by (metis WO3 AH2 AH7)
+  "wa_same_spacetime \<and> spacetime_varies_across_kinds \<and> no_parameter_no_variation \<and> (\<exists>x. wspatiotemporal x) \<longrightarrow> False"
+  unfolding wa_same_spacetime_def spacetime_varies_across_kinds_def no_parameter_no_variation_def
+  by (metis AH2 AH7)
 
 theorem collision_only_under_A9_hoffman:
   \<comment> \<open>Hoffman's spacetime is icons on one kind of agent's interface; the same conditional collision\<close>
-  "ha_same_spacetime \<and> icons_vary_across_kinds \<and> no_parameter_no_variation \<and> (\<exists>x. spatiotemporal x) \<longrightarrow> False"
-  unfolding ha_same_spacetime_def icons_vary_across_kinds_def no_parameter_no_variation_def
-  by (metis HO1 AH2 AH7)
+  "ha_same_spacetime \<and> hspacetime_varies_across_kinds \<and> no_parameter_no_variation \<and> (\<exists>x. spatiotemporal x) \<longrightarrow> False"
+  unfolding ha_same_spacetime_def hspacetime_varies_across_kinds_def no_parameter_no_variation_def
+  by (metis AH2 AH7)
 
 section \<open>Where they agree, given the assumptions named\<close>
 
@@ -118,6 +121,17 @@ theorem spacetime_is_derived_on_both_readings:
      \<longrightarrow> \<not> wbasic x \<and> \<not> abasic (wa x) \<and> (\<exists>a. like_us a \<and> construct_of x a) \<and> (\<exists>g. geom g \<and> derived_from (wa x) g)"
   unfolding wa_same_spacetime_def
   by (metis WO3 AH1 AH2 AH6 spacetime_is_not_fundamental Wolfram.spacetime_is_not_fundamental)
+
+theorem some_constructs_vary_across_kinds:
+  \<comment> \<open>Tom's own wording of A2 (2026-12-17, 14:02), as a consequence: if anything is in space and time, some construct varies across kinds\<close>
+  "spacetime_varies_across_kinds \<and> (\<exists>x. wspatiotemporal x) \<longrightarrow> (\<exists>x a. construct_of x a \<and> varies_across_kinds (wa x))"
+  unfolding spacetime_varies_across_kinds_def
+  by (metis WO3)
+
+theorem some_icons_vary_across_kinds:
+  "hspacetime_varies_across_kinds \<and> (\<exists>x. spatiotemporal x) \<longrightarrow> (\<exists>x a. icon_of x a \<and> varies_across_kinds (ha x))"
+  unfolding hspacetime_varies_across_kinds_def
+  by (metis HO1)
 
 theorem made_in_common_and_fixed_by_a_geometry:
   \<comment> \<open>added 2026-12-17: what observers like us make in common, up to frame, is fixed by a geometry through a derivation with no onlooker parameter\<close>
@@ -145,7 +159,9 @@ section \<open>What does NOT follow (nitpick must find a countermodel)\<close>
 
 lemma "no_parameter_no_variation"   \<comment> \<open>A9 is not a theorem: nothing in Arkani-Hamed's theory now gives the old AH7\<close>
   nitpick[user_axioms, card hob = 1, card kob = 1, card wob = 1, card aob = 2, card atheory = 1, card htime = 1, card ktime = 1, card wtime = 1, expect = genuine] oops
-lemma "wa_same_spacetime \<longrightarrow> constructs_vary_across_kinds"   \<comment> \<open>sharing a spacetime does not force the across-kinds reading of constructs\<close>
+lemma "spacetime_varies_across_kinds \<longrightarrow> (\<forall>x a. construct_of x a \<longrightarrow> varies_across_kinds (wa x))"   \<comment> \<open>A2 does not say EVERY construct varies across kinds: one common to every kind is possible\<close>
+  nitpick[user_axioms, card hob = 1, card kob = 1, card wob = 3, card aob = 2, card atheory = 1, card htime = 1, card ktime = 1, card wtime = 1, expect = genuine] oops
+lemma "wa_same_spacetime \<longrightarrow> spacetime_varies_across_kinds"   \<comment> \<open>sharing a spacetime does not force the across-kinds reading\<close>
   nitpick[user_axioms, card hob = 1, card kob = 1, card wob = 2, card aob = 2, card atheory = 1, card htime = 1, card ktime = 1, card wtime = 1, expect = genuine] oops
 lemma "wa_same_spacetime \<longrightarrow> like_us_agree_up_to_frame"   \<comment> \<open>nor does it force agreement among observers like us: A10 is an assumption\<close>
   nitpick[user_axioms, card hob = 1, card kob = 1, card wob = 3, card aob = 2, card atheory = 1, card htime = 1, card ktime = 1, card wtime = 1, expect = genuine] oops

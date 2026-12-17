@@ -287,11 +287,11 @@ W6 ruliad_is_mind_at_large | assumption | Wolfram's whole and Kastrup's whole ar
 W7 one_way_reach | assumption | Some agent has another within reach, and not the other way round. | |
 W8 tw_keeps_order | assumption | Before and after are the same for Hoffman and Wolfram. | |
 A1 wa_same_spacetime | assumption | Wolfram and Arkani-Hamed mean the same by "an item in space and time". | wolfram:1 arkanihamed:1 |
-A2 constructs_vary_across_kinds | assumption | What an observer makes of its sample is there for that kind of observer and not for every kind. | wolfram:6 | arkanihamed:21
+A2 spacetime_varies_across_kinds | assumption | Items in space and time are there for observers like us and not for every kind of observer. | wolfram:6 | arkanihamed:21
 A3 wa_same_fundamental | assumption | Wolfram and Arkani-Hamed mean the same by "fundamental". | |
 A4 ruliad_is_a_geometry | assumption | The ruliad is one of the positive geometries. | |
 A5 ha_same_spacetime | assumption | Hoffman and Arkani-Hamed mean the same by "an item in space and time". | hoffman:4 arkanihamed:1 |
-A6 icons_vary_across_kinds | assumption | An icon is there for one kind of agent and not for every kind. | hoffman:42 |
+A6 hspacetime_varies_across_kinds | assumption | Items in space and time are there for one kind of agent and not for every kind. | hoffman:42 |
 A7 ha_same_fundamental | assumption | Hoffman and Arkani-Hamed mean the same by "fundamental". | |
 A8 geometries_are_agents | assumption | Every positive geometry is a conscious agent seen from outside. | arkanihamed:3 |
 A9 no_parameter_no_variation | assumption | What is derived with no onlooker parameter is there for every kind of observer (the old AH7). | |

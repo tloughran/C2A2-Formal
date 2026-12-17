@@ -3741,12 +3741,12 @@
     ],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 38
+    "line": 41
    },
    {
-    "id": "A2 constructs_vary_across_kinds",
+    "id": "A2 spacetime_varies_across_kinds",
     "kind": "assumption",
-    "plain": "What an observer makes of its sample is there for that kind of observer and not for every kind.",
+    "plain": "Items in space and time are there for observers like us and not for every kind of observer.",
     "src": [
      "wolfram:PRS-06"
     ],
@@ -3754,7 +3754,7 @@
      "arkanihamed:PRS-21"
     ],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 42
+    "line": 45
    },
    {
     "id": "A3 wa_same_fundamental",
@@ -3763,7 +3763,7 @@
     "src": [],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 46
+    "line": 49
    },
    {
     "id": "A4 ruliad_is_a_geometry",
@@ -3772,7 +3772,7 @@
     "src": [],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 50
+    "line": 53
    },
    {
     "id": "A5 ha_same_spacetime",
@@ -3784,18 +3784,18 @@
     ],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 54
+    "line": 57
    },
    {
-    "id": "A6 icons_vary_across_kinds",
+    "id": "A6 hspacetime_varies_across_kinds",
     "kind": "assumption",
-    "plain": "An icon is there for one kind of agent and not for every kind.",
+    "plain": "Items in space and time are there for one kind of agent and not for every kind.",
     "src": [
      "hoffman:PRS-42"
     ],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 58
+    "line": 61
    },
    {
     "id": "A7 ha_same_fundamental",
@@ -3804,7 +3804,7 @@
     "src": [],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 62
+    "line": 65
    },
    {
     "id": "A8 geometries_are_agents",
@@ -3815,7 +3815,7 @@
     ],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 66
+    "line": 69
    },
    {
     "id": "A9 no_parameter_no_variation",
@@ -3824,7 +3824,7 @@
     "src": [],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 70
+    "line": 73
    },
    {
     "id": "A10 like_us_agree_up_to_frame",
@@ -3833,7 +3833,7 @@
     "src": [],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 74
+    "line": 77
    }
   ]
  },
@@ -7629,7 +7629,7 @@
      "T3 icons_are_appearances",
      "T4 icons_only",
      "W5 icons_are_constructs",
-     "A6 icons_vary_across_kinds"
+     "A6 hspacetime_varies_across_kinds"
     ],
     "qualifies": []
    },
@@ -8807,7 +8807,7 @@
      "WO4",
      "WO9",
      "W5 icons_are_constructs",
-     "A2 constructs_vary_across_kinds"
+     "A2 spacetime_varies_across_kinds"
     ],
     "qualifies": []
    },
@@ -9674,7 +9674,7 @@
      "spacetime_is_derived_with_no_onlooker_parameter"
     ],
     "qualifies": [
-     "A2 constructs_vary_across_kinds"
+     "A2 spacetime_varies_across_kinds"
     ]
    },
    "PRS-22": {

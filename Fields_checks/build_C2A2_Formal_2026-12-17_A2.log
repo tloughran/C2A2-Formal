@@ -1,0 +1,7 @@
+Running C2A2_Formal ...
+C2A2_Formal FAILED (see also "isabelle build_log -H Error C2A2_Formal")
+*** exception Interrupt_Breakdown raised (line 77 of "./basis/PolyMLException.sml")
+*** At command "nitpick" (line 124 of "~/C2A2-Formal/C2A2_Integration_FEP.thy")
+Unfinished session(s): C2A2_Formal
+0:02:25 elapsed time, 0:03:16 cpu time, factor 1.35
+EXIT 1
