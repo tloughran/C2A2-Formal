@@ -1,0 +1,9 @@
+Running C2A2_Formal ...
+C2A2_Formal FAILED (see also "isabelle build_log -H Error C2A2_Formal")
+*** Unexpected outcome: "potential"
+*** At command "nitpick" (line 70 of "~/C2A2-Formal/C2A2_Integration_Wolfram.thy")
+*** Unexpected outcome: "potential"
+*** At command "nitpick" (line 66 of "~/C2A2-Formal/C2A2_Integration_Wolfram.thy")
+Unfinished session(s): C2A2_Formal
+0:03:11 elapsed time, 0:03:14 cpu time, factor 1.02
+EXIT 1

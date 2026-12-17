@@ -11,7 +11,8 @@ text \<open>C2A2 v0.4 -- Arkani-Hamed against Wolfram and Hoffman: spacetime wit
   2026-12-17.  Tom's rulings that day: A2 and A6 speak of variation across
   kinds only (13:46); "every construct varies across kinds" is too strong
   (14:02), so A2 and A6 now speak of items in space and time only, and his
-  own wording, "some constructs vary across kinds", is a theorem below; A10
+  own wording, "some constructs vary across kinds", is a theorem below (agreed
+  14:22, for A6 too); A10
   stays here as an assumption and not in Wolfram.thy (14:02).
 
   Result in one line: all three hold that spacetime is not fundamental, and

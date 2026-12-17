@@ -576,9 +576,9 @@ text \<open>Tom's worry, 20:31: "haven't we required that all traditions become
 
   BEING A TRADITION looks backward and comes in degrees.  A grouping has a
   track record over a stretch of the actual past (from s to t; the past of t
-  is a single line by TI4) when its whole body of adherents agreed on x at
-  every time in the stretch, and the agreement was put to a test at least
-  once in it.  One stretch is at least as long as another when it contains it
+  is a single line by TI4) when its mature members, at least two, agreed on
+  x at every time in the stretch, and the agreement was put to a test at
+  least once in it.  One stretch is at least as long as another when it contains it
   (stretch_within): an ordering, no clock.
 
   REAL, ALL THINGS CONSIDERED looks forward and is an ideal: the wager
@@ -589,13 +589,13 @@ text \<open>Tom's worry, 20:31: "haven't we required that all traditions become
   consists of is not stated.  A meeting with a rival is the paradigm case, but
   "meeting" is itself open (H4), so it is not defined as dual maturity here.
   The theorems below hold whatever a test is; the checks show only
-  consistency.  (b) "Agreement" is carried by every adherent experiencing the
-  same lthing, as at level 1; agreeing "axiomatically" and "relationally" is
-  not expressed.  (c) Tom's two senses of adherent (20:11, ruled essential
+  consistency.  (b) "Agreement" is carried by every mature member
+  experiencing the same lthing, as at level 1; agreeing "axiomatically" and
+  "relationally" is not expressed.  (c) Tom's two senses of adherent (20:11, ruled essential
   20:22) get no new predicate: when a core C lies within a larger grouping A,
   the adherents of C are the actual adherents and the adherents of A the
-  apparent ones.  Division among persons is the failure of agreed_on;
-  division within a person is not whole.  (d) unified / heap are left as they
+  apparent ones.  Division among persons is, for the mature, the failure of
+  agreed_on; division within a person is not whole.  (d) unified / heap are left as they
   were.  Whether "has a track record" should replace unified is not ruled.
   (e) Definitions only: no axiom is added.
 
@@ -604,17 +604,33 @@ text \<open>Tom's worry, 20:31: "haven't we required that all traditions become
   adherents within themselves (Tom's case: liberalism) are therefore foremost,
   most advanced thus far, and not mature.  Nothing new is needed for this;
   the checks below show that such a tradition can still have a track
-  record.\<close>
+  record.
+
+  CHANGED 2026-12-17 (Tom, 14:22): "An evidentiary record never needs the
+  whole body of adherents to agree.  That would make every adherent a mature
+  member, wouldn't it?  Only MM agreement is evidentiary, and thus belongs
+  in an evidentiary record.  Such a record is not a complete description."
+  As built on 12-16 a record needed every adherent to agree, which gave
+  every adherent the standing of a mature member and let one novice's
+  dissent erase a record.  agreed_on now speaks of the mature members only.
+  Consequences, all checked below: (1) a record needs mature members, at
+  least two (the 12-16 check that it needs none is withdrawn); (2) a
+  grouping that divides EVERY adherent has no record, by LO7 and LO9; so
+  (3) the leading members of such a grouping, being foremost and not mature,
+  give no evidence, and the 12-16 liberalism check now needs two
+  wholehearted mature members beside the divided leader; (4) the record says
+  nothing of what the other adherents hold: "not a complete description".
+  Consequences (2) and (3) have NOT been put to Tom.\<close>
 
 consts
   put_to_test :: "time \<Rightarrow> trad \<Rightarrow> lthing \<Rightarrow> bool"  \<comment> \<open>at u, A's agreement on x meets a challenge ("a game").  What a challenge consists of is not stated\<close>
 
 definition agreed_on :: "time \<Rightarrow> trad \<Rightarrow> lthing \<Rightarrow> bool" where
-  \<comment> \<open>at u, x is held in common by A's whole body of adherents: at least two, and every one of them experiences x\<close>
-  "agreed_on u A x \<equiv> shared_by {p. adheres u p A} u x"
+  \<comment> \<open>at u, x is held in common by A's mature members: at least two, and every one of them experiences x.  Only their agreement is evidentiary (Tom, 2026-12-17)\<close>
+  "agreed_on u A x \<equiv> shared_by {p. mature u p A} u x"
 
 definition track_record :: "trad \<Rightarrow> time \<Rightarrow> time \<Rightarrow> lthing \<Rightarrow> bool" where
-  \<comment> \<open>from s to t, A's adherents agreed on x throughout, and the agreement was tested at least once\<close>
+  \<comment> \<open>from s to t, A's mature members agreed on x throughout, and the agreement was tested at least once\<close>
   "track_record A s t x \<equiv> le s t \<and> (\<forall>u. le s u \<and> le u t \<longrightarrow> agreed_on u A x) \<and> (\<exists>u. le s u \<and> le u t \<and> put_to_test u A x)"
 
 definition has_record :: "time \<Rightarrow> trad \<Rightarrow> bool" where
@@ -643,6 +659,18 @@ theorem a_tested_part_of_a_record_is_a_record:
 theorem stretch_within_trans: "stretch_within a b c d \<and> stretch_within c d e f \<longrightarrow> stretch_within a b e f"
   unfolding stretch_within_def by (meson TI2)
 
+theorem a_record_needs_mature_members:  \<comment> \<open>added 2026-12-17: only mature members' agreement is evidentiary, and it takes two to share\<close>
+  "has_record t A \<longrightarrow> (\<exists>p q. p \<noteq> q \<and> mature t p A \<and> mature t q A)"
+  unfolding has_record_def track_record_def agreed_on_def shared_by_def using TI1 by blast
+
+theorem a_wholly_dividing_grouping_has_no_record:  \<comment> \<open>added 2026-12-17: whoever is divided is not mature (LO7), so a grouping that divides every adherent has no mature member and no record\<close>
+  "dividing A \<longrightarrow> \<not> has_record t A"
+  using a_record_needs_mature_members LO7 LO9 unfolding dividing_def by blast
+
+theorem what_all_adherents_share_the_mature_agree_on:  \<comment> \<open>added 2026-12-17: the 12-16 notion gives today's, where there are two mature members; not the other way round (check below)\<close>
+  "shared_by {p. adheres u p A} u x \<and> (\<exists>p q. p \<noteq> q \<and> mature u p A \<and> mature u q A) \<longrightarrow> agreed_on u A x"
+  unfolding agreed_on_def shared_by_def using LO9 by blast
+
 lemma "\<exists>A s t x. track_record A s t x"   \<comment> \<open>a track record is possible\<close>
   nitpick[satisfy, user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 lemma "\<exists>A s t x. s \<noteq> t \<and> le s t \<and> (\<forall>u. le s u \<and> le u t \<longrightarrow> agreed_on u A x) \<and> \<not> has_record t A"
@@ -658,11 +686,12 @@ lemma "track_record A s t x \<and> rival A B \<longrightarrow> real_against {p. 
   nitpick[user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 lemma "real_against G t x A B \<longrightarrow> has_record t A"   \<comment> \<open>nor does the forward-looking ideal confer a record\<close>
   nitpick[user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
-lemma "has_record t A \<longrightarrow> (\<exists>p. mature t p A)"   \<comment> \<open>a tradition with a record need have no mature member\<close>
-  nitpick[user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "agreed_on u A x \<longrightarrow> (\<forall>p. adheres u p A \<longrightarrow> experiences u p x)"
+  \<comment> \<open>"not a complete description" (Tom, 2026-12-17): the mature can agree while another adherent does not share it\<close>
+  nitpick[user_axioms, card person = 3, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 lemma "\<exists>A t p. foremost t p A \<and> \<not> whole t p \<and> has_record t A"
-  \<comment> \<open>liberalism on Tom's ruling: a record, and a leading member who is divided, so foremost and not mature\<close>
-  nitpick[satisfy, user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+  \<comment> \<open>a record, and a leading member who is divided, so foremost and not mature: possible now only beside two wholehearted mature members (changed 2026-12-17)\<close>
+  nitpick[satisfy, user_axioms, card person = 3, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 lemma "\<exists>A s t s' t' x. track_record A s t x \<and> track_record A s' t' x \<and> \<not> stretch_within s t s' t' \<and> \<not> stretch_within s' t' s t"
   \<comment> \<open>no precise clock: two records need not be comparable in length\<close>
   nitpick[satisfy, user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 2, card lthing = 1, expect = genuine] oops

@@ -11,7 +11,7 @@
    "none": 129
   },
   "loughran": {
-   "props": 33,
+   "props": 35,
    "sourced": 12,
    "unsourced": [
     "TI1-TI4",
@@ -31,6 +31,8 @@
     "has_record",
     "stretch_within",
     "never_tested_no_record",
+    "a_record_needs_mature_members",
+    "a_wholly_dividing_grouping_has_no_record",
     "a_record_grows",
     "a_tested_part_of_a_record_is_a_record",
     "record without the wager",
@@ -1932,20 +1934,20 @@
    {
     "id": "agreed_on",
     "kind": "definition",
-    "plain": "A grouping agrees on something when its whole body of adherents, at least two, all have the experience (Tom, 2026-12-16).",
+    "plain": "A grouping agrees on something when its mature members, at least two, all have the experience; only their agreement is evidentiary (Tom, 2026-12-16; changed 2026-12-17).",
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 612
+    "line": 628
    },
    {
     "id": "track_record",
     "kind": "definition",
-    "plain": "Being a tradition looks backward and comes in degrees: over a stretch of the actual past the adherents agreed throughout, and the agreement was tested at least once.",
+    "plain": "Being a tradition looks backward and comes in degrees: over a stretch of the actual past the mature members agreed throughout, and the agreement was tested at least once.",
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 616
+    "line": 632
    },
    {
     "id": "has_record",
@@ -1954,7 +1956,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 620
+    "line": 636
    },
    {
     "id": "stretch_within",
@@ -1963,7 +1965,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 624
+    "line": 640
    },
    {
     "id": "never_tested_no_record",
@@ -1972,7 +1974,25 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 628
+    "line": 644
+   },
+   {
+    "id": "a_record_needs_mature_members",
+    "kind": "theorem",
+    "plain": "A record needs at least two mature members.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 662
+   },
+   {
+    "id": "a_wholly_dividing_grouping_has_no_record",
+    "kind": "theorem",
+    "plain": "A grouping that divides every adherent has no mature member and so no record.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 666
    },
    {
     "id": "a_record_grows",
@@ -1981,7 +2001,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 635
+    "line": 651
    },
    {
     "id": "a_tested_part_of_a_record_is_a_record",
@@ -1990,7 +2010,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 639
+    "line": 655
    },
    {
     "id": "record without the wager",
@@ -3741,7 +3761,7 @@
     ],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 41
+    "line": 42
    },
    {
     "id": "A2 spacetime_varies_across_kinds",
@@ -3754,7 +3774,7 @@
      "arkanihamed:PRS-21"
     ],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 45
+    "line": 46
    },
    {
     "id": "A3 wa_same_fundamental",
@@ -3763,7 +3783,7 @@
     "src": [],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 49
+    "line": 50
    },
    {
     "id": "A4 ruliad_is_a_geometry",
@@ -3772,7 +3792,7 @@
     "src": [],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 53
+    "line": 54
    },
    {
     "id": "A5 ha_same_spacetime",
@@ -3784,7 +3804,7 @@
     ],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 57
+    "line": 58
    },
    {
     "id": "A6 hspacetime_varies_across_kinds",
@@ -3795,7 +3815,7 @@
     ],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 61
+    "line": 62
    },
    {
     "id": "A7 ha_same_fundamental",
@@ -3804,7 +3824,7 @@
     "src": [],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 65
+    "line": 66
    },
    {
     "id": "A8 geometries_are_agents",
@@ -3815,7 +3835,7 @@
     ],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 69
+    "line": 70
    },
    {
     "id": "A9 no_parameter_no_variation",
@@ -3824,7 +3844,7 @@
     "src": [],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 73
+    "line": 74
    },
    {
     "id": "A10 like_us_agree_up_to_frame",
@@ -3833,7 +3853,7 @@
     "src": [],
     "qual": [],
     "file": "C2A2_Integration_Arkani_Hamed.thy",
-    "line": 77
+    "line": 78
    }
   ]
  },

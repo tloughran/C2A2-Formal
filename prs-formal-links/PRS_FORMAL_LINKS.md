@@ -2,7 +2,7 @@
 
 As of 2026-12-15. Vault commit `cd9b983`; theory files as in ROOT on 2026-12-14 (16 thinkers). Rows for McGilchrist, Fredrickson, Hawkins, Rohr, Wright and Fields were added 2026-12-15 by transcribing the PRS ids their theory files cite in comments (`inline_rows.py`); they were not re-matched against the triplets, so the coverage shown for those six is a floor. The "What the matching shows" section below was written for the first ten thinkers on 2026-12-11 and has not been revised.
 
-Of the 1342 PRS triplets the vault holds for the 16 thinkers formalized so far, 331 are compressed by at least one formal proposition, 123 more qualify or contest one, and 888 have no formal counterpart yet. Going the other way, 227 of the 281 listed propositions (axioms, definitions, bridges, named assumptions and a few results) have at least one PRS source; the rest come from Tom's rulings or are structural. This document is the one place where triplets and propositions are joined; it takes over from the "Sources:" notes in `Wolfram.thy` and the Sources column in the accounting doc.
+Of the 1342 PRS triplets the vault holds for the 16 thinkers formalized so far, 331 are compressed by at least one formal proposition, 123 more qualify or contest one, and 888 have no formal counterpart yet. Going the other way, 227 of the 283 listed propositions (axioms, definitions, bridges, named assumptions and a few results) have at least one PRS source; the rest come from Tom's rulings or are structural. This document is the one place where triplets and propositions are joined; it takes over from the "Sources:" notes in `Wolfram.thy` and the Sources column in the accounting doc.
 
 ## How to read this
 
@@ -18,7 +18,7 @@ Of the 1342 PRS triplets the vault holds for the 16 thinkers formalized so far, 
 | Thinker | Propositions listed | With a PRS source | Theorems | Triplets in vault | Compressed | Qualify or contest only | No formal counterpart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Levin | 13 | 13 | 10 | 187 | 44 | 14 | 129 |
-| Loughran | 33 | 12 | 43 | 19 | 9 | 0 | 10 |
+| Loughran | 35 | 12 | 46 | 19 | 9 | 0 | 10 |
 | MacIntyre | 8 | 8 | 3 | 8 | 3 | 2 | 3 |
 | Friston | 13 | 13 | 5 | 106 | 23 | 8 | 75 |
 | Stump | 11 | 11 | 7 | 50 | 19 | 4 | 27 |
@@ -33,7 +33,7 @@ Of the 1342 PRS triplets the vault holds for the 16 thinkers formalized so far, 
 | Rohr | 13 | 13 | 6 | 132 | 28 | 15 | 89 |
 | Wright | 10 | 10 | 6 | 100 | 17 | 13 | 70 |
 | Fields | 14 | 11 | 7 | 12 | 9 | 1 | 2 |
-| All 16 | 221 | 187 | 154 | 1342 | 331 | 123 | 888 |
+| All 16 | 223 | 187 | 157 | 1342 | 331 | 123 | 888 |
 
 The integration files add 60 bridges and named assumptions (40 with a PRS source) and 85 theorems. A triplet counts as compressed if any proposition compresses it, a bridge included.
 
@@ -350,13 +350,15 @@ These are the largest uncovered groups that read as first principles, so they ar
 | holds_up (Loughran.thy:431) | definition | Level 2: all things considered real for a group: shared now and real against every rival of its tradition (stable against all comers). | none in the vault |  |
 | no_private_perception (Loughran.thy:438) | theorem | You can experience privately but you cannot perceive privately. | none in the vault |  |
 | the mirage | check | A group can share a perception that does not hold up. | none in the vault |  |
-| agreed_on (Loughran.thy:612) | definition | A grouping agrees on something when its whole body of adherents, at least two, all have the experience (Tom, 2026-12-16). | none in the vault |  |
-| track_record (Loughran.thy:616) | definition | Being a tradition looks backward and comes in degrees: over a stretch of the actual past the adherents agreed throughout, and the agreement was tested at least once. | none in the vault |  |
-| has_record (Loughran.thy:620) | definition | At a time, a grouping has some track record reaching up to it: some measure of survival. | none in the vault |  |
-| stretch_within (Loughran.thy:624) | definition | One stretch of the past lies inside another: the ordering of records by length, with no clock. | none in the vault |  |
-| never_tested_no_record (Loughran.thy:628) | theorem | Old but never tested gives no record: a team that never had a game. | none in the vault |  |
-| a_record_grows (Loughran.thy:635) | theorem | A record lengthens for as long as the agreement goes on. | none in the vault |  |
-| a_tested_part_of_a_record_is_a_record (Loughran.thy:639) | theorem | Any part of a record that contains a test is itself a record. | none in the vault |  |
+| agreed_on (Loughran.thy:628) | definition | A grouping agrees on something when its mature members, at least two, all have the experience; only their agreement is evidentiary (Tom, 2026-12-16; changed 2026-12-17). | none in the vault |  |
+| track_record (Loughran.thy:632) | definition | Being a tradition looks backward and comes in degrees: over a stretch of the actual past the mature members agreed throughout, and the agreement was tested at least once. | none in the vault |  |
+| has_record (Loughran.thy:636) | definition | At a time, a grouping has some track record reaching up to it: some measure of survival. | none in the vault |  |
+| stretch_within (Loughran.thy:640) | definition | One stretch of the past lies inside another: the ordering of records by length, with no clock. | none in the vault |  |
+| never_tested_no_record (Loughran.thy:644) | theorem | Old but never tested gives no record: a team that never had a game. | none in the vault |  |
+| a_record_needs_mature_members (Loughran.thy:662) | theorem | A record needs at least two mature members. | none in the vault |  |
+| a_wholly_dividing_grouping_has_no_record (Loughran.thy:666) | theorem | A grouping that divides every adherent has no mature member and so no record. | none in the vault |  |
+| a_record_grows (Loughran.thy:651) | theorem | A record lengthens for as long as the agreement goes on. | none in the vault |  |
+| a_tested_part_of_a_record_is_a_record (Loughran.thy:655) | theorem | Any part of a record that contains a test is itself a record. | none in the vault |  |
 | record without the wager | check | A tradition with a track record need not be real all things considered, and need have no mature member. | none in the vault |  |
 | conversion is possible | check | A mature member of one tradition can later be mature in another and no longer in the first. | [PRS-06](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/loughran/prs_triplets.md?plain=1#L65), [PRS-15](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/loughran/prs_triplets.md?plain=1#L146) |  |
 | Rosati (Loughran.thy:135) | theorem | Letting any one fully informed verdict settle the good absolutely is inconsistent once two such verdicts split. | none in the vault |  |
@@ -403,11 +405,14 @@ These are the largest uncovered groups that read as first principles, so they ar
 | real_against_sym (Loughran.thy:470) |  | real_against, dual, informed, judges |  |
 | a_dividing_tradition_is_nobodys_rival (Loughran.thy:504) | if meeting means dual maturity, a tradition that keeps its own adherents divided can be met by no one, so it is no one's rival | dual, dividing, LO7, LO9 |  |
 | what_lies_within_a_wholly_dividing_grouping_is_wholly_dividing (Loughran.thy:534) | dividing says EVERY adherent is divided, so it passes to every part. This is about the limiting case only, NOT about heaps in general (Tom, 20:00) | dividing |  |
-| never_tested_no_record (Loughran.thy:628) | "a team that's old but never had a game" | track_record |  |
-| a_record_is_agreed_throughout (Loughran.thy:632) |  | track_record |  |
-| a_record_grows (Loughran.thy:635) | a record lengthens for as long as the agreement goes on; this is where the single line of the past (TI4) is used | TI1-TI4, track_record |  |
-| a_tested_part_of_a_record_is_a_record (Loughran.thy:639) |  | track_record, stretch_within, TI1-TI4 |  |
-| stretch_within_trans (Loughran.thy:643) |  | stretch_within, TI1-TI4 |  |
+| never_tested_no_record (Loughran.thy:644) | "a team that's old but never had a game" | track_record |  |
+| a_record_is_agreed_throughout (Loughran.thy:648) |  | track_record |  |
+| a_record_grows (Loughran.thy:651) | a record lengthens for as long as the agreement goes on; this is where the single line of the past (TI4) is used | TI1-TI4, track_record |  |
+| a_tested_part_of_a_record_is_a_record (Loughran.thy:655) |  | track_record, stretch_within, TI1-TI4 |  |
+| stretch_within_trans (Loughran.thy:659) |  | stretch_within, TI1-TI4 |  |
+| a_record_needs_mature_members (Loughran.thy:662) | added 2026-12-17: only mature members' agreement is evidentiary, and it takes two to share | has_record, track_record, agreed_on, shared_by, TI1-TI4 |  |
+| a_wholly_dividing_grouping_has_no_record (Loughran.thy:666) | added 2026-12-17: whoever is divided is not mature (LO7), so a grouping that divides every adherent has no mature member and no record | LO7, has_record, track_record, agreed_on, shared_by, TI1-TI4, LO9, dividing |  |
+| what_all_adherents_share_the_mature_agree_on (Loughran.thy:670) | added 2026-12-17: the 12-16 notion gives today's, where there are two mature members; not the other way round (check below) | agreed_on, shared_by, LO9 |  |
 
 ### Every triplet, with the propositions that compress it
 
@@ -2168,16 +2173,16 @@ Bridges (B-numbers) are asserted as axioms in the integration files. Named assum
 | W6 ruliad_is_mind_at_large (C2A2_Integration_Wolfram.thy:48) | assumption | Wolfram's whole and Kastrup's whole are one thing. | [Wolfram PRS-100](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/wolfram/prs_triplets.md?plain=1#L906) | [Kastrup PRS-13](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/kastrup/prs_triplets.md?plain=1#L128), [Kastrup PRS-87](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/kastrup/prs_triplets.md?plain=1#L790) |
 | W7 one_way_reach (C2A2_Integration_Wolfram.thy:52) | assumption | Some agent has another within reach, and not the other way round. | none in the vault |  |
 | W8 tw_keeps_order (C2A2_Integration_Wolfram.thy:56) | assumption | Before and after are the same for Hoffman and Wolfram. | none in the vault |  |
-| A1 wa_same_spacetime (C2A2_Integration_Arkani_Hamed.thy:41) | assumption | Wolfram and Arkani-Hamed mean the same by "an item in space and time". | [Wolfram PRS-01](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/wolfram/prs_triplets.md?plain=1#L20), [Arkani-Hamed PRS-01](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/arkanihamed/prs_triplets.md?plain=1#L20) |  |
-| A2 spacetime_varies_across_kinds (C2A2_Integration_Arkani_Hamed.thy:45) | assumption | Items in space and time are there for observers like us and not for every kind of observer. | [Wolfram PRS-06](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/wolfram/prs_triplets.md?plain=1#L65) | [Arkani-Hamed PRS-21](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/arkanihamed/prs_triplets.md?plain=1#L224) |
-| A3 wa_same_fundamental (C2A2_Integration_Arkani_Hamed.thy:49) | assumption | Wolfram and Arkani-Hamed mean the same by "fundamental". | none in the vault |  |
-| A4 ruliad_is_a_geometry (C2A2_Integration_Arkani_Hamed.thy:53) | assumption | The ruliad is one of the positive geometries. | none in the vault |  |
-| A5 ha_same_spacetime (C2A2_Integration_Arkani_Hamed.thy:57) | assumption | Hoffman and Arkani-Hamed mean the same by "an item in space and time". | [Hoffman PRS-04](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/hoffman/prs_triplets.md?plain=1#L47), [Arkani-Hamed PRS-01](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/arkanihamed/prs_triplets.md?plain=1#L20) |  |
-| A6 hspacetime_varies_across_kinds (C2A2_Integration_Arkani_Hamed.thy:61) | assumption | Items in space and time are there for one kind of agent and not for every kind. | [Hoffman PRS-42](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/hoffman/prs_triplets.md?plain=1#L406) |  |
-| A7 ha_same_fundamental (C2A2_Integration_Arkani_Hamed.thy:65) | assumption | Hoffman and Arkani-Hamed mean the same by "fundamental". | none in the vault |  |
-| A8 geometries_are_agents (C2A2_Integration_Arkani_Hamed.thy:69) | assumption | Every positive geometry is a conscious agent seen from outside. | [Arkani-Hamed PRS-03](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/arkanihamed/prs_triplets.md?plain=1#L38) |  |
-| A9 no_parameter_no_variation (C2A2_Integration_Arkani_Hamed.thy:73) | assumption | What is derived with no onlooker parameter is there for every kind of observer (the old AH7). | none in the vault |  |
-| A10 like_us_agree_up_to_frame (C2A2_Integration_Arkani_Hamed.thy:77) | assumption | Observers like us make the same spacetime, up to a choice of frame. | none in the vault |  |
+| A1 wa_same_spacetime (C2A2_Integration_Arkani_Hamed.thy:42) | assumption | Wolfram and Arkani-Hamed mean the same by "an item in space and time". | [Wolfram PRS-01](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/wolfram/prs_triplets.md?plain=1#L20), [Arkani-Hamed PRS-01](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/arkanihamed/prs_triplets.md?plain=1#L20) |  |
+| A2 spacetime_varies_across_kinds (C2A2_Integration_Arkani_Hamed.thy:46) | assumption | Items in space and time are there for observers like us and not for every kind of observer. | [Wolfram PRS-06](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/wolfram/prs_triplets.md?plain=1#L65) | [Arkani-Hamed PRS-21](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/arkanihamed/prs_triplets.md?plain=1#L224) |
+| A3 wa_same_fundamental (C2A2_Integration_Arkani_Hamed.thy:50) | assumption | Wolfram and Arkani-Hamed mean the same by "fundamental". | none in the vault |  |
+| A4 ruliad_is_a_geometry (C2A2_Integration_Arkani_Hamed.thy:54) | assumption | The ruliad is one of the positive geometries. | none in the vault |  |
+| A5 ha_same_spacetime (C2A2_Integration_Arkani_Hamed.thy:58) | assumption | Hoffman and Arkani-Hamed mean the same by "an item in space and time". | [Hoffman PRS-04](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/hoffman/prs_triplets.md?plain=1#L47), [Arkani-Hamed PRS-01](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/arkanihamed/prs_triplets.md?plain=1#L20) |  |
+| A6 hspacetime_varies_across_kinds (C2A2_Integration_Arkani_Hamed.thy:62) | assumption | Items in space and time are there for one kind of agent and not for every kind. | [Hoffman PRS-42](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/hoffman/prs_triplets.md?plain=1#L406) |  |
+| A7 ha_same_fundamental (C2A2_Integration_Arkani_Hamed.thy:66) | assumption | Hoffman and Arkani-Hamed mean the same by "fundamental". | none in the vault |  |
+| A8 geometries_are_agents (C2A2_Integration_Arkani_Hamed.thy:70) | assumption | Every positive geometry is a conscious agent seen from outside. | [Arkani-Hamed PRS-03](https://github.com/tloughran/C2A2-wiki/blob/cd9b983845323a796de75737b70ec313ef69add0/wiki/traditions/arkanihamed/prs_triplets.md?plain=1#L38) |  |
+| A9 no_parameter_no_variation (C2A2_Integration_Arkani_Hamed.thy:74) | assumption | What is derived with no onlooker parameter is there for every kind of observer (the old AH7). | none in the vault |  |
+| A10 like_us_agree_up_to_frame (C2A2_Integration_Arkani_Hamed.thy:78) | assumption | Observers like us make the same spacetime, up to a choice of frame. | none in the vault |  |
 
 ### Theorems of the integration files
 
@@ -2187,14 +2192,14 @@ Bridges (B-numbers) are asserted as axioms in the integration files. Named assum
 | informative_but_not_veridical (C2A2_Hoffman_Informative.thy:42) | two distinct shaped interfaces: neither is veridical (HO5), yet between them lies a form no shaped interface has | HO5, LocalSearch, Islands |  |
 | good_beyond_the_member (C2A2_Integration.thy:24) | Tom's premise that the good outstrips any individual, derived from Levin plus B1 | B1, LV4, LV4a, LV5, collective |  |
 | dual_member_serves_both (C2A2_Integration.thy:29) |  | dual, B1, LV4, LV4a, LV5, collective |  |
-| collision_only_under_A9_wolfram (C2A2_Integration_Arkani_Hamed.thy:104) | Wolfram's spacetime is there for observers like us and not for every kind; if what a geometry fixes is there for every kind, the two are not one spacetime | A1 wa_same_spacetime, A2 spacetime_varies_across_kinds, A9 no_parameter_no_variation, AH2, AH7 |  |
-| collision_only_under_A9_hoffman (C2A2_Integration_Arkani_Hamed.thy:110) | Hoffman's spacetime is icons on one kind of agent's interface; the same conditional collision | A5 ha_same_spacetime, A6 hspacetime_varies_across_kinds, A9 no_parameter_no_variation, AH2, AH7 |  |
-| spacetime_is_derived_on_both_readings (C2A2_Integration_Arkani_Hamed.thy:118) | one item, two accounts of where it comes from: an observer like us, and a geometry | A1 wa_same_spacetime, WO3, AH1, AH2, AH6 |  |
-| some_constructs_vary_across_kinds (C2A2_Integration_Arkani_Hamed.thy:125) | Tom's own wording of A2 (2026-12-17, 14:02), as a consequence: if anything is in space and time, some construct varies across kinds | A2 spacetime_varies_across_kinds, WO3 |  |
-| some_icons_vary_across_kinds (C2A2_Integration_Arkani_Hamed.thy:131) |  | A6 hspacetime_varies_across_kinds, HO1 |  |
-| made_in_common_and_fixed_by_a_geometry (C2A2_Integration_Arkani_Hamed.thy:136) | added 2026-12-17: what observers like us make in common, up to frame, is fixed by a geometry through a derivation with no onlooker parameter | A1 wa_same_spacetime, A10 like_us_agree_up_to_frame, WO3, AH1, AH2, AH7 |  |
-| the_ruliad_would_answer_what_is_fundamental (C2A2_Integration_Arkani_Hamed.thy:144) | Arkani-Hamed leaves open what is rock bottom; read as a geometry, the ruliad fills the gap, and is derived from nothing | A3 wa_same_fundamental, A4 ruliad_is_a_geometry, WO1, AH6 |  |
-| physics_from_consciousness (C2A2_Integration_Arkani_Hamed.thy:151) | PRS-03 as a theorem: if the geometries are agents, each is fundamental, and every item in space and time is derived from something fundamental | A7 ha_same_fundamental, A8 geometries_are_agents, HO3, AH1, AH2 |  |
+| collision_only_under_A9_wolfram (C2A2_Integration_Arkani_Hamed.thy:105) | Wolfram's spacetime is there for observers like us and not for every kind; if what a geometry fixes is there for every kind, the two are not one spacetime | A1 wa_same_spacetime, A2 spacetime_varies_across_kinds, A9 no_parameter_no_variation, AH2, AH7 |  |
+| collision_only_under_A9_hoffman (C2A2_Integration_Arkani_Hamed.thy:111) | Hoffman's spacetime is icons on one kind of agent's interface; the same conditional collision | A5 ha_same_spacetime, A6 hspacetime_varies_across_kinds, A9 no_parameter_no_variation, AH2, AH7 |  |
+| spacetime_is_derived_on_both_readings (C2A2_Integration_Arkani_Hamed.thy:119) | one item, two accounts of where it comes from: an observer like us, and a geometry | A1 wa_same_spacetime, WO3, AH1, AH2, AH6 |  |
+| some_constructs_vary_across_kinds (C2A2_Integration_Arkani_Hamed.thy:126) | Tom's own wording of A2 (2026-12-17, 14:02), as a consequence: if anything is in space and time, some construct varies across kinds | A2 spacetime_varies_across_kinds, WO3 |  |
+| some_icons_vary_across_kinds (C2A2_Integration_Arkani_Hamed.thy:132) |  | A6 hspacetime_varies_across_kinds, HO1 |  |
+| made_in_common_and_fixed_by_a_geometry (C2A2_Integration_Arkani_Hamed.thy:137) | added 2026-12-17: what observers like us make in common, up to frame, is fixed by a geometry through a derivation with no onlooker parameter | A1 wa_same_spacetime, A10 like_us_agree_up_to_frame, WO3, AH1, AH2, AH7 |  |
+| the_ruliad_would_answer_what_is_fundamental (C2A2_Integration_Arkani_Hamed.thy:145) | Arkani-Hamed leaves open what is rock bottom; read as a geometry, the ruliad fills the gap, and is derived from nothing | A3 wa_same_fundamental, A4 ruliad_is_a_geometry, WO1, AH6 |  |
+| physics_from_consciousness (C2A2_Integration_Arkani_Hamed.thy:152) | PRS-03 as a theorem: if the geometries are agents, each is fundamental, and every item in space and time is derived from something fundamental | A7 ha_same_fundamental, A8 geometries_are_agents, HO3, AH1, AH2 |  |
 | agents_are_usefully_spoken_of (C2A2_Integration_Carroll.thy:36) | by CA8, Carroll owes every Levin agent a useful vocabulary that speaks of it | CA8, B14 |  |
 | wholes_are_emergent (C2A2_Integration_Carroll.thy:41) |  | B14, B15, CA4 |  |
 | fundamental_agents_are_not_collectives (C2A2_Integration_Carroll.thy:45) | if anything fundamental is an agent, it is not a collective agent | collective, B15, LV4a |  |
