@@ -478,7 +478,7 @@ lemma "\<exists>G t u x A B p. shared_by G t x \<and> rival A B \<and> le t u \<
   \<comment> \<open>"they all saw the mirage": shared now, and gone for a member who has since become dually mature\<close>
   nitpick[satisfy, user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 2, card lthing = 1, expect = genuine] oops
 lemma "shared_by G t x \<and> rival A B \<longrightarrow> real_against G t x A B"   \<comment> \<open>so the two levels differ: sharing is not yet holding up\<close>
-  nitpick[user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+  nitpick[user_axioms, box = false, card person = 3, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 lemma "real_against G t x A B \<longrightarrow> shared_by G t x"   \<comment> \<open>nor does the wager alone say it is shared now\<close>
   nitpick[user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 lemma "shared_by G t x \<longrightarrow> shared_by H t x"   \<comment> \<open>one community's shared perception does not bind another\<close>
@@ -487,7 +487,7 @@ lemma "\<exists>a b c d t x r. shared_by {a, b} t x \<and> \<not> experiences t 
   \<comment> \<open>the fork (us and bees), at level 1: the pair a, b share x and neither c nor d experiences it; r (the physics) is shared by both pairs.  box = false is needed: with Nitpick's default boxing this scope (four persons) reports only a potential model\<close>
   nitpick[satisfy, user_axioms, box = false, card person = 4, card trad = 1, card doctrine = 1, card time = 1, card lthing = 2, expect = genuine] oops
 
-section \<open>H4 Rivals can be met (Tom, 2026-12-16 19:29) -- a hypothesis, not yet an axiom\<close>
+section \<open>H4 Rivals can be met (Tom, 2026-12-16 19:29) -- a hypothesis until 2026-12-17, now axiom LO13\<close>
 
 text \<open>Tom: "Every rival must be possibly meetable.  (Otherwise, they are no
   rival; they are no indication of how beings like us can see the world, nor
@@ -505,6 +505,26 @@ theorem a_dividing_tradition_is_nobodys_rival:
   \<comment> \<open>if meeting means dual maturity, a tradition that keeps its own adherents divided can be met by no one, so it is no one's rival\<close>
   "rivals_meetable \<and> dividing A \<longrightarrow> \<not> rival A B"
   unfolding rivals_meetable_def dual_def using dividing_tradition_has_no_mature_members by blast
+
+text \<open>ASSERTED 2026-12-17.  Tom, 16:23: "Every rival in the relevant,
+  potentially evidentiary sense, can be met; otherwise, they are not possibly
+  evidentiary."  16:37: "Evidentiary rivals are the only ones in discussion.
+  There could be enemies who are not rivals, and they could destroy a
+  tradition, but not by presenting a rival to it."  So rival, throughout this
+  theory, means a rival that can bear evidence, and every such rival can be
+  met.  "Met" is dual maturity, the same notion as a test (16:23).  Enemies
+  that are not rivals are not spoken of here.\<close>
+
+axiomatization where
+  LO13: "rival A B \<longrightarrow> (\<exists>t p. dual t p A B)"
+        \<comment> \<open>Every rival can be met: on some course, at some time, somebody is a mature member of both.\<close>
+
+theorem every_rival_can_be_met: rivals_meetable
+  unfolding rivals_meetable_def using LO13 by blast
+
+theorem a_wholly_dividing_grouping_is_nobodys_rival:  \<comment> \<open>now without the "if": it can destroy, but it presents no rival\<close>
+  "dividing A \<longrightarrow> \<not> rival A B"
+  using a_dividing_tradition_is_nobodys_rival every_rival_can_be_met by blast
 
 text \<open>Tom, 2026-12-16 19:45, on that theorem: a tradition is defined by what
   it holds in common.  A grouping that divides its own members is "a mere
@@ -561,6 +581,10 @@ definition sustaining :: "time \<Rightarrow> trad \<Rightarrow> bool" where
   \<comment> \<open>the practical side of unity: at t every mature member of A stands in collaborative relationships with the others.  "Agreement is the theoretical side; collaboration is the practical side."  Only the relationships among the mature are evidentiary; keeping a tradition ALIVE needs more (with apprentices, students, maturing members), and "a tradition can be a tradition and still die out" (Tom, 16:23).  A primitive until 16:23; Claude's choice to define it from collaborates\<close>
   "sustaining t A \<equiv> \<forall>p. mature t p A \<longrightarrow> collaborates t p A"
 
+axiomatization where
+  LO14: "whole t p \<and> experiences t p x \<longrightarrow> \<not> rejects t p x"
+        \<comment> \<open>The wholehearted do not reject what they share.  Tom, 2026-12-17 16:37: "a tautology, not a hypothesis.  To share is to mutually accept; accept and reject are antithetical, and cannot possibly be both true at once, except in a divided person".  The exception is his, so the axiom is stated for the wholehearted and not for everyone.\<close>
+
 definition unified :: "time \<Rightarrow> trad \<Rightarrow> bool" where
   \<comment> \<open>at t, A has the unity of a tradition proper: its mature members agree on something, and their relationships can sustain collaboration on it (Tom, 2026-12-17 15:54)\<close>
   "unified t A \<equiv> (\<exists>x. agreed_on t A x) \<and> sustaining t A"
@@ -596,36 +620,39 @@ text \<open>The two senses of adherent (Tom, 2026-12-16 20:11, ruled essential
   principle, or am in via, thinking it through ... still an adherent."
   adheres stays as the apparent sense (lives by A).  actual_adherent is the
   second sense.  It asks for NO REJECTION of the core, not for sharing it.
-  Claude's choices, not ruled: an actual adherent is also an adherent in the
-  apparent sense; there must be a core to be an actual adherent of; and
-  "what one shares one does not reject" is left as a hypothesis, not an
-  axiom, though without it a mature member is not provably an actual
-  adherent.\<close>
+  Agreed 16:37: an actual adherent is also an adherent in the apparent sense
+  ("adherence is relevant to both core principles and relationships"), and
+  there must be a core.  Also 16:37: a divided person "cannot be an adherent
+  or (further) a mature member of any T".  Claude reads "adherent" there as
+  this second sense, since dividing groupings have adherents in the first;
+  so actual_adherent now requires wholeheartedness.  "Nobody rejects what he
+  shares" is axiom LO14 above, stated for the wholehearted.\<close>
 
 definition actual_adherent :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> bool" where
-  "actual_adherent t p A \<equiv> adheres t p A \<and> (\<exists>x. agreed_on t A x) \<and> (\<forall>x. agreed_on t A x \<longrightarrow> \<not> rejects t p x) \<and> collaborates t p A"
-
-definition sharing_excludes_rejecting :: bool where
-  \<comment> \<open>a hypothesis, not asserted: nobody rejects what he shares\<close>
-  "sharing_excludes_rejecting \<equiv> \<forall>t p x. experiences t p x \<longrightarrow> \<not> rejects t p x"
+  "actual_adherent t p A \<equiv> adheres t p A \<and> whole t p \<and> (\<exists>x. agreed_on t A x) \<and> (\<forall>x. agreed_on t A x \<longrightarrow> \<not> rejects t p x) \<and> collaborates t p A"
 
 theorem the_mature_of_a_unified_tradition_are_actual_adherents:
-  "sharing_excludes_rejecting \<and> unified t A \<and> mature t p A \<longrightarrow> actual_adherent t p A"
-  unfolding sharing_excludes_rejecting_def unified_def sustaining_def actual_adherent_def agreed_on_def shared_by_def
-  using LO9 by blast
+  "unified t A \<and> mature t p A \<longrightarrow> actual_adherent t p A"
+  unfolding unified_def sustaining_def actual_adherent_def agreed_on_def shared_by_def
+  using LO7 LO9 LO14 by blast
+
+theorem no_divided_person_is_an_actual_adherent: "\<not> whole t p \<longrightarrow> \<not> actual_adherent t p A"
+  unfolding actual_adherent_def by blast
+
+theorem a_wholly_dividing_grouping_has_no_actual_adherent: "dividing A \<longrightarrow> \<not> actual_adherent t p A"
+  unfolding dividing_def actual_adherent_def by blast
 
 lemma "\<exists>t p A x. actual_adherent t p A \<and> agreed_on t A x \<and> \<not> experiences t p x \<and> \<not> mature t p A"
   \<comment> \<open>in via: an actual adherent, not mature, who does not yet share a core principle and does not reject it\<close>
   nitpick[satisfy, user_axioms, box = false, card person = 3, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 lemma "adheres t p A \<longrightarrow> actual_adherent t p A"   \<comment> \<open>the two senses come apart\<close>
   nitpick[user_axioms, box = false, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
-lemma "unified t A \<and> mature t p A \<longrightarrow> actual_adherent t p A"   \<comment> \<open>without the hypothesis this does not follow: nothing yet says the mature do not reject what they share\<close>
-  nitpick[user_axioms, box = false, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "\<exists>t p x. experiences t p x \<and> rejects t p x"   \<comment> \<open>accepting and rejecting at once stays possible, for the divided only (LO14)\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
 
 lemma "rivals_meetable \<and> (\<exists>A B. rival A B)"   \<comment> \<open>consistent, with a pair of rivals\<close>
   nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
-lemma rivals_meetable   \<comment> \<open>not forced by the axioms as they stand\<close>
-  nitpick[user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+text \<open>(The check that rivals_meetable is not forced by the axioms was withdrawn on 2026-12-17: it is now LO13.)\<close>
 
 section \<open>Track record: what makes a grouping a tradition (Tom, 2026-12-16 20:31; agreed 21:02)\<close>
 

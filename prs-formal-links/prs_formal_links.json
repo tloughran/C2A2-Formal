@@ -11,7 +11,7 @@
    "none": 129
   },
   "loughran": {
-   "props": 47,
+   "props": 50,
    "sourced": 12,
    "unsourced": [
     "TI1-TI4",
@@ -42,7 +42,10 @@
     "a_record_needs_unity",
     "sustaining",
     "actual_adherent",
-    "sharing_excludes_rejecting",
+    "LO14",
+    "LO13",
+    "a_wholly_dividing_grouping_is_nobodys_rival",
+    "no_divided_person_is_an_actual_adherent",
     "the_mature_of_a_unified_tradition_are_actual_adherents",
     "a_test_is_against_a_rival_that_is_met",
     "a_record_grows",
@@ -1950,7 +1953,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 552
+    "line": 572
    },
    {
     "id": "track_record",
@@ -1959,7 +1962,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 730
+    "line": 757
    },
    {
     "id": "has_record",
@@ -1968,7 +1971,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 734
+    "line": 761
    },
    {
     "id": "stretch_within",
@@ -1977,7 +1980,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 738
+    "line": 765
    },
    {
     "id": "never_tested_no_record",
@@ -1986,7 +1989,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 742
+    "line": 769
    },
    {
     "id": "a_record_needs_mature_members",
@@ -1995,7 +1998,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 760
+    "line": 787
    },
    {
     "id": "a_wholly_dividing_grouping_has_no_record",
@@ -2004,7 +2007,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 764
+    "line": 791
    },
    {
     "id": "put_to_test",
@@ -2013,7 +2016,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 722
+    "line": 749
    },
    {
     "id": "test_passed",
@@ -2022,7 +2025,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 726
+    "line": 753
    },
    {
     "id": "unified",
@@ -2031,7 +2034,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 564
+    "line": 588
    },
    {
     "id": "a_wholly_dividing_grouping_is_a_heap",
@@ -2040,7 +2043,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 576
+    "line": 600
    },
    {
     "id": "a_record_passes_its_tests",
@@ -2049,7 +2052,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 772
+    "line": 799
    },
    {
     "id": "a_record_needs_a_rival",
@@ -2058,7 +2061,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 776
+    "line": 803
    },
    {
     "id": "a_record_needs_unity",
@@ -2067,7 +2070,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 782
+    "line": 809
    },
    {
     "id": "sustaining",
@@ -2076,34 +2079,61 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 560
+    "line": 580
    },
    {
     "id": "actual_adherent",
     "kind": "definition",
-    "plain": "The second sense of adherent: lives by the tradition, rejects none of its core, and collaborates; need not yet share all of the core (Tom, 2026-12-17).",
+    "plain": "The second sense of adherent: lives by the tradition, is wholehearted, rejects none of its core, and collaborates; need not yet share all of the core (Tom, 2026-12-17).",
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 605
+    "line": 631
    },
    {
-    "id": "sharing_excludes_rejecting",
-    "kind": "hypothesis",
-    "plain": "Nobody rejects what he shares. Not assumed.",
+    "id": "LO14",
+    "kind": "axiom",
+    "plain": "The wholehearted do not reject what they share (Tom, 2026-12-17).",
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 608
+    "line": 585
+   },
+   {
+    "id": "LO13",
+    "kind": "axiom",
+    "plain": "Every rival can be met: somebody, at some time, is a mature member of both (Tom, 2026-12-17).",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 519
+   },
+   {
+    "id": "a_wholly_dividing_grouping_is_nobodys_rival",
+    "kind": "theorem",
+    "plain": "A grouping that divides every adherent is nobody's rival.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 525
+   },
+   {
+    "id": "no_divided_person_is_an_actual_adherent",
+    "kind": "theorem",
+    "plain": "No divided person is an adherent in the second sense.",
+    "src": [],
+    "qual": [],
+    "file": "Loughran.thy",
+    "line": 639
    },
    {
     "id": "the_mature_of_a_unified_tradition_are_actual_adherents",
     "kind": "theorem",
-    "plain": "Given that hypothesis, every mature member of a unified tradition is an actual adherent.",
+    "plain": "Every mature member of a unified tradition is an actual adherent.",
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 612
+    "line": 634
    },
    {
     "id": "a_test_is_against_a_rival_that_is_met",
@@ -2112,7 +2142,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 790
+    "line": 817
    },
    {
     "id": "a_record_grows",
@@ -2121,7 +2151,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 749
+    "line": 776
    },
    {
     "id": "a_tested_part_of_a_record_is_a_record",
@@ -2130,7 +2160,7 @@
     "src": [],
     "qual": [],
     "file": "Loughran.thy",
-    "line": 753
+    "line": 780
    },
    {
     "id": "record without the wager",

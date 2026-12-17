@@ -151,9 +151,12 @@ a_record_passes_its_tests | theorem | Every test inside a record is passed: the 
 a_record_needs_a_rival | theorem | No rival, no test, no record. | |
 a_record_needs_unity | theorem | A record needs unity, theoretical (agreement) and practical (collaboration), up to the time it reaches. | |
 sustaining | definition | The practical side of unity: every mature member stands in collaborative relationships with the others. | |
-actual_adherent | definition | The second sense of adherent: lives by the tradition, rejects none of its core, and collaborates; need not yet share all of the core (Tom, 2026-12-17). | |
-sharing_excludes_rejecting | hypothesis | Nobody rejects what he shares. Not assumed. | |
-the_mature_of_a_unified_tradition_are_actual_adherents | theorem | Given that hypothesis, every mature member of a unified tradition is an actual adherent. | |
+actual_adherent | definition | The second sense of adherent: lives by the tradition, is wholehearted, rejects none of its core, and collaborates; need not yet share all of the core (Tom, 2026-12-17). | |
+LO14 | axiom | The wholehearted do not reject what they share (Tom, 2026-12-17). | |
+LO13 | axiom | Every rival can be met: somebody, at some time, is a mature member of both (Tom, 2026-12-17). | |
+a_wholly_dividing_grouping_is_nobodys_rival | theorem | A grouping that divides every adherent is nobody's rival. | |
+no_divided_person_is_an_actual_adherent | theorem | No divided person is an adherent in the second sense. | |
+the_mature_of_a_unified_tradition_are_actual_adherents | theorem | Every mature member of a unified tradition is an actual adherent. | |
 a_test_is_against_a_rival_that_is_met | theorem | Only a rival that can be met figures in a test. | |
 a_record_grows | theorem | A record lengthens for as long as the agreement goes on. | |
 a_tested_part_of_a_record_is_a_record | theorem | Any part of a record that contains a test is itself a record. | |
