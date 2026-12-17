@@ -1,0 +1,8 @@
+Cleaned C2A2_Formal
+Running C2A2_Formal ...
+C2A2_Formal FAILED (see also "isabelle build_log -H Error C2A2_Formal")
+*** exception Interrupt_Breakdown raised (line 77 of "./basis/PolyMLException.sml")
+*** At command "nitpick" (line 115 of "~/C2A2-Formal/C2A2_Integration_Arkani_Hamed.thy")
+Unfinished session(s): C2A2_Formal
+0:01:57 elapsed time, 0:02:55 cpu time, factor 1.50
+EXIT 1
