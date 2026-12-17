@@ -43,7 +43,7 @@ All 15 thinkers are now drafted and checked. McGilchrist, Fredrickson, Hawkins, 
 | Wright–Stump | open | none | PRS-48, 50 |
 | Wright–MacIntyre | convergence | Wright 4 five acts (only if the order is needed) | |
 | Wright–Friston, Wright–Loughran | convergence | none | |
-| Arkani-Hamed integration (existing A1–A8) | existing | AH7; A2/A6; AH fundamentality test | Already built; the rulings decide whether its collisions stand |
+| Arkani-Hamed integration (existing A1–A8) | existing | AH7; A2/A6; AH fundamentality test | Already built; the rulings decide whether its collisions stand. **2026-12-17: they do not stand; each now needs A9. A1-A10.** |
 | Arkani-Hamed–Carroll (possible later build) | tension | AH9; section 4 item 2 | |
 
 ## 1. Cross-cutting: strict vs graded (Together)
@@ -73,8 +73,8 @@ Three rulings ask one question from three thinkers: can a text-trained AI system
 | Item | Source | Blocks | Question |
 |---|---|---|---|
 | Resonance boundary | Fredrickson ruling 1 | **Fredrickson–Rohr bridge** (and C2A2's community-health scoring) | "Shared positive affect with synchrony and care", or "shared affect with mutual care" (which lets in co-experienced grief)? This flips T6. The broken copy B4/S4 shows what changes: T1, T6 and T7 stop following. |
-| AH7 | Arkani-Hamed | both A-H collisions | Is "nothing read off a geometry varies with who is looking" fair to him? (It comes from FINDING-061, not from him.) The 12-14 cloud draft has no such axiom. |
-| A2/A6 | Arkani-Hamed integration | both A-H collisions | Does "what an observer makes of its sample" mean "varies with the observer"? |
+| AH7 | Arkani-Hamed | both A-H collisions | Is "nothing read off a geometry varies with who is looking" fair to him? (It comes from FINDING-061, not from him.) The 12-14 cloud draft has no such axiom. **RULED 2026-12-17 (13:42): "unfair and false". Built 13:46: AH7 weakened to "no derivation has a free parameter for an onlooker"; `derived_from` reads "fixed by"; the old AH7 survives only as named assumption A9.** |
+| A2/A6 | Arkani-Hamed integration | both A-H collisions | Does "what an observer makes of its sample" mean "varies with the observer"? **RULED 2026-12-17: not between observers of one kind (that contradicts relativity). Built: one predicate split into `varies_within_kind` and `varies_across_kinds`; A2 and A6 restated as across-kinds only; A10 (observers like us agree up to frame) added as a named assumption, not ruled. Both collisions now hold only under A9; without it Nitpick finds one spacetime that is both.** |
 | AH9 | Arkani-Hamed; also A-H draft ruling 3 (H3 "beauty as evidence") | A-H against Carroll (possible later build) | Is fit to data required (PRS-27), or can inevitability alone warrant (PRS-04)? The draft adds a third option: leave beauty out as a method question. |
 | Fundamentality test | A-H draft ruling 4, added 12-14 | A-H integration A3/A7 (`*_same_fundamental`) | Built: what is derived is not fundamental (AH6). Draft: what is fundamental is presupposed by every complete description. Which test? Everything about "fundamental" turns on it. |
 | closed_everywhere | Carroll, open since 12-10 15:55 | Carroll-based integrations | Should closed_everywhere be Carroll's own axiom? |

@@ -15,7 +15,7 @@ text \<open>C2A2 v0.4 -- Nima Arkani-Hamed: positive geometry and physics withou
   Scope.  Observables (amplitudes, correlators), the things standard field
   theory puts in by hand (locality, unitarity, time evolution) and every item
   in space and time are all derived from positive geometries; what is derived
-  is not fundamental; nothing so derived varies with who is looking; and
+  is not fundamental; no derivation has a free parameter for an onlooker; and
   inevitability ("beauty") proposes a theory while data disposes.  NOT
   formalized: any of the mathematics (canonical forms, surfaceology, the
   cosmohedron, hidden zeros); quantum mechanics as an approximation (PRS-24);
@@ -27,6 +27,18 @@ text \<open>C2A2 v0.4 -- Nima Arkani-Hamed: positive geometry and physics withou
   Limitation.  AH2 states the program's thesis, not its track record: the
   derivations exist for particular theories (PRS-01, 07, 13, 28), not for
   spacetime at large.
+
+  Limitation (2026-12-17, on Tom's ruling of 13:42 and 13:46).  AH7 was
+  "nothing derived varies with who is looking".  That was no word of
+  Arkani-Hamed's (its one source is the vault's FINDING-061), and "read off"
+  invited the reading "what a reader picks up", on which it is false: human
+  and AI readers, and different humans, find different patterns.  AH7 now
+  says only that a derivation has no free parameter for an onlooker, and
+  derived_from means "fixed by".  Whether what is derived varies with the
+  observer is left unsaid: varies_within_kind and varies_across_kinds have
+  NO axiom in this file.  From Claude's memory, unchecked: he holds that
+  quantum gravity has sharp observables only at the boundary at infinity,
+  because of what an observer could measure there.
 
   The link from each axiom to the vault's PRS narratives is kept in
   prs-formal-links/prs_formal_links_map.txt, not in "Sources:" comments here
@@ -41,8 +53,10 @@ consts
   aspatiotemporal  :: "aob \<Rightarrow> bool"          \<comment> \<open>x is an item in space and time: a place, a particle's path, a time order\<close>
   observable       :: "aob \<Rightarrow> bool"          \<comment> \<open>x is something measured: a scattering amplitude, a cosmological correlator\<close>
   standard_input   :: "aob \<Rightarrow> bool"          \<comment> \<open>x is something standard field theory puts in by hand: locality, unitarity, time evolution\<close>
-  derived_from     :: "aob \<Rightarrow> aob \<Rightarrow> bool"  \<comment> \<open>x is read off g, with nothing about x put in\<close>
-  observer_indexed :: "aob \<Rightarrow> bool"          \<comment> \<open>x varies with who is looking (more than a choice of reference frame)\<close>
+  derived_from     :: "aob \<Rightarrow> aob \<Rightarrow> bool"  \<comment> \<open>x is fixed by g, with nothing about x put in (what g settles, not what a reader happens to notice)\<close>
+  onlooker_parameter  :: "aob \<Rightarrow> aob \<Rightarrow> bool"  \<comment> \<open>the derivation of x from g has a free parameter for an onlooker\<close>
+  varies_within_kind  :: "aob \<Rightarrow> bool"        \<comment> \<open>x differs between two observers of one kind, by more than a choice of reference frame\<close>
+  varies_across_kinds :: "aob \<Rightarrow> bool"        \<comment> \<open>x is there for one kind of observer and not for another\<close>
   inevitable       :: "atheory \<Rightarrow> bool"      \<comment> \<open>T could not have been otherwise: the structural sense of "beautiful"\<close>
   candidate        :: "atheory \<Rightarrow> bool"      \<comment> \<open>T is worth putting to the test\<close>
   fits_data        :: "atheory \<Rightarrow> bool"      \<comment> \<open>T has been put to the data and survived\<close>
@@ -54,15 +68,15 @@ axiomatization where
   AH2: "aspatiotemporal x \<longrightarrow> (\<exists>g. derived_from x g)" and
        \<comment> \<open>Every item in space and time, time order included, is derived from a positive geometry.  The thesis.\<close>
   AH3: "observable x \<longrightarrow> (\<exists>g. derived_from x g)" and
-       \<comment> \<open>Amplitudes and correlators are read off geometries.\<close>
+       \<comment> \<open>Amplitudes and correlators are fixed by geometries.\<close>
   AH4: "standard_input x \<longrightarrow> (\<exists>g. derived_from x g)" and
        \<comment> \<open>Locality, unitarity and time evolution are outputs, not inputs.\<close>
   AH5: "geom g \<longrightarrow> \<not> aspatiotemporal g" and
        \<comment> \<open>The geometries are not in space and time.\<close>
   AH6: "derived_from x g \<longrightarrow> \<not> abasic x" and
        \<comment> \<open>What is derived is not fundamental.\<close>
-  AH7: "derived_from x g \<longrightarrow> \<not> observer_indexed x" and
-       \<comment> \<open>Nothing read off a geometry varies with who is looking: the half-space cut is a boundary condition with no free parameter for an onlooker (vault FINDING-061).\<close>
+  AH7: "derived_from x g \<longrightarrow> \<not> onlooker_parameter x g" and
+       \<comment> \<open>No derivation from a geometry has a free parameter for an onlooker: the half-space cut is a boundary condition (vault FINDING-061).  Weakened 2026-12-17; see the second Limitation.\<close>
   AH8: "inevitable T \<longrightarrow> candidate T" and
        \<comment> \<open>Inevitability proposes: it earns a theory its test.\<close>
   AH9: "awarranted T \<longrightarrow> fits_data T"
@@ -75,8 +89,10 @@ lemma "\<exists>x. aspatiotemporal x"   \<comment> \<open>a world with something
   nitpick[satisfy, user_axioms, card aob = 2, card atheory = 1, expect = genuine] oops
 lemma "\<exists>T. inevitable T \<and> \<not> awarranted T"   \<comment> \<open>a beautiful theory still waiting on its data\<close>
   nitpick[satisfy, user_axioms, card aob = 1, card atheory = 1, expect = genuine] oops
-lemma "\<exists>x. observer_indexed x"   \<comment> \<open>the theory does not deny that some things vary with the onlooker\<close>
-  nitpick[satisfy, user_axioms, card aob = 1, card atheory = 1, expect = genuine] oops
+lemma "\<exists>x. aspatiotemporal x \<and> varies_across_kinds x"   \<comment> \<open>an item in space and time that only some kinds of observer have: not ruled out\<close>
+  nitpick[satisfy, user_axioms, card aob = 2, card atheory = 1, expect = genuine] oops
+lemma "\<exists>x. observable x \<and> varies_within_kind x"   \<comment> \<open>nor is an observable on which two observers of one kind differ\<close>
+  nitpick[satisfy, user_axioms, card aob = 2, card atheory = 1, expect = genuine] oops
 
 section \<open>What follows\<close>
 
@@ -93,10 +109,12 @@ theorem standard_inputs_are_not_fundamental: "standard_input x \<longrightarrow>
 theorem observables_are_not_fundamental: "observable x \<longrightarrow> \<not> abasic x"
   using AH3 AH6 by blast
 
-theorem nothing_in_spacetime_varies_with_the_onlooker: "aspatiotemporal x \<longrightarrow> \<not> observer_indexed x"
+theorem spacetime_is_derived_with_no_onlooker_parameter:
+  "aspatiotemporal x \<longrightarrow> (\<exists>g. derived_from x g \<and> \<not> onlooker_parameter x g)"
   using AH2 AH7 by blast
 
-theorem no_observable_varies_with_the_onlooker: "observable x \<longrightarrow> \<not> observer_indexed x"
+theorem observables_are_derived_with_no_onlooker_parameter:
+  "observable x \<longrightarrow> (\<exists>g. derived_from x g \<and> \<not> onlooker_parameter x g)"
   using AH3 AH7 by blast
 
 theorem beauty_without_data_is_a_candidate_only:
@@ -110,6 +128,10 @@ lemma "\<exists>x. abasic x"   \<comment> \<open>the theory does not say that an
 lemma "geom g \<longrightarrow> abasic g"   \<comment> \<open>in particular it does not say the geometries are rock bottom\<close>
   nitpick[user_axioms, card aob = 1, card atheory = 1, expect = genuine] oops
 lemma "derived_from x g \<longrightarrow> aspatiotemporal x \<or> observable x \<or> standard_input x"   \<comment> \<open>other things may be derived too\<close>
+  nitpick[user_axioms, card aob = 2, card atheory = 1, expect = genuine] oops
+lemma "aspatiotemporal x \<longrightarrow> \<not> varies_across_kinds x"   \<comment> \<open>the old AH7 no longer follows, across kinds of observer\<close>
+  nitpick[user_axioms, card aob = 2, card atheory = 1, expect = genuine] oops
+lemma "observable x \<longrightarrow> \<not> varies_within_kind x"   \<comment> \<open>nor within a kind\<close>
   nitpick[user_axioms, card aob = 2, card atheory = 1, expect = genuine] oops
 lemma "inevitable T \<longrightarrow> awarranted T"   \<comment> \<open>beauty alone does not warrant\<close>
   nitpick[user_axioms, card aob = 1, card atheory = 1, expect = genuine] oops

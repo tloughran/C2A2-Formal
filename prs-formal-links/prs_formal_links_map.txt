@@ -149,14 +149,14 @@ Rosati | theorem | Letting any one fully informed verdict settle the good absolu
 @arkanihamed
 AH1 | axiom | Derivation, in this file, is always from a positive geometry. | 2 5 |
 AH2 | axiom | Every item in space and time, time order included, is derived from a positive geometry. | 1 7 9 34 35 |
-AH3 | axiom | Amplitudes and correlators are read off geometries. | 2 6 13 23 28 | 11 12
+AH3 | axiom | Amplitudes and correlators are fixed by geometries. | 2 6 13 23 28 | 11 12
 AH4 | axiom | Locality, unitarity and time evolution are outputs, not inputs. | 1 5 13 34 |
 AH5 | axiom | The geometries are not in space and time. | 1 2 |
 AH6 | axiom | What is derived is not fundamental. | 1 |
-AH7 | axiom | Nothing read off a geometry varies with who is looking. | 21 22 |
+AH7 | axiom | No derivation from a geometry has a free parameter for an onlooker (weakened 2026-12-17). | 21 22 |
 AH8 | axiom | Inevitability proposes: it earns a theory its test. | 4 27 |
 AH9 | axiom | Data disposes: no acceptance without a fit. | 27 | 4
-nothing_in_spacetime_varies_with_the_onlooker | theorem | No item in space and time varies with who is looking. | 21 22 |
+spacetime_is_derived_with_no_onlooker_parameter | theorem | Every item in space and time is derived with no free parameter for an onlooker. | 21 22 |
 @mcgilchrist
 MG1 | axiom | Nothing is disclosed except through attention. PRS-05, 44 | 5 44 |
 MG2 | axiom | Primacy: every re-presentation is of something the right hemisphere first disclosed to someone. PRS-01, 02, 53 | 1 2 53 56 | 
@@ -287,10 +287,12 @@ W6 ruliad_is_mind_at_large | assumption | Wolfram's whole and Kastrup's whole ar
 W7 one_way_reach | assumption | Some agent has another within reach, and not the other way round. | |
 W8 tw_keeps_order | assumption | Before and after are the same for Hoffman and Wolfram. | |
 A1 wa_same_spacetime | assumption | Wolfram and Arkani-Hamed mean the same by "an item in space and time". | wolfram:1 arkanihamed:1 |
-A2 constructs_vary_with_the_observer | assumption | What an observer makes of its sample varies with who the observer is. | wolfram:6 | arkanihamed:21
+A2 constructs_vary_across_kinds | assumption | What an observer makes of its sample is there for that kind of observer and not for every kind. | wolfram:6 | arkanihamed:21
 A3 wa_same_fundamental | assumption | Wolfram and Arkani-Hamed mean the same by "fundamental". | |
 A4 ruliad_is_a_geometry | assumption | The ruliad is one of the positive geometries. | |
 A5 ha_same_spacetime | assumption | Hoffman and Arkani-Hamed mean the same by "an item in space and time". | hoffman:4 arkanihamed:1 |
-A6 icons_vary_with_the_agent | assumption | An icon varies with whose interface it is on. | hoffman:42 |
+A6 icons_vary_across_kinds | assumption | An icon is there for one kind of agent and not for every kind. | hoffman:42 |
 A7 ha_same_fundamental | assumption | Hoffman and Arkani-Hamed mean the same by "fundamental". | |
 A8 geometries_are_agents | assumption | Every positive geometry is a conscious agent seen from outside. | arkanihamed:3 |
+A9 no_parameter_no_variation | assumption | What is derived with no onlooker parameter is there for every kind of observer (the old AH7). | |
+A10 like_us_agree_up_to_frame | assumption | Observers like us make the same spacetime, up to a choice of frame. | |
