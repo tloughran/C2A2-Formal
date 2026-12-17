@@ -1,0 +1,18 @@
+Running C2A2_Formal ...
+C2A2_Formal FAILED (see also "isabelle build_log -H Error C2A2_Formal")
+*** Failed to apply initial proof method (line 443 of "~/C2A2-Formal/Loughran.thy"):
+*** using this:
+***     q ≠ p
+***     experiences t p x
+***     experiences t q x
+***     ?p ≠ ?q ∧ experiences ?t ?p ?x ∧ experiences ?t ?q ?x ⟶
+***     shared_by {?p, ?q} ?t ?x
+*** goal (1 subgoal):
+***  1. shared_by {p, q} t
+***      x
+*** At command "by" (line 443 of "~/C2A2-Formal/Loughran.thy")
+*** Unexpected outcome: "potential"
+*** At command "nitpick" (line 469 of "~/C2A2-Formal/Loughran.thy")
+Unfinished session(s): C2A2_Formal
+0:03:59 elapsed time, 0:02:36 cpu time, factor 0.65
+EXIT 1

@@ -165,10 +165,14 @@ theorem pursued_goals_are_real:
   "pursues a g \<longrightarrow> real (ge g)"
   using B17 B19 CA3 by blast
 
-theorem agential_talk_is_not_core_talk:
-  \<comment> \<open>wherever there is a collective, Levin's way of talking speaks of something the Core Theory does not\<close>
-  "collective a \<longrightarrow> agential \<noteq> core"
+theorem agential_talk_is_not_fundamental_talk:
+  \<comment> \<open>wherever there is a collective, Levin's way of talking speaks of something the fundamental theory does not.
+     Until the CA1 split (2026-12-16) this read "agential \<noteq> core" under the name agential_talk_is_not_core_talk.\<close>
+  "collective a \<longrightarrow> agential \<noteq> fund"
   unfolding collective_def using B15 B18 LV4a CA1 by metis
+
+lemma "collective a \<longrightarrow> agential \<noteq> core"   \<comment> \<open>CA1 split: the older statement no longer follows; the Core Theory may speak of things that are not fundamental\<close>
+  nitpick[user_axioms, card ag = 2, card goal = 1, card ent = 2, card voc = 2, card ptheory = 1, expect = genuine] oops
 
 definition in_principle :: bool where
   \<comment> \<open>E1 (Carroll): the success of every useful way of talking could be derived from the Core Theory\<close>

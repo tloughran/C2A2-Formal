@@ -380,4 +380,185 @@ lemma observer_relative_lunch  \<comment> \<open>consistent with Loughran's axio
 lemma observer_relative_lunch  \<comment> \<open>... and not forced by them\<close>
   nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lform = 1, expect = genuine] oops
 
+section \<open>Shared perception and two levels of objectivity (Tom, 2026-12-16)\<close>
+
+text \<open>Tom's view, stated 2026-12-16 (17:05 and 17:33; verbatim in HANDOFF.md),
+  "probably shared by W" (Wolfram).  All stability is relative to an observer;
+  any shared judgement of stability is "logically minimized at 2".  "You can
+  experience privately, but you can't perceive privately."  A shared
+  perception need not be veridical in the fullest sense: "they all saw the
+  mirage" makes sense.  So there are two levels.
+
+  Level 1, shared_by: a group of at least two, every member of which has the
+  experience.  Level 2, holds_up: Tom, 2026-12-16 18:36: "stable against all
+  comers is inter-tradition dialogue talk".  So level 2 is built on the wager
+  (better_us): the comers are the rivals of the group's tradition A, and the
+  test is the dually mature.  real_against G t x A B: some open course reaches
+  a time fully informed about A and B, and at every such time every dually
+  mature member of G still has the experience.  holds_up G t x A: shared now,
+  and real against every rival of A.  The first version (shared on every open
+  course of the same group) is kept in _backup_2026-12-16_CA1/.
+
+  Limitations.  (a) Tom's level 1 has the members' probabilities of action
+  causally linked to an experience "they would describe as the same in some
+  sense"; plain HOL has no probabilities, so the link and the sameness are
+  carried only by both members experiencing the same lthing.  (b) The
+  shape of level 2 (who the comers are, that each rival must be reachable,
+  that the dually mature members of G give the verdict) is Claude's build on
+  Tom's one-line ruling, not yet confirmed.  A tradition with no rival has
+  nothing to hold up against, so there holds_up is just shared_by.  (c) Definitions
+  only: no axiom is added, so nothing here can make the theory inconsistent.
+  No bridge to Wolfram's WO12 is asserted.\<close>
+
+typedecl lthing   \<comment> \<open>what an experience is of, as the one having it would describe it\<close>
+
+consts
+  experiences :: "time \<Rightarrow> person \<Rightarrow> lthing \<Rightarrow> bool"  \<comment> \<open>at t, p has an experience p would describe as of x; may be private\<close>
+
+definition shared_by :: "person set \<Rightarrow> time \<Rightarrow> lthing \<Rightarrow> bool" where
+  \<comment> \<open>level 1: at t, x is a shared perception of G: G has at least two members and every member experiences x\<close>
+  "shared_by G t x \<equiv> (\<exists>p\<in>G. \<exists>q\<in>G. p \<noteq> q) \<and> (\<forall>p\<in>G. experiences t p x)"
+
+definition perceived :: "time \<Rightarrow> person \<Rightarrow> lthing \<Rightarrow> bool" where
+  \<comment> \<open>at t, p perceives x (not merely experiences it): p belongs to some group that shares it\<close>
+  "perceived t p x \<equiv> \<exists>G. p \<in> G \<and> shared_by G t x"
+
+definition real_against :: "person set \<Rightarrow> time \<Rightarrow> lthing \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>the perception wager made at t, for A against the comer B: some open course reaches a time fully informed about A and B, and on every open course every member of G who is dually mature still experiences x\<close>
+  "real_against G t x A B \<equiv> (\<exists>u. le t u \<and> informed G u A B) \<and>
+     (\<forall>u. le t u \<longrightarrow> (\<forall>p\<in>G. dual u p A B \<longrightarrow> experiences u p x))"
+
+definition holds_up :: "person set \<Rightarrow> time \<Rightarrow> lthing \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>level 2: all things considered real for G, whose tradition is A: shared now, and real against all comers (every rival of A)\<close>
+  "holds_up G t x A \<equiv> shared_by G t x \<and> (\<forall>B. rival A B \<longrightarrow> real_against G t x A B)"
+
+theorem perception_is_experience: "perceived t p x \<longrightarrow> experiences t p x"
+  unfolding perceived_def shared_by_def by blast
+
+theorem no_private_perception:  \<comment> \<open>"you can't perceive privately"\<close>
+  "perceived t p x \<longrightarrow> (\<exists>q. q \<noteq> p \<and> experiences t q x)"
+  unfolding perceived_def shared_by_def by metis
+
+theorem a_pair_suffices:  \<comment> \<open>"logically minimized at 2"\<close>
+  "p \<noteq> q \<and> experiences t p x \<and> experiences t q x \<longrightarrow> shared_by {p, q} t x"
+  unfolding shared_by_def by blast
+
+theorem perceived_iff_one_other:
+  "perceived t p x \<longleftrightarrow> experiences t p x \<and> (\<exists>q. q \<noteq> p \<and> experiences t q x)"
+proof
+  assume "perceived t p x"
+  then show "experiences t p x \<and> (\<exists>q. q \<noteq> p \<and> experiences t q x)"
+    using perception_is_experience no_private_perception by blast
+next
+  assume "experiences t p x \<and> (\<exists>q. q \<noteq> p \<and> experiences t q x)"
+  then obtain q where "q \<noteq> p" "experiences t p x" "experiences t q x" by blast
+  then have "shared_by {p, q} t x" unfolding shared_by_def by auto
+  then show "perceived t p x" unfolding perceived_def by blast
+qed
+
+theorem what_holds_up_is_shared: "holds_up G t x A \<longrightarrow> shared_by G t x"
+  unfolding holds_up_def by blast
+
+theorem perception_wager_test:  \<comment> \<open>how it is refuted: one later dually mature member who no longer has the experience\<close>
+  "real_against G t x A B \<and> le t u \<and> p \<in> G \<and> dual u p A B \<longrightarrow> experiences u p x"
+  unfolding real_against_def by blast
+
+theorem perception_wager_persists:  \<comment> \<open>it stays true on every course that can still reach a fully informed time\<close>
+  "real_against G t x A B \<and> le t u \<and> (\<exists>v. le u v \<and> informed G v A B) \<longrightarrow> real_against G u x A B"
+  unfolding real_against_def using TI2 by blast
+
+theorem real_against_sym: "real_against G t x A B \<longleftrightarrow> real_against G t x B A"
+  unfolding real_against_def using dual_sym informed_sym by simp
+
+lemma "\<exists>t p x. experiences t p x \<and> \<not> perceived t p x"   \<comment> \<open>"you can experience privately"\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "\<exists>G t x A B. rival A B \<and> holds_up G t x A"   \<comment> \<open>something can hold up against a rival\<close>
+  nitpick[satisfy, user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "\<exists>G t u x A B p. shared_by G t x \<and> rival A B \<and> le t u \<and> p \<in> G \<and> dual u p A B \<and> \<not> experiences u p x"
+  \<comment> \<open>"they all saw the mirage": shared now, and gone for a member who has since become dually mature\<close>
+  nitpick[satisfy, user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 2, card lthing = 1, expect = genuine] oops
+lemma "shared_by G t x \<and> rival A B \<longrightarrow> real_against G t x A B"   \<comment> \<open>so the two levels differ: sharing is not yet holding up\<close>
+  nitpick[user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "real_against G t x A B \<longrightarrow> shared_by G t x"   \<comment> \<open>nor does the wager alone say it is shared now\<close>
+  nitpick[user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "shared_by G t x \<longrightarrow> shared_by H t x"   \<comment> \<open>one community's shared perception does not bind another\<close>
+  nitpick[user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma "\<exists>a b c d t x r. shared_by {a, b} t x \<and> \<not> experiences t c x \<and> \<not> experiences t d x \<and> shared_by {a, b} t r \<and> shared_by {c, d} t r"
+  \<comment> \<open>the fork (us and bees), at level 1: the pair a, b share x and neither c nor d experiences it; r (the physics) is shared by both pairs.  box = false is needed: with Nitpick's default boxing this scope (four persons) reports only a potential model\<close>
+  nitpick[satisfy, user_axioms, box = false, card person = 4, card trad = 1, card doctrine = 1, card time = 1, card lthing = 2, expect = genuine] oops
+
+section \<open>H4 Rivals can be met (Tom, 2026-12-16 19:29) -- a hypothesis, not yet an axiom\<close>
+
+text \<open>Tom: "Every rival must be possibly meetable.  (Otherwise, they are no
+  rival; they are no indication of how beings like us can see the world, nor
+  could we ever perceive them as a rival.  So no not-possibly-meetable rival
+  is possible.)"  Stated here as a definition so that its consequences can be
+  seen before it is asserted.  "Met" is read as: on some course, at some time,
+  somebody is dually mature in the two.  That is the only notion of meeting
+  the theory has; whether it is the right one is the open question, because
+  of the theorem below.\<close>
+
+definition rivals_meetable :: bool where
+  "rivals_meetable \<equiv> \<forall>A B. rival A B \<longrightarrow> (\<exists>t p. dual t p A B)"
+
+theorem a_dividing_tradition_is_nobodys_rival:
+  \<comment> \<open>if meeting means dual maturity, a tradition that keeps its own adherents divided can be met by no one, so it is no one's rival\<close>
+  "rivals_meetable \<and> dividing A \<longrightarrow> \<not> rival A B"
+  unfolding rivals_meetable_def dual_def using dividing_tradition_has_no_mature_members by blast
+
+text \<open>Tom, 2026-12-16 19:45, on that theorem: a tradition is defined by what
+  it holds in common.  A grouping that divides its own members is "a mere
+  heap", without unity, and a tradition only in a pros hen sense: it is the
+  group who agree to divide others, together with those others.  It can be
+  engaged in its parts (the core, and those the core controls, "who may have
+  ears to hear"), but "insofar as they are divided, they are no tradition at
+  all".  So the theorem is accepted, read as: a heap is no one's rival AS A
+  TRADITION.  The type trad therefore contains both traditions proper and
+  heaps.  The next theorem shows how far the point reaches for a grouping
+  that divides EVERY adherent, which is what dividing says.
+
+  Tom, 20:00, corrects the identification of heap with dividing: "A genuine
+  tradition can exist inside a heap.  There may be a core group who agree
+  substantially ... but are mistaken about which other members do also ...
+  There could even be two traditions or more inside a heap ... not every
+  member of a heap need be divided, but can be whole-thus-far (the most any
+  of us are) and united with some others, with the contours of that group
+  just not fully recognized."  So heap is NOT dividing.  A heap is a grouping
+  that lacks the unity of a tradition; a wholly dividing grouping is the
+  limiting case.  unified is a new primitive with no axiom on it yet.\<close>
+
+definition lies_within :: "trad \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>C lies within A: whoever lives by C lives by A\<close>
+  "lies_within C A \<equiv> \<forall>t p. adheres t p C \<longrightarrow> adheres t p A"
+
+theorem what_lies_within_a_wholly_dividing_grouping_is_wholly_dividing:
+  \<comment> \<open>dividing says EVERY adherent is divided, so it passes to every part.  This is about the limiting case only, NOT about heaps in general (Tom, 20:00)\<close>
+  "dividing A \<and> lies_within C A \<longrightarrow> dividing C"
+  unfolding dividing_def lies_within_def by blast
+
+consts
+  unified :: "trad \<Rightarrow> bool"   \<comment> \<open>A holds enough in common to be a tradition proper ("a tradition is defined by what it holds in common")\<close>
+
+definition heap :: "trad \<Rightarrow> bool" where
+  \<comment> \<open>a grouping without the unity of a tradition: "a mere heap", a tradition only in a pros hen sense\<close>
+  "heap A \<equiv> \<not> unified A"
+
+definition wholly_dividing_is_heap :: bool where
+  \<comment> \<open>a hypothesis, not asserted: a grouping that divides every adherent is a heap\<close>
+  "wholly_dividing_is_heap \<equiv> \<forall>A. dividing A \<longrightarrow> heap A"
+
+lemma "\<exists>A C t p. C \<noteq> A \<and> heap A \<and> lies_within C A \<and> unified C \<and> mature t p C"
+  \<comment> \<open>a genuine tradition inside a heap, with a mature (so wholehearted) member\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, expect = genuine] oops
+lemma "\<exists>A C D. rivals_meetable \<and> wholly_dividing_is_heap \<and> heap A \<and> lies_within C A \<and> lies_within D A \<and> unified C \<and> unified D \<and> rival C D"
+  \<comment> \<open>two traditions inside one heap, rivals to each other and meetable: "there may be rivals in such groups"\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 3, card doctrine = 1, card time = 1, expect = genuine] oops
+lemma "heap A \<longrightarrow> dividing A"   \<comment> \<open>a heap need not divide every member\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, expect = genuine] oops
+
+lemma "rivals_meetable \<and> (\<exists>A B. rival A B)"   \<comment> \<open>consistent, with a pair of rivals\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+lemma rivals_meetable   \<comment> \<open>not forced by the axioms as they stand\<close>
+  nitpick[user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, expect = genuine] oops
+
 end

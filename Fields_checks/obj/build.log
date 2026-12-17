@@ -1,0 +1,7 @@
+Running Obj_Scratch ...
+Obj_Scratch FAILED (see also "isabelle build_log -H Error Obj_Scratch")
+*** Unexpected outcome: "potential"
+*** At command "nitpick" (line 469 of "~/C2A2-Formal/Fields_checks/obj/Loughran.thy")
+Unfinished session(s): Obj_Scratch
+0:00:26 elapsed time, 0:00:40 cpu time, factor 1.52
+EXIT 1

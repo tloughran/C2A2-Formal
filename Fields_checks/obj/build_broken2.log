@@ -1,0 +1,11 @@
+Running Obj_Scratch ...
+Obj_Scratch FAILED (see also "isabelle build_log -H Error Obj_Scratch")
+*** Failed to apply initial proof method (line 463 of "~/C2A2-Formal/Fields_checks/obj/Loughran.thy"):
+*** goal (1 subgoal):
+***  1. (∃u. le t u ∧ informed G u A B) ∧ le t u ∧ p ∈ G ∧ dual u p A B ⟶
+***     experiences u p
+***      x
+*** At command "by" (line 463 of "~/C2A2-Formal/Fields_checks/obj/Loughran.thy")
+Unfinished session(s): Obj_Scratch
+0:00:28 elapsed time, 0:00:41 cpu time, factor 1.45
+EXIT 1

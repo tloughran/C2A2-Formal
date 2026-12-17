@@ -12,10 +12,21 @@ text \<open>C2A2 v0.1 -- Karl Friston: the free energy principle.  DRAFT by Clau
 
   Plain HOL has no probabilities.  "Free energy", "surprise" and "conditional
   independence" are therefore not computed here; they appear only as yes-or-no
-  predicates.  That coarsening is the main limitation of this file.\<close>
+  predicates.  That coarsening is the main limitation of this file.
+
+  Limitation (Tom's ruling, 2026-12-16).  The theory takes its stock of things
+  (type sys) as fixed in advance.  Friston treats the carving of the world
+  into things, selves and other agents as itself inferred and revisable
+  (PRS-88).  So the theory cannot express a self that is a hypothesis, or a
+  boundary that is one coarse-graining among several.  On the reading of
+  PRS-43 the axioms say how lasting things must be modelled (a condition on
+  maps), not what is out there; the theory does not choose between that
+  reading and the plain physical one.  A proper build would make boundaries
+  relative to an observer's model; it waits on the nested-observation work
+  (C2A2_Nested_Observation, NO1-NO8).\<close>
 
 typedecl sys  \<comment> \<open>things at any scale: particle, cell, brain, organism, community.  No substrate is mentioned anywhere: that is how substrate-independence is encoded.\<close>
-typedecl st   \<comment> \<open>states a thing could be found in\<close>
+typedecl st   \<comment> \<open>states a thing could be found in; read widely: a state or a recurring course of states (a cycle, an orbit).  Tom's ruling 2026-12-16; PRS-75, 82, 95\<close>
 
 consts
   blanket     :: "sys \<Rightarrow> bool"         \<comment> \<open>s has a Markov blanket: a boundary that screens inside from outside.  How strictly the screening must hold is left open (vault FINDING-062).\<close>
@@ -24,7 +35,7 @@ consts
   infers      :: "sys \<Rightarrow> bool"         \<comment> \<open>s LITERALLY infers: the model is its own, not only the modeller's\<close>
   active      :: "sys \<Rightarrow> bool"         \<comment> \<open>s's blanket has active states: s can change what it senses\<close>
   expects     :: "sys \<Rightarrow> st \<Rightarrow> bool"   \<comment> \<open>c belongs to s's characteristic states (its "prior preference")\<close>
-  settles     :: "sys \<Rightarrow> st \<Rightarrow> bool"   \<comment> \<open>s comes to rest in c (not a passing excursion)\<close>
+  settles     :: "sys \<Rightarrow> st \<Rightarrow> bool"   \<comment> \<open>s keeps to c over the long run (not a passing excursion); coming to rest is one case, cycling through c forever is another\<close>
   acts_toward :: "sys \<Rightarrow> st \<Rightarrow> bool"   \<comment> \<open>s acts so as to bring c about\<close>
   senses      :: "sys \<Rightarrow> sys \<Rightarrow> bool"  \<comment> \<open>e influences s through s's sensory states\<close>
   tracks      :: "sys \<Rightarrow> sys \<Rightarrow> bool"  \<comment> \<open>s's internal states carry (as-if) beliefs about e\<close>
@@ -38,7 +49,7 @@ axiomatization where
   FR3: "infers s \<longrightarrow> conforms s" and
        \<comment> \<open>Literal inference is one way of conforming.  The converse is NOT assumed (PRS-42).\<close>
   FR4: "persists s \<and> settles s c \<longrightarrow> expects s c" and
-       \<comment> \<open>Surprise is kept low: a lasting thing settles only in its characteristic states.  Idealised: really "with high probability".\<close>
+       \<comment> \<open>Surprise is kept low: a lasting thing settles only in its characteristic states.  Idealised: really "with high probability".  With st and settles read widely (2026-12-16) this covers a thing that never comes to rest; the theory still cannot tell a resting point from a cycle, and says nothing of time-irreversibility.\<close>
   FR5: "conforms s \<and> active s \<and> expects s c \<longrightarrow> acts_toward s c" and
        \<comment> \<open>Active inference: a thing that can act, acts to make its expectations come true.\<close>
   FR6: "conforms s \<and> senses s e \<longrightarrow> tracks s e" and
@@ -96,7 +107,7 @@ section \<open>Left open (satisfiable, and refutable)\<close>
 
 lemma "(\<exists>s. conforms s) \<and> (\<forall>s. conforms s \<longrightarrow> infers s)"  \<comment> \<open>the literal reading is consistent with the principle ...\<close>
   nitpick[satisfy, user_axioms, card sys = 1, card st = 1, expect = genuine] oops
-lemma "conforms s \<longrightarrow> persists s"  \<comment> \<open>... and whether everything describable this way lasts is not settled either\<close>
+lemma "conforms s \<longrightarrow> persists s"  \<comment> \<open>... and whether everything describable this way lasts is not settled either.  PRS-79 states the principle for any multidimensional random dynamical system, wider than FR1's bounded and lasting things; FR1 is left as it is and this gap left open (Tom's ruling, 2026-12-16)\<close>
   nitpick[user_axioms, card sys = 1, card st = 1, expect = genuine] oops
 lemma "(\<exists>s. conforms s) \<and> (\<forall>s. conforms s \<longrightarrow> persists s)"
   nitpick[satisfy, user_axioms, card sys = 1, card st = 1, expect = genuine] oops

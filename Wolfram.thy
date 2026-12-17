@@ -74,7 +74,7 @@ axiomatization where
   WO5: "irreducible x \<longrightarrow> \<not> shortcuts a x" and
        \<comment> \<open>Nobody jumps ahead of an irreducible computation.  Sources: PRS-04.\<close>
   WO6: "like_us a \<longrightarrow> irreducible a" and
-       \<comment> \<open>An observer like us is itself an irreducible computation.  Sources: PRS-04, PRS-61.\<close>
+       \<comment> \<open>An observer like us is itself an irreducible computation.  A conjecture of the program: irreducibility is unproven for any specific simple rule (PRS-85).  Sources: PRS-04, PRS-61.\<close>
   WO7: "observer a \<longrightarrow> \<not> shortcuts a ruliad" and
        \<comment> \<open>"You can't out-predict the universe from inside the universe."  Sources: PRS-60.\<close>
   WO8: "feels_time_pass a \<longleftrightarrow> like_us a" and
@@ -86,7 +86,7 @@ axiomatization where
   WO11: "near t a b \<longrightarrow> observer a \<and> observer b \<and> near t b a" and
        \<comment> \<open>Nearness holds between observers, and is mutual.  Sources: PRS-51.\<close>
   WO12: "objective_for t a x \<longrightarrow> samples t a x \<and> (\<exists>b. b \<noteq> a \<and> near t a b \<and> samples t b x)"
-       \<comment> \<open>The objective world is a consensus: what a takes as objective, a samples, and so does another observer near a.  Sources: PRS-51.\<close>
+       \<comment> \<open>The objective world is a consensus: what a takes as objective, a samples, and so does another observer near a.  One other is the floor, kept on Tom's ruling of 2026-12-16 (a shared judgement is logically minimized at two); Wolfram himself stresses a community, "lots of us" (PRS-51, PRS-100).  Sources: PRS-51.\<close>
 
 definition wreach :: "wtime \<Rightarrow> wob \<Rightarrow> wob \<Rightarrow> bool" where
   \<comment> \<open>a's limited perspective at t, as far as other observers go: those near it\<close>

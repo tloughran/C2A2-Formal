@@ -1,0 +1,14 @@
+Running Obj_Scratch ...
+Obj_Scratch FAILED (see also "isabelle build_log -H Error Obj_Scratch")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 458 of "~/C2A2-Formal/Fields_checks/obj/Loughran.thy")
+*** Failed to apply initial proof method (line 428 of "~/C2A2-Formal/Fields_checks/obj/Loughran.thy"):
+*** goal (1 subgoal):
+***  1. (∃G. p ∈ G ∧ (∀p∈G. experiences t p x)) ⟶
+***     (∃q. q ≠ p ∧
+***          experiences t q
+***           x)
+*** At command "by" (line 428 of "~/C2A2-Formal/Fields_checks/obj/Loughran.thy")
+Unfinished session(s): Obj_Scratch
+0:00:27 elapsed time, 0:00:37 cpu time, factor 1.40
+EXIT 1

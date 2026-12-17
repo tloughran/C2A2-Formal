@@ -1,0 +1,14 @@
+Running C2A2_Formal ...
+C2A2_Formal FAILED (see also "isabelle build_log -H Error C2A2_Formal")
+*** Failed to load theory "C2A2_Formal.C2A2_Integration_MacIntyre" (unresolved "C2A2_Formal.C2A2_Integration")
+*** Type unification failed: Clash of types "goal" and "trad"
+*** 
+*** Type error in application: incompatible operand type
+*** 
+*** Operator:  Loughran.within :: trad ⇒ trad ⇒ bool
+*** Operand:   g :: goal
+*** 
+*** At command "theorem" (line 24 of "~/C2A2-Formal/C2A2_Integration.thy")
+Unfinished session(s): C2A2_Formal
+0:02:03 elapsed time, 0:02:34 cpu time, factor 1.24
+EXIT 1

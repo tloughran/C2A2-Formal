@@ -73,7 +73,8 @@ KA8, shares (Kastrup_Time) | axiom | Sharing is an alter's direct access to anot
 kreach (Kastrup_Time) | definition | An alter's limited perspective at a time: the minds it shares in, or whose appearance it perceives. | 64 104 | 
 loosened (Kastrup_Time) | definition | A loosening: the alter comes to share in a mind it did not share in before. | 10 55 62 102 |
 @carroll
-CA1 | axiom | The fundamental things are exactly those the Core Theory speaks of. | 1 88 | 5 14 16 62
+CA1 | axiom | The fundamental things are exactly those the fundamental theory speaks of (whatever that theory is; revised 2026-12-16). | 1 88 | 5 14 16 62
+CA1b | axiom | The fundamental theory is itself a useful vocabulary. | |
 CA2 | axiom | The Core Theory is accurate throughout the everyday regime. | 1 79 88 | 
 CA3 | axiom | Poetic naturalism: whatever a useful vocabulary speaks of is real. | 1 4 28 41 52 60 114 117 | 5 111
 CA4 | axiom | Emergence: every real thing that is not fundamental is fixed by something fundamental. | 11 19 34 35 41 83 | 18
@@ -129,6 +130,12 @@ LO12 | axiom | A mature member is capable of dialogue. | 1 2 |
 foremost | definition | Most advanced thus far: an adherent whom no adherent of the tradition is ahead of. | 7 |
 steady | definition | From a time on, maturity once reached is kept. A condition, not an axiom. | | 6 15
 dividing | definition | A tradition that keeps its own adherents divided. | |
+shared_by | definition | Level 1: a perception is shared by a group when the group has at least two members and every member has the experience (Tom, 2026-12-16). | |
+perceived | definition | To perceive, not merely experience, is to belong to some group that shares the experience. | |
+real_against | definition | The perception wager against one rival tradition: some open course reaches a fully informed time, and every dually mature member of the group still has the experience. | |
+holds_up | definition | Level 2: all things considered real for a group: shared now and real against every rival of its tradition (stable against all comers). | |
+no_private_perception | theorem | You can experience privately but you cannot perceive privately. | |
+the mirage | check | A group can share a perception that does not hold up. | |
 conversion is possible | check | A mature member of one tradition can later be mature in another and no longer in the first. | 6 15 |
 Rosati | theorem | Letting any one fully informed verdict settle the good absolutely is inconsistent once two such verdicts split. | |
 @arkanihamed
