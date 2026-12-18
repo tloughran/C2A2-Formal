@@ -57,13 +57,18 @@ theorem the_divided_are_isolated:
 theorem the_divided_do_not_flourish: "\<not> whole t p \<longrightarrow> \<not> flourishes (st t) (ps p)"
   using B11 divided_cannot_flourish by blast
 
+theorem wholehearted_love_of_God_casts_out_fear:
+  \<comment> \<open>New with ST8 (2026-12-18), found when a check failed: whoever is whole and loves God is close to God (ST8), and the fearful are close to no one (B12).\<close>
+  "whole t p \<and> loves (st t) (ps p) God \<longrightarrow> \<not> fearful t p"
+  using B11 B12 ST8 unfolding united_def by blast
+
 section \<open>What does NOT follow (nitpick must find a countermodel)\<close>
 
 lemma "mature t p A \<longrightarrow> close (st t) (ts A) (ps p)"   \<comment> \<open>closeness to a tradition need not be returned: maturity is not yet union\<close>
   nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
 lemma "mature t p A \<longrightarrow> flourishes (st t) (ps p)"   \<comment> \<open>mature membership is not union with God\<close>
   nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
-lemma "whole t p \<longrightarrow> \<not> fearful t p"   \<comment> \<open>the wholehearted are not thereby shown to be fearless\<close>
-  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "whole t p \<longrightarrow> \<not> fearful t p"   \<comment> \<open>the wholehearted are not thereby shown to be fearless (2 Stump persons since ST8: a whole person who does not love God)\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
 
 end

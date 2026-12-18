@@ -1,0 +1,3 @@
+session St8_Broken = HOL +
+  theories
+    Stump

@@ -1,0 +1,11 @@
+Running St8_Broken ...
+St8_Broken FAILED (see also "isabelle build_log -H Error St8_Broken")
+*** Failed to apply initial proof method (line 132 of "~/C2A2-Formal/Fields_checks/st8_broken/Stump.thy"):
+*** goal (1 subgoal):
+***  1. flourishes s p =
+***     (integrated s p ∧
+***      loves s p
+***       God)
+*** At command "by" (line 132 of "~/C2A2-Formal/Fields_checks/st8_broken/Stump.thy")
+Unfinished session(s): St8_Broken
+0:00:08 elapsed time, 0:00:03 cpu time, factor 0.45

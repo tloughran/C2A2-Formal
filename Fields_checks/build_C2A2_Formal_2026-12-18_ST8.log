@@ -1,0 +1,6 @@
+Running C2A2_Formal ...
+C2A2_Formal FAILED (see also "isabelle build_log -H Error C2A2_Formal")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 67 of "~/C2A2-Formal/C2A2_Integration_Stump.thy")
+Unfinished session(s): C2A2_Formal
+0:01:59 elapsed time, 0:03:31 cpu time, factor 1.76
