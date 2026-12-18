@@ -25,7 +25,11 @@ text \<open>C2A2 v0.3 -- Eleonore Stump: love, union and the defeat of suffering
   of flourishing.  ST7 gives LOVE of others, not union with them: by ST2
   nobody can be close to a divided person.  ST8 (same day): wholehearted
   love of God is union with God, so flourishing = being whole and loving God.
-  Not an axiom: that God is integrated.\<close>
+  ST9: God is wholehearted.  ST10 to ST12 (own section): two who flourish
+  and have fully exchanged are united; union brings respect for the other's
+  position on every matter, not agreement; respect is willingness to consider
+  together, not to act together.  ST10 to ST12 are Tom's statement, not
+  sourced to Stump.  Since ST9 every check uses at least two persons.\<close>
 
 typedecl sp      \<comment> \<open>persons, divine and human\<close>
 typedecl ill     \<comment> \<open>particular sufferings\<close>
@@ -75,11 +79,13 @@ axiomatization where
        \<comment> \<open>Wholehearted love of God is union with God: God's love is never the missing
            part (ST3), so nothing but the person's own will stands in the way
            (Tom, 2026-12-18 13:56: God necessarily loves every person, so "union and
-           loving come together"; being loved and union do not).\<close>
+           loving come together"; being loved and union do not).  RULED yes 14:19.\<close> and
+  ST9: "integrated s God"
+       \<comment> \<open>God is wholehearted, at every time (Tom, 2026-12-18 14:19).\<close>
 
 section \<open>Consistency (nitpick must find a model, or the build fails)\<close>
 
-lemma True nitpick[satisfy, user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+lemma True nitpick[satisfy, user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
 lemma "\<exists>s p. p \<noteq> God \<and> flourishes s p"
   nitpick[satisfy, user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
 lemma "\<exists>s p. p \<noteq> God \<and> \<not> flourishes s p"
@@ -135,6 +141,66 @@ theorem the_wholehearted_who_love_God_love_everyone:
   "integrated s p \<and> loves s p God \<longrightarrow> loves s p q"
   using union_is_wholehearted_love_of_God the_flourishing_love_everyone by blast
 
+section \<open>Union among those who flourish; respect (Tom, 2026-12-18 14:19)\<close>
+
+text \<open>Tom's own statement, not sourced to Stump's text or to a PRS entry:
+  two who both flourish are united "on full information exchange"; union does
+  not entail agreeing about everything, only respecting one another's position
+  on everything; and "to respect entails being willing to collaborate on
+  considering (not necessarily on acting)".
+  Claude's readings: full exchange = each has disclosed to the other all that
+  matters to him; a position = affirming or not affirming a matter; respect and
+  the two kinds of willingness are primitives, yes-or-no, each as of a time.\<close>
+
+typedecl matter   \<comment> \<open>anything a person can take a position on\<close>
+
+consts
+  told          :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> bool"            \<comment> \<open>at s, a has disclosed to b all that matters to a\<close>
+  affirms       :: "stime \<Rightarrow> sp \<Rightarrow> matter \<Rightarrow> bool"        \<comment> \<open>at s, a's position on m is yes\<close>
+  honors        :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> matter \<Rightarrow> bool"  \<comment> \<open>at s, a respects b's position on m\<close>
+  will_consider :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> matter \<Rightarrow> bool"  \<comment> \<open>at s, a is willing to think m through together with b\<close>
+  will_act      :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> matter \<Rightarrow> bool"  \<comment> \<open>at s, a is willing to act together with b on m\<close>
+
+definition full_exchange :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> bool" where
+  "full_exchange s a b \<equiv> told s a b \<and> told s b a"
+
+definition agree_on :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> matter \<Rightarrow> bool" where
+  "agree_on s a b m \<equiv> (affirms s a m \<longleftrightarrow> affirms s b m)"
+
+axiomatization where
+  ST10: "flourishes s p \<and> flourishes s q \<and> full_exchange s p q \<longrightarrow> united s p q" and
+        \<comment> \<open>Two who both flourish, once each has told the other all that matters, are united.\<close>
+  ST11: "united s a b \<longrightarrow> honors s a b m" and
+        \<comment> \<open>Union brings respect for the other's position on every matter.\<close>
+  ST12: "honors s a b m \<longrightarrow> will_consider s a b m"
+        \<comment> \<open>To respect is to be willing to consider together.\<close>
+
+lemma True nitpick[satisfy, user_axioms, card sp = 2, card ill = 1, card stime = 1, card matter = 1, expect = genuine] oops
+lemma "\<exists>s p q m. p \<noteq> God \<and> q \<noteq> God \<and> p \<noteq> q \<and> united s p q \<and> \<not> agree_on s p q m"
+  \<comment> \<open>union without agreement: two united persons who differ on a matter\<close>
+  nitpick[satisfy, user_axioms, card sp = 3, card ill = 1, card stime = 1, card matter = 1, expect = genuine] oops
+
+theorem union_is_mutual_respect:
+  "united s a b \<longrightarrow> honors s a b m \<and> honors s b a m"
+  using ST11[of s a b m] ST11[of s b a m] unfolding united_def by blast
+
+theorem those_who_flourish_and_exchange_will_consider_together:
+  "flourishes s p \<and> flourishes s q \<and> full_exchange s p q \<longrightarrow>
+     will_consider s p q m \<and> will_consider s q p m"
+  using ST10 union_is_mutual_respect ST12 by blast
+
+theorem union_with_God_is_mutual_respect:
+  \<comment> \<open>for Tom: a consequence he did not state.  God respects, and is willing to consider with, whoever is united with him.\<close>
+  "flourishes s p \<longrightarrow> honors s God p m \<and> honors s p God m \<and> will_consider s God p m"
+  using union_is_mutual_respect ST12 unfolding flourishes_def by blast
+
+lemma "honors s a b m \<longrightarrow> will_act s a b m"   \<comment> \<open>respect is willingness to consider together, not yet to act together\<close>
+  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, card matter = 1, expect = genuine] oops
+lemma "united s a b \<longrightarrow> will_act s a b m"   \<comment> \<open>nor does union give willingness to act together\<close>
+  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, card matter = 1, expect = genuine] oops
+lemma "will_consider s a b m \<longrightarrow> honors s a b m"   \<comment> \<open>willingness to consider together is not yet respect\<close>
+  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, card matter = 1, expect = genuine] oops
+
 section \<open>The defense, as a hypothesis (Tom, 2026-12-10)\<close>
 
 text \<open>The defense: every suffering serves the sufferer's own union with God.
@@ -143,9 +209,9 @@ text \<open>The defense: every suffering serves the sufferer's own union with Go
   not deliver it.\<close>
 
 lemma "(\<exists>p x. suffers p x) \<and> (\<forall>p x. suffers p x \<longrightarrow> serves_union p x)"   \<comment> \<open>universal redemptive suffering is possible\<close>
-  nitpick[satisfy, user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+  nitpick[satisfy, user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
 lemma "suffers p x \<longrightarrow> serves_union p x"   \<comment> \<open>... and is not a consequence of the rest\<close>
-  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
 
 theorem defeat_leaves_mourning:
   \<comment> \<open>IF the defense holds, a suffering serves the sufferer's union and is still fitly mourned\<close>
@@ -156,23 +222,23 @@ theorem defeat_leaves_mourning:
 section \<open>What does NOT follow (nitpick must find a countermodel)\<close>
 
 lemma "flourishes s p"   \<comment> \<open>universal salvation is not derivable\<close>
-  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
 lemma "loves s a b \<longrightarrow> united s a b"   \<comment> \<open>love can go unanswered\<close>
-  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
 lemma "serves_union p x \<longrightarrow> flourishes s p"   \<comment> \<open>a suffering that serves union does not guarantee it\<close>
-  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
 lemma "serves_union p x \<longrightarrow> \<not> mournable p x"   \<comment> \<open>defeat does not cancel mourning\<close>
-  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
 lemma "knows2 s a b \<longrightarrow> close s a b"   \<comment> \<open>knowing someone is not yet being close to them\<close>
-  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
 lemma "integrated s p \<longrightarrow> flourishes s p"   \<comment> \<open>wholeheartedness alone is not union (2 persons since ST8: a whole person who does not love God)\<close>
   nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
 lemma "loves s p God \<longrightarrow> loves s p q"   \<comment> \<open>a DIVIDED person can love God and fail to love someone: ST8 is for the wholehearted\<close>
   nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
 lemma "integrated s p \<and> sle s r \<longrightarrow> integrated r p"   \<comment> \<open>wholeheartedness can be lost\<close>
-  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 2, expect = genuine] oops
+  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 2, expect = genuine] oops
 
-lemma "flourishes s p \<and> flourishes s q \<longrightarrow> united s p q"   \<comment> \<open>ST7 gives love of others, not yet union with them, even between two who flourish\<close>
+lemma "flourishes s p \<and> flourishes s q \<longrightarrow> united s p q"   \<comment> \<open>two who flourish are not united without full exchange (ST10 needs it)\<close>
   nitpick[user_axioms, card sp = 3, card ill = 1, card stime = 1, expect = genuine] oops
 lemma "(\<forall>q. loves s p q) \<longrightarrow> flourishes s p"   \<comment> \<open>loving everyone is not yet union with God (since ST8: only for the divided)\<close>
   nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops

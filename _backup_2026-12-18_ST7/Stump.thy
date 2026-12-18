@@ -18,7 +18,14 @@ text \<open>C2A2 v0.3 -- Eleonore Stump: love, union and the defeat of suffering
   permission of suffering is a named hypothesis, not an axiom.  (3) The theory
   is DATED: love, closeness, knowledge and wholeheartedness are each as of a
   time, so that a person can be divided at one time and whole at a later one,
-  "in response to an invitation to receive love".  Sufferings are not dated.\<close>
+  "in response to an invitation to receive love".  Sufferings are not dated.
+
+  Tom's ruling, 2026-12-18.  flourishes stays union with God alone; love of
+  every other person flows from it (new axiom ST7) and is not a second part
+  of flourishing.  ST7 gives LOVE of others, not union with them: by ST2
+  nobody can be close to a divided person.  ST8 (same day): wholehearted
+  love of God is union with God, so flourishing = being whole and loving God.
+  Not an axiom: that God is integrated.\<close>
 
 typedecl sp      \<comment> \<open>persons, divine and human\<close>
 typedecl ill     \<comment> \<open>particular sufferings\<close>
@@ -58,8 +65,17 @@ axiomatization where
        \<comment> \<open>God loves every person at every time: the standing invitation.\<close>
   ST4: "united s p God \<longrightarrow> desires_union s p God" and
        \<comment> \<open>Union with God is not imposed: it needs the person's own desire for it.\<close>
-  ST6: "suffers p x \<and> heart p x \<longrightarrow> mournable p x"
+  ST6: "suffers p x \<and> heart p x \<longrightarrow> mournable p x" and
        \<comment> \<open>The problem of mourning: what costs a desire of the heart is fitly mourned.\<close>
+  ST7: "united s p God \<longrightarrow> loves s p q"
+       \<comment> \<open>Whoever is united with God loves every person (Tom, 2026-12-18: union with
+           God "entails love of other persons"; love of others FLOWS FROM union with
+           God and is not a second part of flourishing; PRS-10, PRS-19).\<close> and
+  ST8: "integrated s p \<and> loves s p God \<longrightarrow> united s p God"
+       \<comment> \<open>Wholehearted love of God is union with God: God's love is never the missing
+           part (ST3), so nothing but the person's own will stands in the way
+           (Tom, 2026-12-18 13:56: God necessarily loves every person, so "union and
+           loving come together"; being loved and union do not).\<close>
 
 section \<open>Consistency (nitpick must find a model, or the build fails)\<close>
 
@@ -94,6 +110,31 @@ theorem divided_cannot_flourish: "\<not> integrated s p \<longrightarrow> \<not>
 theorem unwilling_not_united: "\<not> desires_union s p God \<longrightarrow> \<not> flourishes s p"
   unfolding flourishes_def using ST4 by blast
 
+text \<open>Love of others flows from union with God (ST7; Tom, 2026-12-18).
+  flourishes stays defined as union with God alone.\<close>
+
+theorem the_flourishing_love_everyone: "flourishes s p \<longrightarrow> loves s p q"
+  unfolding flourishes_def using ST7 by blast
+
+theorem two_who_flourish_love_each_other:
+  "flourishes s p \<and> flourishes s q \<longrightarrow>
+     loves s p q \<and> loves s q p \<and> integrated s p \<and> integrated s q"
+  using the_flourishing_love_everyone divided_cannot_flourish by blast
+
+theorem whoever_fails_to_love_someone_does_not_flourish:
+  "\<not> loves s p q \<longrightarrow> \<not> flourishes s p"
+  using the_flourishing_love_everyone by blast
+
+text \<open>Union and loving come together (ST8; Tom, 2026-12-18).\<close>
+
+theorem union_is_wholehearted_love_of_God:
+  "flourishes s p \<longleftrightarrow> integrated s p \<and> loves s p God"
+  by (metis ST8 the_flourishing_love_everyone divided_cannot_flourish flourishes_def)
+
+theorem the_wholehearted_who_love_God_love_everyone:
+  "integrated s p \<and> loves s p God \<longrightarrow> loves s p q"
+  using union_is_wholehearted_love_of_God the_flourishing_love_everyone by blast
+
 section \<open>The defense, as a hypothesis (Tom, 2026-12-10)\<close>
 
 text \<open>The defense: every suffering serves the sufferer's own union with God.
@@ -124,10 +165,23 @@ lemma "serves_union p x \<longrightarrow> \<not> mournable p x"   \<comment> \<o
   nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
 lemma "knows2 s a b \<longrightarrow> close s a b"   \<comment> \<open>knowing someone is not yet being close to them\<close>
   nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
-lemma "integrated s p \<longrightarrow> flourishes s p"   \<comment> \<open>wholeheartedness alone is not union\<close>
-  nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "integrated s p \<longrightarrow> flourishes s p"   \<comment> \<open>wholeheartedness alone is not union (2 persons since ST8: a whole person who does not love God)\<close>
+  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "loves s p God \<longrightarrow> loves s p q"   \<comment> \<open>a DIVIDED person can love God and fail to love someone: ST8 is for the wholehearted\<close>
+  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
 lemma "integrated s p \<and> sle s r \<longrightarrow> integrated r p"   \<comment> \<open>wholeheartedness can be lost\<close>
   nitpick[user_axioms, card sp = 1, card ill = 1, card stime = 2, expect = genuine] oops
+
+lemma "flourishes s p \<and> flourishes s q \<longrightarrow> united s p q"   \<comment> \<open>ST7 gives love of others, not yet union with them, even between two who flourish\<close>
+  nitpick[user_axioms, card sp = 3, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "(\<forall>q. loves s p q) \<longrightarrow> flourishes s p"   \<comment> \<open>loving everyone is not yet union with God (since ST8: only for the divided)\<close>
+  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
+
+section \<open>Love of the divided (nitpick must find a model)\<close>
+
+lemma "\<exists>s p q. p \<noteq> God \<and> q \<noteq> God \<and> flourishes s p \<and> \<not> integrated s q \<and> loves s p q \<and> \<not> close s p q"
+  \<comment> \<open>one who flourishes loves a divided person and, by ST2, cannot be close to her\<close>
+  nitpick[satisfy, user_axioms, card sp = 3, card ill = 1, card stime = 1, expect = genuine] oops
 
 section \<open>Left open (satisfiable, and refutable above)\<close>
 

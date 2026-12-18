@@ -34,7 +34,7 @@ lemma "\<exists>t p A B. dual t p A B \<and> prefers t p A B"
   nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, card sp = 1, card ill = 1, card stime = 1, expect = genuine] oops
 lemma "\<exists>t u p A. le t u \<and> \<not> integrated (st t) (ps p) \<and> fearful t p \<and> mature u p A"
   \<comment> \<open>Augustine, in the joint theory: divided and fearful, then later a mature member\<close>
-  nitpick[satisfy, user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 2, card sp = 1, card ill = 1, card stime = 2, expect = genuine] oops
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 2, card sp = 2, card ill = 1, card stime = 2, expect = genuine] oops
 
 section \<open>What the integration yields\<close>
 

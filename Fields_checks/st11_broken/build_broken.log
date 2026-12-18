@@ -1,0 +1,14 @@
+Running St11_Broken ...
+St11_Broken FAILED (see also "isabelle build_log -H Error St11_Broken")
+*** Failed to apply initial proof method (line 185 of "~/C2A2-Formal/Fields_checks/st11_broken/Stump.thy"):
+*** using this:
+***     close s a b ∧ close s b a ⟶ honors s a a m
+***     close s b a ∧ close s a b ⟶ honors s b b m
+*** goal (1 subgoal):
+***  1. close s a b ∧ close s b a ⟶
+***     honors s a b m ∧
+***     honors s b a
+***      m
+*** At command "by" (line 185 of "~/C2A2-Formal/Fields_checks/st11_broken/Stump.thy")
+Unfinished session(s): St11_Broken
+0:00:13 elapsed time, 0:00:09 cpu time, factor 0.71

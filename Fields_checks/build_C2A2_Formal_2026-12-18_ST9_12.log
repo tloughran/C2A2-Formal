@@ -1,0 +1,9 @@
+Running C2A2_Formal ...
+C2A2_Formal FAILED (see also "isabelle build_log -H Error C2A2_Formal")
+*** Inner syntax error (line 173 of "~/C2A2-Formal/Stump.thy")
+*** at "respects s a b m"
+*** Failed to parse prop
+*** At command "axiomatization" (line 170 of "~/C2A2-Formal/Stump.thy")
+*** Failed to load theory "C2A2_Formal.C2A2_Integration_Stump" (unresolved "C2A2_Formal.Stump")
+Unfinished session(s): C2A2_Formal
+0:02:08 elapsed time, 0:03:24 cpu time, factor 1.58
