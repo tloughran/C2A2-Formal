@@ -1,0 +1,22 @@
+Cleaned C2A2_Formal
+Running C2A2_Formal ...
+C2A2_Formal FAILED (see also "isabelle build_log -H Error C2A2_Formal")
+*** Unexpected outcome: "unknown"
+*** At command "nitpick" (line 30 of "~/C2A2-Formal/C2A2_Integration_MacIntyre.thy")
+*** Unexpected outcome: "unknown"
+*** At command "nitpick" (line 73 of "~/C2A2-Formal/C2A2_Integration_Stump.thy")
+*** Unexpected outcome: "potential"
+*** At command "nitpick" (line 38 of "~/C2A2-Formal/C2A2_Integration_Stump.thy")
+*** Unexpected outcome: "potential"
+*** At command "nitpick" (line 69 of "~/C2A2-Formal/C2A2_Integration_Stump.thy")
+*** Unexpected outcome: "unknown"
+*** At command "nitpick" (line 71 of "~/C2A2-Formal/C2A2_Integration_Stump.thy")
+*** Unexpected outcome: "unknown"
+*** At command "nitpick" (line 109 of "~/C2A2-Formal/C2A2_Integration_Stump.thy")
+*** Unexpected outcome: "unknown"
+*** At command "nitpick" (line 111 of "~/C2A2-Formal/C2A2_Integration_Stump.thy")
+*** Unexpected outcome: "unknown"
+*** At command "nitpick" (line 92 of "~/C2A2-Formal/C2A2_Integration_Stump.thy")
+Unfinished session(s): C2A2_Formal
+0:03:12 elapsed time, 0:04:20 cpu time, factor 1.35
+EXIT 1

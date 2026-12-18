@@ -1,0 +1,41 @@
+Running Respect_Broken ...
+Respect_Broken FAILED (see also "isabelle build_log -H Error Respect_Broken")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 991 of "~/C2A2-Formal/Fields_checks/respect/broken/Loughran.thy")
+*** Unexpected outcome: "none"
+*** At command "nitpick" (line 988 of "~/C2A2-Formal/Fields_checks/respect/broken/Loughran.thy")
+*** Failed to apply initial proof method (line 979 of "~/C2A2-Formal/Fields_checks/respect/broken/Loughran.thy"):
+*** goal (1 subgoal):
+***  1. judges G t A B ∧ le t u ∧ judges G u B A ⟶
+***     ¬ exchange_full G t A
+***        B
+*** At command "by" (line 979 of "~/C2A2-Formal/Fields_checks/respect/broken/Loughran.thy")
+*** Failed to apply initial proof method (line 974 of "~/C2A2-Formal/Fields_checks/respect/broken/Loughran.thy"):
+*** goal (1 subgoal):
+***  1. informed G s A B ∧ le s t ⟶
+***     le s t ∧
+***     informed G s A B ∧
+***     (∀u. le s u ∧ le u t ∧ informed G u A B ⟶
+***          same_outcome G s u A
+***           B)
+*** At command "by" (line 974 of "~/C2A2-Formal/Fields_checks/respect/broken/Loughran.thy")
+*** Failed to apply initial proof method (line 966 of "~/C2A2-Formal/Fields_checks/respect/broken/Loughran.thy"):
+*** using this:
+***     le t v
+***     informed G t A B ∧ le t u ∧ informed G u A B
+***     le u v ∧ informed G v A B
+*** goal (1 subgoal):
+***  1. same_outcome G t v A
+***      B
+*** At command "by" (line 966 of "~/C2A2-Formal/Fields_checks/respect/broken/Loughran.thy")
+*** Failed to apply initial proof method (line 942 of "~/C2A2-Formal/Fields_checks/respect/broken/Loughran.thy"):
+*** using this:
+***   informed G t A B ∧ judges G t A B
+*** goal (1 subgoal):
+***  1. ∀u. le t u ∧ informed G u A B ⟶
+***         judges G u A
+***          B
+*** At command "by" (line 942 of "~/C2A2-Formal/Fields_checks/respect/broken/Loughran.thy")
+Unfinished session(s): Respect_Broken
+0:00:52 elapsed time, 0:01:05 cpu time, factor 1.24
+EXIT 1

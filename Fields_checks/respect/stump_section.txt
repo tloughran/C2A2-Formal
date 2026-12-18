@@ -1,0 +1,31 @@
+section \<open>Union among those who flourish (Tom, 2026-12-18 14:19)\<close>
+
+text \<open>Tom's own statement, not sourced to Stump's text or to a PRS entry:
+  two who both flourish are united "on full information exchange".
+  Claude's reading, kept on his ruling of 15:08 (option (a)): here full
+  exchange is plain disclosure, each has told the other all that matters to
+  him.  Tom's own, question-relative notion of full exchange is built in
+  Loughran.thy (exchange_full) and no link between the two is asserted.
+
+  MOVED OUT 2026-12-18 (Tom, 14:44 and 15:08): respect.  What were ST11
+  (union brings respect on every matter) and ST12 (respect is willingness to
+  consider together), with the type matter and the constants affirms, honors,
+  will_consider and will_act, are his own and now live in Loughran.thy; ST12
+  is LO15 there, and ST11 is bridge B26 in C2A2_Integration_Stump.thy.  The
+  numbers ST11 and ST12 are retired.\<close>
+
+consts
+  told :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> bool"   \<comment> \<open>at s, a has disclosed to b all that matters to a\<close>
+
+definition full_exchange :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> bool" where
+  "full_exchange s a b \<equiv> told s a b \<and> told s b a"
+
+axiomatization where
+  ST10: "flourishes s p \<and> flourishes s q \<and> full_exchange s p q \<longrightarrow> united s p q"
+        \<comment> \<open>Two who both flourish, once each has told the other all that matters, are united.\<close>
+
+lemma True nitpick[satisfy, user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "\<exists>s p q. p \<noteq> God \<and> q \<noteq> God \<and> p \<noteq> q \<and> flourishes s p \<and> flourishes s q \<and> full_exchange s p q \<and> united s p q"
+  \<comment> \<open>two human persons who flourish, have told each other all that matters, and are united\<close>
+  nitpick[satisfy, user_axioms, card sp = 3, card ill = 1, card stime = 1, expect = genuine] oops
+

@@ -25,11 +25,10 @@ text \<open>C2A2 v0.3 -- Eleonore Stump: love, union and the defeat of suffering
   of flourishing.  ST7 gives LOVE of others, not union with them: by ST2
   nobody can be close to a divided person.  ST8 (same day): wholehearted
   love of God is union with God, so flourishing = being whole and loving God.
-  ST9: God is wholehearted.  ST10 to ST12 (own section): two who flourish
-  and have fully exchanged are united; union brings respect for the other's
-  position on every matter, not agreement; respect is willingness to consider
-  together, not to act together.  ST10 to ST12 are Tom's statement, not
-  sourced to Stump.  Since ST9 every check uses at least two persons.\<close>
+  ST9: God is wholehearted.  ST10 (own section): two who flourish and have
+  fully exchanged are united; Tom's statement, not sourced to Stump.  ST11
+  and ST12 (respect) were moved to Loughran.thy the same day, on his ruling.
+  Since ST9 every check uses at least two persons.\<close>
 
 typedecl sp      \<comment> \<open>persons, divine and human\<close>
 typedecl ill     \<comment> \<open>particular sufferings\<close>
@@ -141,65 +140,36 @@ theorem the_wholehearted_who_love_God_love_everyone:
   "integrated s p \<and> loves s p God \<longrightarrow> loves s p q"
   using union_is_wholehearted_love_of_God the_flourishing_love_everyone by blast
 
-section \<open>Union among those who flourish; respect (Tom, 2026-12-18 14:19)\<close>
+section \<open>Union among those who flourish (Tom, 2026-12-18 14:19)\<close>
 
 text \<open>Tom's own statement, not sourced to Stump's text or to a PRS entry:
-  two who both flourish are united "on full information exchange"; union does
-  not entail agreeing about everything, only respecting one another's position
-  on everything; and "to respect entails being willing to collaborate on
-  considering (not necessarily on acting)".
-  Claude's readings: full exchange = each has disclosed to the other all that
-  matters to him; a position = affirming or not affirming a matter; respect and
-  the two kinds of willingness are primitives, yes-or-no, each as of a time.\<close>
+  two who both flourish are united "on full information exchange".
+  Claude's reading, kept on his ruling of 15:08 (option (a)): here full
+  exchange is plain disclosure, each has told the other all that matters to
+  him.  Tom's own, question-relative notion of full exchange is built in
+  Loughran.thy (exchange_full) and no link between the two is asserted.
 
-typedecl matter   \<comment> \<open>anything a person can take a position on\<close>
+  MOVED OUT 2026-12-18 (Tom, 14:44 and 15:08): respect.  What were ST11
+  (union brings respect on every matter) and ST12 (respect is willingness to
+  consider together), with the type matter and the constants affirms, honors,
+  will_consider and will_act, are his own and now live in Loughran.thy; ST12
+  is LO15 there, and ST11 is bridge B26 in C2A2_Integration_Stump.thy.  The
+  numbers ST11 and ST12 are retired.\<close>
 
 consts
-  told          :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> bool"            \<comment> \<open>at s, a has disclosed to b all that matters to a\<close>
-  affirms       :: "stime \<Rightarrow> sp \<Rightarrow> matter \<Rightarrow> bool"        \<comment> \<open>at s, a's position on m is yes\<close>
-  honors        :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> matter \<Rightarrow> bool"  \<comment> \<open>at s, a respects b's position on m\<close>
-  will_consider :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> matter \<Rightarrow> bool"  \<comment> \<open>at s, a is willing to think m through together with b\<close>
-  will_act      :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> matter \<Rightarrow> bool"  \<comment> \<open>at s, a is willing to act together with b on m\<close>
+  told :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> bool"   \<comment> \<open>at s, a has disclosed to b all that matters to a\<close>
 
 definition full_exchange :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> bool" where
   "full_exchange s a b \<equiv> told s a b \<and> told s b a"
 
-definition agree_on :: "stime \<Rightarrow> sp \<Rightarrow> sp \<Rightarrow> matter \<Rightarrow> bool" where
-  "agree_on s a b m \<equiv> (affirms s a m \<longleftrightarrow> affirms s b m)"
-
 axiomatization where
-  ST10: "flourishes s p \<and> flourishes s q \<and> full_exchange s p q \<longrightarrow> united s p q" and
+  ST10: "flourishes s p \<and> flourishes s q \<and> full_exchange s p q \<longrightarrow> united s p q"
         \<comment> \<open>Two who both flourish, once each has told the other all that matters, are united.\<close>
-  ST11: "united s a b \<longrightarrow> honors s a b m" and
-        \<comment> \<open>Union brings respect for the other's position on every matter.\<close>
-  ST12: "honors s a b m \<longrightarrow> will_consider s a b m"
-        \<comment> \<open>To respect is to be willing to consider together.\<close>
 
-lemma True nitpick[satisfy, user_axioms, card sp = 2, card ill = 1, card stime = 1, card matter = 1, expect = genuine] oops
-lemma "\<exists>s p q m. p \<noteq> God \<and> q \<noteq> God \<and> p \<noteq> q \<and> united s p q \<and> \<not> agree_on s p q m"
-  \<comment> \<open>union without agreement: two united persons who differ on a matter\<close>
-  nitpick[satisfy, user_axioms, card sp = 3, card ill = 1, card stime = 1, card matter = 1, expect = genuine] oops
-
-theorem union_is_mutual_respect:
-  "united s a b \<longrightarrow> honors s a b m \<and> honors s b a m"
-  using ST11[of s a b m] ST11[of s b a m] unfolding united_def by blast
-
-theorem those_who_flourish_and_exchange_will_consider_together:
-  "flourishes s p \<and> flourishes s q \<and> full_exchange s p q \<longrightarrow>
-     will_consider s p q m \<and> will_consider s q p m"
-  using ST10 union_is_mutual_respect ST12 by blast
-
-theorem union_with_God_is_mutual_respect:
-  \<comment> \<open>for Tom: a consequence he did not state.  God respects, and is willing to consider with, whoever is united with him.\<close>
-  "flourishes s p \<longrightarrow> honors s God p m \<and> honors s p God m \<and> will_consider s God p m"
-  using union_is_mutual_respect ST12 unfolding flourishes_def by blast
-
-lemma "honors s a b m \<longrightarrow> will_act s a b m"   \<comment> \<open>respect is willingness to consider together, not yet to act together\<close>
-  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, card matter = 1, expect = genuine] oops
-lemma "united s a b \<longrightarrow> will_act s a b m"   \<comment> \<open>nor does union give willingness to act together\<close>
-  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, card matter = 1, expect = genuine] oops
-lemma "will_consider s a b m \<longrightarrow> honors s a b m"   \<comment> \<open>willingness to consider together is not yet respect\<close>
-  nitpick[user_axioms, card sp = 2, card ill = 1, card stime = 1, card matter = 1, expect = genuine] oops
+lemma True nitpick[satisfy, user_axioms, card sp = 2, card ill = 1, card stime = 1, expect = genuine] oops
+lemma "\<exists>s p q. p \<noteq> God \<and> q \<noteq> God \<and> p \<noteq> q \<and> flourishes s p \<and> flourishes s q \<and> full_exchange s p q \<and> united s p q"
+  \<comment> \<open>two human persons who flourish, have told each other all that matters, and are united\<close>
+  nitpick[satisfy, user_axioms, card sp = 3, card ill = 1, card stime = 1, expect = genuine] oops
 
 section \<open>The defense, as a hypothesis (Tom, 2026-12-10)\<close>
 

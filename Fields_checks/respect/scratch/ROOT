@@ -1,0 +1,5 @@
+session Respect_Scratch = HOL +
+  theories
+    Loughran
+    Stump
+    C2A2_Integration_Stump

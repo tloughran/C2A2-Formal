@@ -38,6 +38,12 @@ stime, sle (SO1, SO2) | type | The theory is dated, so a person can be divided a
 the defense | hypothesis | Every suffering serves the sufferer's own union with God. Possible, not asserted. | 5 12 13 |
 defeat_leaves_mourning | theorem | If the defense holds, a suffering serves union and is still fitly mourned. | 18 35 36 |
 what_flourishing_takes | theorem | Flourishing takes wholeheartedness, the person's own desire, and knowledge of God as a "you" in both directions. | 19 29 50 |
+ST7 | axiom | Whoever is united with God loves every person: love of others flows from union with God (Tom, 2026-12-18). | 10 19 |
+ST8 | axiom | Wholehearted love of God is union with God (Tom, 2026-12-18). | |
+ST9 | axiom | God is wholehearted, at every time (Tom, 2026-12-18). | |
+ST10 | axiom | Two who both flourish, once each has told the other all that matters, are united (Tom's statement, 2026-12-18; not sourced to Stump). | |
+the_flourishing_love_everyone | theorem | Whoever flourishes loves every person. | 10 19 |
+union_is_wholehearted_love_of_God | theorem | To flourish is to be whole and to love God. | |
 @hoffman
 HO1 | axiom | Interface theory: every object in space and time is an icon on some conscious agent's interface. | 1 16 24 42 58 66 |
 HO2 | axiom | Icons are not fundamental. | 1 18 41 69 |
@@ -163,6 +169,13 @@ a_tested_part_of_a_record_is_a_record | theorem | Any part of a record that cont
 record without the wager | check | A tradition with a track record need not be real all things considered, and need have no mature member. | |
 conversion is possible | check | A mature member of one tradition can later be mature in another and no longer in the first. | 6 15 |
 Rosati | theorem | Letting any one fully informed verdict settle the good absolutely is inconsistent once two such verdicts split. | |
+honors, will_consider, will_act | definition | Respect for another's position on a question, willingness to think it through together, willingness to act together: three different things (Tom, 2026-12-18). | |
+LO15 | axiom | To respect is to be willing to consider together, not necessarily to act together (Tom, 2026-12-18). | |
+exchange_full | definition | Full exchange on which of two traditions is preferable: the group is fully informed, and no further exchange on any open course would change the outcome (Tom, 2026-12-18, from his informed-desire paper). | |
+full_thus_far | definition | The candidate: an exchange not overturned by anything up to now, "thought to be full, thus far known". | |
+a_full_exchange_with_a_verdict_is_a_won_wager | theorem | A full exchange with a verdict is the same as being fully informed now with the wager true: the two accounts of "fully informed" meet. | |
+a_full_exchange_stays_full | theorem | A full exchange is still full at every later fully informed time. | |
+a_later_contrary_judgment_shows_it_was_not_full | theorem | A later contrary judgment shows the earlier exchange was not full. | |
 @arkanihamed
 AH1 | axiom | Derivation, in this file, is always from a positive geometry. | 2 5 |
 AH2 | axiom | Every item in space and time, time order included, is derived from a positive geometry. | 1 7 9 34 35 |
@@ -265,6 +278,7 @@ B9 | bridge | Stump + Loughran: mature membership is closeness to the tradition.
 B11 | bridge | Stump + Loughran: Loughran's wholeheartedness is Stump's, time for time. | stump:22 stump:23 |
 B12 | bridge | Stump + Loughran: a fearful person is close to no one. | |
 B13 | bridge | Stump + Loughran: the two kinds of time keep their order. | |
+B26 | bridge | Stump + Loughran: two persons united in Stump's sense each respect the other's position on every question (Tom, 2026-12-18; was Stump ST11). | |
 B14 | bridge | Levin + Carroll: every Levin agent is real in Carroll's sense. | carroll:9 carroll:41 carroll:60 levin:9 |
 B15 | bridge | Levin + Carroll: nothing that has an agent as a proper part is fundamental. | carroll:11 |
 B16 | bridge | Levin + Carroll: harnessing is causal; the whole makes a difference to each part coupled into it. | levin:35 levin:66 levin:156 carroll:24 carroll:94 | carroll:84

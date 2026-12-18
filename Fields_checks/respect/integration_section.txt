@@ -1,0 +1,38 @@
+section \<open>Union and respect: bridge B26 (Tom, 2026-12-18)\<close>
+
+text \<open>Tom, 14:19: being united "must not entail agree about everything; just
+  capable of respecting one another's position on everything."  Ruled 14:44
+  and 15:08: respect is his own notion and lives in Loughran.thy; Stump's
+  union stays in hers.  So the link is a bridge, B26: where two persons are
+  united in Stump's sense, each respects the other's position on every
+  question, in Loughran's sense.  It was Stump ST11 before the move.
+  Respect is now a relation between Loughran's persons, so "God respects"
+  can be said only of a person g whom ps sends to God.  Tom accepted that
+  consequence at 14:44; it is the third theorem below.\<close>
+
+axiomatization where
+  B26: "united (st t) (ps a) (ps b) \<longrightarrow> honors t a b m"
+
+lemma "\<exists>t p q m. p \<noteq> q \<and> united (st t) (ps p) (ps q) \<and> \<not> agree_on t p q m"
+  \<comment> \<open>union without agreement, in the joint theory: two united persons who differ on a question\<close>
+  nitpick[satisfy, user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card sp = 2, card ill = 1, card stime = 1, card lquestion = 1, expect = genuine] oops
+
+theorem union_is_mutual_respect:
+  "united (st t) (ps a) (ps b) \<longrightarrow> honors t a b m \<and> honors t b a m"
+  using B26[of t a b m] B26[of t b a m] unfolding united_def by blast
+
+theorem those_who_flourish_and_exchange_will_consider_together:
+  "flourishes (st t) (ps p) \<and> flourishes (st t) (ps q) \<and> full_exchange (st t) (ps p) (ps q) \<longrightarrow>
+     will_consider t p q m \<and> will_consider t q p m"
+  using ST10 union_is_mutual_respect LO15 by blast
+
+theorem union_with_God_is_mutual_respect:
+  \<comment> \<open>God respects, and is willing to consider with, whoever is united with him (accepted by Tom, 2026-12-18 14:44)\<close>
+  "ps g = God \<and> flourishes (st t) (ps p) \<longrightarrow> honors t g p m \<and> honors t p g m \<and> will_consider t g p m"
+  by (metis flourishes_def union_is_mutual_respect LO15)
+
+lemma "united (st t) (ps a) (ps b) \<longrightarrow> will_act t a b m"   \<comment> \<open>union does not give willingness to act together\<close>
+  nitpick[user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card sp = 2, card ill = 1, card stime = 1, card lquestion = 1, expect = genuine] oops
+lemma "honors t a b m \<longrightarrow> united (st t) (ps a) (ps b)"   \<comment> \<open>respect is not yet union\<close>
+  nitpick[user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card sp = 2, card ill = 1, card stime = 1, card lquestion = 1, expect = genuine] oops
+

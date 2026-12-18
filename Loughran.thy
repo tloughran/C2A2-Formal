@@ -842,4 +842,152 @@ lemma "\<exists>A s t s' t' x. track_record A s t x \<and> track_record A s' t' 
   \<comment> \<open>no precise clock: two records need not be comparable in length\<close>
   nitpick[satisfy, user_axioms, card person = 2, card trad = 2, card doctrine = 1, card time = 2, card lthing = 1, expect = genuine] oops
 
+section \<open>Respect, and full exchange on a question (Tom, 2026-12-18)\<close>
+
+text \<open>RESPECT.  Tom, 14:19: being united "must not entail agree about
+  everything; just capable of respecting one another's position on
+  everything.  To respect entails being willing to collaborate on considering
+  (not necessarily on acting)."  Ruled 14:44 and 15:08: this vocabulary is
+  his own and lives here ("Stump may hold them, but I've not read enough to
+  know that she does").  It was built first in Stump.thy as ST11 and ST12;
+  ST12 is now LO15 below, and ST11 is bridge B26 in C2A2_Integration_Stump.thy.
+  Ruled 14:44: "respects" stands for "capable of respecting", and a position
+  is yes or no on a question.  The word "respects" is taken by Isabelle/HOL,
+  so the constant is honors.  Tom's account of WHY union gives respect (on
+  the emerging view whoever is united with God is God considering under a
+  limited perspective, so respect follows from wholeness) is NOT built: it
+  needs the identity claim that sits in C2A2_Nested_Observation as a
+  hypothesis.
+
+  FULL EXCHANGE.  Tom, 14:44, from his informed-desire paper (not read by
+  Claude): "full exchange with respect to a question (in our case, as to
+  rational preferability between traditions) is sufficient exchange so that
+  no further exchange would change the outcome of the exchange.  That can
+  never be known, but a candidate exchange can be put forward and thought to
+  be full, thus far known."  15:08: "Full exchange is my own notion."  And:
+  "I take the two accounts of fully informed to be the same, but I may be
+  wrong, because I can't yet pin down why."
+
+  Built for the one question he names, which of A and B is rationally
+  preferable for a group G.  The outcome of an exchange at a time is G's
+  current judgment there: for A, for B, or neither.  exchange_full G t A B:
+  t is fully informed in the 12-09 sense (somebody in G is dually mature),
+  and at every fully informed time on every course still open from t the
+  outcome is the same as at t.  full_thus_far G s t A B is the candidate:
+  informed at s, and no fully informed time from s up to t has changed the
+  outcome.  It speaks of the actual past only (a single line, TI4).
+
+  What the build shows about his "the same".  The 12-09 account had split
+  his one notion in two.  informed gives the CONTENT of a full exchange;
+  the wager's second clause gives its STABILITY.  The first theorem below
+  says so exactly: an exchange that is full and has a verdict for A is the
+  same thing as a fully informed time at which the wager for A is true.
+  informed alone is not a full exchange (countermodel below), because
+  maturity can be lost and members can convert.  One difference remains:
+  a full exchange may have NO verdict (a stand-off that no further exchange
+  would move); the wager does not cover that case.
+
+  Limitations.  (a) Only the rational-preferability question is treated;
+  lquestion, the type of things one can take a position on, is not yet
+  connected to it.  (b) "Can never be known": the theory has no knowledge
+  operator.  What is shown is that being full thus far does not give being
+  full.  (c) Stump's ST10 keeps her plain disclosure (told); no link between
+  that and exchange_full is asserted (Tom's option (a), 15:08).  (d) No link
+  yet from will_consider to collaborates.  Definitions, and ONE axiom, LO15.\<close>
+
+typedecl lquestion   \<comment> \<open>anything a person can take a position on\<close>
+
+consts
+  affirms       :: "time \<Rightarrow> person \<Rightarrow> lquestion \<Rightarrow> bool"            \<comment> \<open>at t, a's position on m is yes\<close>
+  honors        :: "time \<Rightarrow> person \<Rightarrow> person \<Rightarrow> lquestion \<Rightarrow> bool"  \<comment> \<open>at t, a respects b's position on m\<close>
+  will_consider :: "time \<Rightarrow> person \<Rightarrow> person \<Rightarrow> lquestion \<Rightarrow> bool"  \<comment> \<open>at t, a is willing to think m through together with b\<close>
+  will_act      :: "time \<Rightarrow> person \<Rightarrow> person \<Rightarrow> lquestion \<Rightarrow> bool"  \<comment> \<open>at t, a is willing to act together with b on m\<close>
+
+definition agree_on :: "time \<Rightarrow> person \<Rightarrow> person \<Rightarrow> lquestion \<Rightarrow> bool" where
+  "agree_on t a b m \<equiv> (affirms t a m \<longleftrightarrow> affirms t b m)"
+
+axiomatization where
+  LO15: "honors t a b m \<longrightarrow> will_consider t a b m"
+        \<comment> \<open>To respect is to be willing to consider together (Tom, 2026-12-18 14:19).  Was Stump ST12; moved here on his ruling.\<close>
+
+lemma True nitpick[satisfy, user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "\<exists>t a b m. a \<noteq> b \<and> honors t a b m \<and> honors t b a m \<and> \<not> agree_on t a b m"
+  \<comment> \<open>respect without agreement: two who respect each other's position and differ\<close>
+  nitpick[satisfy, user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "honors t a b m \<longrightarrow> will_act t a b m"   \<comment> \<open>respect is willingness to consider together, not yet to act together\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "will_consider t a b m \<longrightarrow> honors t a b m"   \<comment> \<open>willingness to consider together is not yet respect\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "honors t a b m \<longrightarrow> honors t b a m"   \<comment> \<open>respect need not be returned\<close>
+  nitpick[user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+
+definition same_outcome :: "person set \<Rightarrow> time \<Rightarrow> time \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>G's current judgment between A and B is the same at u as at t: for A, for B, or neither\<close>
+  "same_outcome G t u A B \<equiv> (judges G u A B \<longleftrightarrow> judges G t A B) \<and> (judges G u B A \<longleftrightarrow> judges G t B A)"
+
+definition exchange_full :: "person set \<Rightarrow> time \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>at t, G's exchange on "A or B" is full: t is fully informed, and no further exchange, on any course still open, would change the outcome\<close>
+  "exchange_full G t A B \<equiv> informed G t A B \<and> (\<forall>u. le t u \<and> informed G u A B \<longrightarrow> same_outcome G t u A B)"
+
+definition full_thus_far :: "person set \<Rightarrow> time \<Rightarrow> time \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>the candidate: the exchange at s has not been overturned by anything up to t ("thought to be full, thus far known")\<close>
+  "full_thus_far G s t A B \<equiv> le s t \<and> informed G s A B \<and> (\<forall>u. le s u \<and> le u t \<and> informed G u A B \<longrightarrow> same_outcome G s u A B)"
+
+theorem a_full_exchange_with_a_verdict_is_a_won_wager:
+  \<comment> \<open>Tom's two accounts of "fully informed" meet here: full exchange with a verdict = informed now (content) and the wager true (stability)\<close>
+  "exchange_full G t A B \<and> judges G t A B \<longleftrightarrow> informed G t A B \<and> better_us G t A B"
+proof
+  assume a: "exchange_full G t A B \<and> judges G t A B"
+  hence "\<forall>u. le t u \<and> informed G u A B \<longrightarrow> judges G u A B"
+    unfolding exchange_full_def same_outcome_def by blast
+  moreover have "informed G t A B" using a unfolding exchange_full_def by blast
+  ultimately show "informed G t A B \<and> better_us G t A B"
+    unfolding better_us_def using TI1 by blast
+next
+  assume b: "informed G t A B \<and> better_us G t A B"
+  hence all: "\<forall>u. le t u \<and> informed G u A B \<longrightarrow> judges G u A B"
+    unfolding better_us_def by blast
+  hence jt: "judges G t A B" using b TI1 by blast
+  have "\<forall>u. le t u \<and> informed G u A B \<longrightarrow> same_outcome G t u A B"
+    unfolding same_outcome_def using all jt judges_asym by blast
+  thus "exchange_full G t A B \<and> judges G t A B"
+    unfolding exchange_full_def using b jt by blast
+qed
+
+theorem a_full_exchange_stays_full:
+  \<comment> \<open>"no further exchange would change the outcome": so it is still full at every later fully informed time\<close>
+  "exchange_full G t A B \<and> le t u \<and> informed G u A B \<longrightarrow> exchange_full G u A B"
+proof (intro impI)
+  assume a: "exchange_full G t A B \<and> le t u \<and> informed G u A B"
+  have "\<forall>v. le u v \<and> informed G v A B \<longrightarrow> same_outcome G u v A B"
+  proof (intro allI impI)
+    fix v assume v: "le u v \<and> informed G v A B"
+    hence "le t v" using a TI2 by blast
+    hence "same_outcome G t v A B" using a v unfolding exchange_full_def by blast
+    moreover have "same_outcome G t u A B" using a unfolding exchange_full_def by blast
+    ultimately show "same_outcome G u v A B" unfolding same_outcome_def by blast
+  qed
+  thus "exchange_full G u A B" using a unfolding exchange_full_def by blast
+qed
+
+theorem what_is_full_is_full_thus_far: "exchange_full G s A B \<and> le s t \<longrightarrow> full_thus_far G s t A B"
+  unfolding exchange_full_def full_thus_far_def by blast
+
+theorem a_later_contrary_judgment_shows_it_was_not_full:
+  \<comment> \<open>how a candidate is refuted\<close>
+  "judges G t A B \<and> le t u \<and> judges G u B A \<longrightarrow> \<not> exchange_full G t A B"
+  by (metis exchange_full_def same_outcome_def judges_asym judges_def informed_sym)
+
+lemma "\<exists>G t A B. exchange_full G t A B \<and> judges G t A B"   \<comment> \<open>a full exchange with a verdict is possible; the present may be one, and nothing in the theory says so\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "\<exists>G t A B. exchange_full G t A B \<and> \<not> judges G t A B \<and> \<not> judges G t B A"
+  \<comment> \<open>a full exchange with NO verdict is possible too: a stand-off that nothing further would move.  The wager does not cover this case\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "full_thus_far G s t A B \<longrightarrow> exchange_full G s A B"
+  \<comment> \<open>"that can never be known": unrefuted so far is not yet full\<close>
+  nitpick[user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 2, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "informed G t A B \<longrightarrow> exchange_full G t A B"
+  \<comment> \<open>dual maturity alone is the content of a full exchange, not its stability\<close>
+  nitpick[user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 2, card lthing = 1, card lquestion = 1, expect = genuine] oops
+
 end
