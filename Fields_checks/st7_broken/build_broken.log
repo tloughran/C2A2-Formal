@@ -1,0 +1,12 @@
+Running St7_Broken ...
+St7_Broken FAILED (see also "isabelle build_log -H Error St7_Broken")
+*** Failed to apply initial proof method (line 110 of "~/C2A2-Formal/Fields_checks/st7_broken/Stump.thy"):
+*** using this:
+***   united ?s ?p God ⟶ loves ?s ?p God
+*** goal (1 subgoal):
+***  1. united s p God ⟶
+***     loves s p
+***      q
+*** At command "by" (line 110 of "~/C2A2-Formal/Fields_checks/st7_broken/Stump.thy")
+Unfinished session(s): St7_Broken
+0:00:10 elapsed time, 0:00:03 cpu time, factor 0.37
