@@ -1,0 +1,38 @@
+Running Bins_Broken ...
+Bins_Broken FAILED (see also "isabelle build_log -H Error Bins_Broken")
+*** Failed to apply initial proof method (line 1063 of "~/C2A2-Formal/Fields_checks/bins/broken/Loughran.thy"):
+*** using this:
+***   prefers ?t ?p ?A ?B ⟶ ¬ prefers ?t ?p ?B ?A
+*** goal (1 subgoal):
+***  1. ¬ ((mature t p A ∧ ¬ mature t p B) ∧
+***        ((mature t p A ∧ mature t p B ∧ A ≠ B) ∧ prefers t p A B ∨
+***         (mature t p A ∧ mature t p B ∧ A ≠ B) ∧ prefers t p B A ∨
+***         (mature t p A ∧ mature t p B ∧ A ≠ B) ∧
+***         ¬ prefers t p A B ∧
+***         ¬ prefers t p B A ∧ (∃C. new_from_both t p C A B) ∨
+***         (mature t p A ∧ mature t p B ∧ A ≠ B) ∧
+***         ¬ prefers t p A B ∧ (∄C. new_from_both t p C A B))) ∧
+***     ¬ (((mature t p A ∧ mature t p B ∧ A ≠ B) ∧ prefers t p A B) ∧
+***        ((mature t p A ∧ mature t p B ∧ A ≠ B) ∧ prefers t p B A ∨
+***         (mature t p A ∧ mature t p B ∧ A ≠ B) ∧
+***         ¬ prefers t p A B ∧
+***         ¬ prefers t p B A ∧ (∃C. new_from_both t p C A B) ∨
+***         (mature t p A ∧ mature t p B ∧ A ≠ B) ∧
+***         ¬ prefers t p A B ∧ (∄C. new_from_both t p C A B))) ∧
+***     ¬ (((mature t p A ∧ mature t p B ∧ A ≠ B) ∧ prefers t p B A) ∧
+***        ((mature t p A ∧ mature t p B ∧ A ≠ B) ∧
+***         ¬ prefers t p A B ∧
+***         ¬ prefers t p B A ∧ (∃C. new_from_both t p C A B) ∨
+***         (mature t p A ∧ mature t p B ∧ A ≠ B) ∧
+***         ¬ prefers t p A B ∧ (∄C. new_from_both t p C A B))) ∧
+***     ¬ (((mature t p A ∧ mature t p B ∧ A ≠ B) ∧
+***         ¬ prefers t p A B ∧
+***         ¬ prefers t p B A ∧ (∃C. new_from_both t p C A B)) ∧
+***        (mature t p A ∧ mature t p B ∧ A ≠ B) ∧
+***        ¬ prefers t p A B ∧
+***        (∄C. new_from_both t p C A
+***              B))
+*** At command "by" (line 1063 of "~/C2A2-Formal/Fields_checks/bins/broken/Loughran.thy")
+Unfinished session(s): Bins_Broken
+0:00:44 elapsed time, 0:01:31 cpu time, factor 2.06
+EXIT 1

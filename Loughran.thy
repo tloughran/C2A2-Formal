@@ -990,4 +990,106 @@ lemma "informed G t A B \<longrightarrow> exchange_full G t A B"
   \<comment> \<open>dual maturity alone is the content of a full exchange, not its stability\<close>
   nitpick[user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 2, card lthing = 1, card lquestion = 1, expect = genuine] oops
 
+section \<open>The five outcomes of a meeting, tester by tester (Tom, 2026-12-18 15:57)\<close>
+
+text \<open>Step 17 of the inter-tradition dialogue algorithm sorts an interaction
+  into exactly one of five types: intractable disagreement, conversion,
+  complementary, transformative, incomplete (definitions in
+  wiki/intertradition-readout.html, from the Four Models paper).  Tom, 15:57:
+  "yes, add those 5", and: "these outcomes may be mutually exclusive for any
+  individual, but not across multiple evidentiary testers."  So a bin
+  belongs to ONE tester, and a meeting with several testers has a profile of
+  bins, which may be mixed (his example: "a transformation into some new T
+  for some, and a dissolved old T for others").
+
+  A tester here is a mature member p of A facing B.  Each bin is read from
+  A's side, as put_to_test is.  The same person is also a tester of B facing
+  A, and may sit in a different bin there (first theorem after the two on
+  exactly one bin).
+
+    incomplete      p has not reached maturity in B: the meeting is not yet
+                    thorough.
+    intractable     p is dually mature and still prefers A: fully informed,
+                    his disagreement with B stands.
+    conversion      p is dually mature and prefers B.
+    transformative  p is dually mature, prefers neither, and prefers to both
+                    some third tradition that continues both.
+    complementary   p is dually mature, prefers neither, and there is no such
+                    third.
+
+  Limitations.  (a) complementary is the remainder: "none of the other four".
+  Nothing positive says the two ways "both seem true"; a tester drawn to an
+  unrelated third tradition falls here too (check below).  (b) continues has
+  no axiom: what makes a new tradition "just as much a continuation from one
+  rival tradition as the other" is not stated.  (c) "Intractable", read per
+  tester, is standing firm when fully informed; the readout's sense (no agreed
+  resolution between the sides) appears at the level of the profile, as
+  testers in opposite bins, which is split.  (d) same_outcome, and so
+  exchange_full, still compare verdicts only, not profiles.  Definitions
+  only; NO axiom.\<close>
+
+consts
+  continues :: "trad \<Rightarrow> trad \<Rightarrow> bool"   \<comment> \<open>continues C A: C carries A's inquiry forward\<close>
+
+definition new_from_both :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>at t, p prefers to both A and B a third tradition C that continues each of them\<close>
+  "new_from_both t p C A B \<equiv> C \<noteq> A \<and> C \<noteq> B \<and> continues C A \<and> continues C B \<and> prefers t p C A \<and> prefers t p C B"
+
+definition bin_incomplete :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  "bin_incomplete t p A B \<equiv> mature t p A \<and> \<not> mature t p B"
+
+definition bin_intractable :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  "bin_intractable t p A B \<equiv> dual t p A B \<and> prefers t p A B"
+
+definition bin_conversion :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  "bin_conversion t p A B \<equiv> dual t p A B \<and> prefers t p B A"
+
+definition bin_transformative :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  "bin_transformative t p A B \<equiv> dual t p A B \<and> \<not> prefers t p A B \<and> \<not> prefers t p B A \<and> (\<exists>C. new_from_both t p C A B)"
+
+definition bin_complementary :: "time \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> trad \<Rightarrow> bool" where
+  "bin_complementary t p A B \<equiv> dual t p A B \<and> \<not> prefers t p A B \<and> \<not> prefers t p B A \<and> \<not> (\<exists>C. new_from_both t p C A B)"
+
+theorem every_tester_is_in_a_bin:
+  "mature t p A \<and> A \<noteq> B \<longrightarrow>
+     bin_incomplete t p A B \<or> bin_intractable t p A B \<or> bin_conversion t p A B \<or> bin_transformative t p A B \<or> bin_complementary t p A B"
+  unfolding bin_incomplete_def bin_intractable_def bin_conversion_def bin_transformative_def bin_complementary_def dual_def by blast
+
+theorem no_tester_is_in_two_bins:  \<comment> \<open>"mutually exclusive for any individual"\<close>
+  "\<not> (bin_incomplete t p A B \<and> (bin_intractable t p A B \<or> bin_conversion t p A B \<or> bin_transformative t p A B \<or> bin_complementary t p A B))
+   \<and> \<not> (bin_intractable t p A B \<and> (bin_conversion t p A B \<or> bin_transformative t p A B \<or> bin_complementary t p A B))
+   \<and> \<not> (bin_conversion t p A B \<and> (bin_transformative t p A B \<or> bin_complementary t p A B))
+   \<and> \<not> (bin_transformative t p A B \<and> bin_complementary t p A B)"
+  unfolding bin_incomplete_def bin_intractable_def bin_conversion_def bin_transformative_def bin_complementary_def dual_def using LO1 by blast
+
+theorem conversion_seen_from_one_side_is_standing_firm_seen_from_the_other:
+  "bin_conversion t p A B \<longleftrightarrow> bin_intractable t p B A"
+  unfolding bin_conversion_def bin_intractable_def using dual_sym by blast
+
+theorem a_judgment_is_every_tester_in_one_bin:
+  "judges G t A B \<longleftrightarrow> informed G t A B \<and> (\<forall>p\<in>G. dual t p A B \<longrightarrow> bin_intractable t p A B)"
+  unfolding judges_def bin_intractable_def by blast
+
+theorem a_split_is_two_testers_in_opposite_bins:  \<comment> \<open>the readout's "intractable disagreement", as a profile\<close>
+  "split G t A B \<longleftrightarrow> (\<exists>p\<in>G. \<exists>q\<in>G. bin_intractable t p A B \<and> bin_conversion t q A B)"
+  unfolding split_def bin_intractable_def bin_conversion_def by blast
+
+theorem a_mixed_profile_has_no_verdict:
+  \<comment> \<open>Tom's complex outcome: one tester stands with A, another prefers neither; then G judges for neither side\<close>
+  "p \<in> G \<and> q \<in> G \<and> bin_intractable t p A B \<and> (bin_transformative t q A B \<or> bin_complementary t q A B) \<longrightarrow>
+     \<not> judges G t A B \<and> \<not> judges G t B A"
+  unfolding judges_def bin_intractable_def bin_transformative_def bin_complementary_def using LO1 dual_sym by blast
+
+lemma "\<exists>t p A B. bin_transformative t p A B"   \<comment> \<open>a transformative outcome is possible; it needs a third tradition\<close>
+  nitpick[satisfy, user_axioms, card person = 1, card trad = 3, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "\<exists>G t p q A B. p \<in> G \<and> q \<in> G \<and> bin_intractable t p A B \<and> bin_transformative t q A B \<and> \<not> split G t A B"
+  \<comment> \<open>the complex outcome is possible, and it is not a split: no verdict without opposite sides\<close>
+  nitpick[satisfy, user_axioms, box = false, card person = 2, card trad = 3, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "dual t p A B \<and> \<not> prefers t p A B \<and> \<not> prefers t p B A \<longrightarrow> bin_transformative t p A B"
+  \<comment> \<open>"prefers neither" does not by itself show transformation\<close>
+  nitpick[user_axioms, card person = 1, card trad = 2, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "bin_complementary t p A B \<longrightarrow> \<not> (\<exists>D. prefers t p D A \<and> prefers t p D B)"
+  \<comment> \<open>limitation (a): a tester drawn to an unrelated third tradition is binned complementary\<close>
+  nitpick[user_axioms, card person = 1, card trad = 3, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+
 end

@@ -1,0 +1,7 @@
+Running Bins_Scratch ...
+Bins_Scratch FAILED (see also "isabelle build_log -H Error Bins_Scratch")
+*** Unexpected outcome: "potential"
+*** At command "nitpick" (line 1087 of "~/C2A2-Formal/Fields_checks/bins/scratch/Loughran.thy")
+Unfinished session(s): Bins_Scratch
+0:00:41 elapsed time, 0:01:28 cpu time, factor 2.12
+EXIT 1
