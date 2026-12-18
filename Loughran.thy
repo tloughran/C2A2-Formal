@@ -1092,4 +1092,58 @@ lemma "bin_complementary t p A B \<longrightarrow> \<not> (\<exists>D. prefers t
   \<comment> \<open>limitation (a): a tester drawn to an unrelated third tradition is binned complementary\<close>
   nitpick[user_axioms, card person = 1, card trad = 3, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
 
+section \<open>Founding, and recognizing maturity (Tom, 2026-12-18 16:32)\<close>
+
+text \<open>FOUNDING.  Tom, 16:32: "A single individual founds a tradition only
+  when a 2nd person is shown to be able to enter it fully.  Otherwise, there
+  is only a potential tradition with ... a leading adherent.  It takes 2 to
+  tango.  But the 2nd person in is a cofounder: prior to that, there is no
+  repeatable way of thought and practice in evidence.  Seem right?"  The
+  phrase he asks for is foremost ("most advanced thus far", 12-10).
+
+  Built as a HYPOTHESIS, never_mature_alone, NOT an axiom: nobody is a mature
+  member of A unless, by then, somebody else has been one.  Claude's reading
+  of "shown": at that time or EARLIER, so a second who has since died or left
+  still counts (the stairway case of 15:08 needs this).  Under it the first
+  mature members of a tradition arrive together (founders_come_in_pairs), and
+  a lone leader whom nobody has ever joined is not yet mature.  Asserting it
+  would touch every check in every importing theory that has one person
+  dually mature; that is a build for a fresh session, on his word.
+
+  RECOGNIZING MATURITY.  Ruled 16:32, per Claude's recommendation: one bare
+  relation, accepts_mature, with NO axiom making it accurate.  It has to be
+  fallible: the intruder of 12-16 is someone accepted as mature who is not.
+  It is not yet used; the interpreter test of 15:20 will use it.\<close>
+
+consts
+  accepts_mature :: "time \<Rightarrow> person \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> bool"   \<comment> \<open>at t, p takes q to be a mature member of A\<close>
+
+definition never_mature_alone :: bool where
+  \<comment> \<open>HYPOTHESIS: maturity in A requires that somebody else has been mature in A, then or earlier\<close>
+  "never_mature_alone \<equiv> \<forall>t p A. mature t p A \<longrightarrow> (\<exists>s q. le s t \<and> q \<noteq> p \<and> mature s q A)"
+
+definition first_maturity :: "time \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>t is a first time at which anyone is a mature member of A\<close>
+  "first_maturity t A \<equiv> (\<exists>p. mature t p A) \<and> (\<forall>s q. le s t \<and> s \<noteq> t \<longrightarrow> \<not> mature s q A)"
+
+theorem founders_come_in_pairs:  \<comment> \<open>"the 2nd person in is a cofounder"\<close>
+  "never_mature_alone \<and> first_maturity t A \<and> mature t p A \<longrightarrow> (\<exists>q. q \<noteq> p \<and> mature t q A)"
+  unfolding never_mature_alone_def first_maturity_def by metis
+
+theorem a_lone_leader_is_not_yet_mature:
+  "never_mature_alone \<and> (\<forall>s q. le s t \<and> mature s q A \<longrightarrow> q = p) \<longrightarrow> \<not> mature t p A"
+  unfolding never_mature_alone_def by blast
+
+lemma "never_mature_alone \<and> (\<exists>t p A. mature t p A)"   \<comment> \<open>the hypothesis is consistent with there being mature members\<close>
+  nitpick[satisfy, user_axioms, box = false, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma never_mature_alone   \<comment> \<open>... and it is not forced: as the axioms stand, one person can be mature alone\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "\<exists>t p A. never_mature_alone \<and> foremost t p A \<and> (\<forall>u q. \<not> mature u q A)"
+  \<comment> \<open>a potential tradition: a leading adherent, and no mature member yet\<close>
+  nitpick[satisfy, user_axioms, box = false, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "\<exists>t p q A. accepts_mature t p q A \<and> \<not> mature t q A"   \<comment> \<open>acceptance can be mistaken: the intruder\<close>
+  nitpick[satisfy, user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "mature t q A \<longrightarrow> accepts_mature t p q A"   \<comment> \<open>and a mature member can go unrecognized\<close>
+  nitpick[user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+
 end
