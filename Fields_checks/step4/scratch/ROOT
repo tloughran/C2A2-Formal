@@ -1,0 +1,3 @@
+session Step4_Scratch = HOL +
+  theories
+    Loughran

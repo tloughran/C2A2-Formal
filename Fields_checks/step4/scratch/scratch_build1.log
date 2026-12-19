@@ -1,0 +1,4 @@
+Running Step4_Scratch ...
+Finished Step4_Scratch (0:00:59 elapsed time, 0:01:42 cpu time, factor 1.71)
+0:01:04 elapsed time, 0:01:42 cpu time, factor 1.60
+/Applications/Isabelle2026.app/bin/isabelle build -D .  171.49s user 40.43s system 315% cpu 1:07.10 total

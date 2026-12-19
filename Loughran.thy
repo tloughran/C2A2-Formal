@@ -1146,4 +1146,110 @@ lemma "\<exists>t p q A. accepts_mature t p q A \<and> \<not> mature t q A"   \<
 lemma "mature t q A \<longrightarrow> accepts_mature t p q A"   \<comment> \<open>and a mature member can go unrecognized\<close>
   nitpick[user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
 
+section \<open>Engagement, mutual collaboration, and health (Tom, 2026-12-18 15:12, 15:20; ruled 2026-12-19)\<close>
+
+text \<open>THE DEAD.  Tom, 15:12: "members can be mature in a tradition while
+  dead.  You can collaborate with them: in unity with them, you take their
+  ends (knowable after their death) and advance them."  15:20: "One-way
+  collab is enough to sustain, but not enough for health, which is being
+  such as to be able to propagate itself through time."  Answering through
+  artifacts counts as dialogue, so the dead are capable of dialogue (LO12
+  needs no change).  Nothing here ties maturity to being alive.
+
+  ENGAGEMENT.  engages t p q A: at t, p takes up q's ends in A and advances
+  them.  One way: q need not do the same, and q may be dead.  Ruled 12-19
+  (a): collaborates stays a primitive, and LO16 says that engaging another
+  mature member of A, living or dead, gives collaborates.  So one-way
+  collaboration sustains.  The converse is not asserted: collaborates may
+  have other sources.
+
+  HEALTH.  Ruled 12-19 (b): healthy = sustaining, plus at least one pair of
+  living mature members who engage each other (mutual collaboration).
+  Apprentices are left out for now (cf. 12-17: a tradition can die through
+  bad relationships with its apprentices).
+
+  QUESTIONS WITHIN A TRADITION.  Ruled 12-19 (c), option O2 plus will_act:
+  one new bare primitive, concerns m A (m is a question within A's inquiry;
+  no axiom), and LO17: engaging q, on a question within A, gives both
+  willingness to consider it together (will_consider) and willingness to act
+  together on it (will_act).  Respect (LO15) gives only will_consider; union
+  (B26) gives respect on every question; engagement is narrower in scope
+  (A's questions only) and wider in what it gives (acting too).
+
+  THE INTERPRETER TEST.  Tom, 15:20: someone else "is accepted by the first
+  interpreter of that dead person as mature in his/her tradition, and then
+  disagrees about how the dead person would rule".  Built as: what A's mature
+  members agree on (agreed_on) cannot be rejected by a mature member (LO7
+  and LO14), so an accepted interpreter who rejects it shows the acceptance
+  was mistaken.  Limitation: "how the dead would rule" is not modelled; the
+  test speaks of rejecting what is agreed, not of a ruling on a new question.
+
+  Ruled 12-19 (d): same_outcome still compares verdicts, not profiles.\<close>
+
+consts
+  alive_at :: "time \<Rightarrow> person \<Rightarrow> bool"                 \<comment> \<open>at t, p is alive.  NO axiom\<close>
+  engages  :: "time \<Rightarrow> person \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> bool"  \<comment> \<open>at t, p takes up q's ends in A and advances them; one way; q may be dead\<close>
+  concerns :: "lquestion \<Rightarrow> trad \<Rightarrow> bool"              \<comment> \<open>m is a question within A's inquiry.  NO axiom\<close>
+
+axiomatization where
+  LO16: "engages t p q A \<and> q \<noteq> p \<and> mature t q A \<longrightarrow> collaborates t p A" and
+        \<comment> \<open>one-way collaboration sustains: engaging another mature member of A, living or dead, is collaborating in A (Tom, 15:20; ruled 2026-12-19 (a))\<close>
+  LO17: "engages t p q A \<and> concerns m A \<longrightarrow> will_consider t p q m \<and> will_act t p q m"
+        \<comment> \<open>engaging q, on a question within A, gives willingness to consider it together and to act together on it (ruled 2026-12-19 (c))\<close>
+
+definition collaborate_mutually :: "time \<Rightarrow> person \<Rightarrow> person \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>back and forth: two living persons each take up the other's ends in A\<close>
+  "collaborate_mutually t p q A \<equiv> engages t p q A \<and> engages t q p A \<and> alive_at t p \<and> alive_at t q"
+
+definition healthy :: "time \<Rightarrow> trad \<Rightarrow> bool" where
+  \<comment> \<open>able to propagate itself: sustaining, and some pair of living mature members collaborate mutually (ruled 2026-12-19 (b))\<close>
+  "healthy t A \<equiv> sustaining t A \<and> (\<exists>p q. p \<noteq> q \<and> mature t p A \<and> mature t q A \<and> collaborate_mutually t p q A)"
+
+theorem engaging_the_dead_sustains:  \<comment> \<open>one-way collaboration is enough to sustain\<close>
+  "(\<forall>p. mature t p A \<longrightarrow> (\<exists>q. q \<noteq> p \<and> mature t q A \<and> engages t p q A)) \<longrightarrow> sustaining t A"
+  unfolding sustaining_def using LO16 by blast
+
+theorem a_healthy_tradition_is_sustained: "healthy t A \<longrightarrow> sustaining t A"
+  unfolding healthy_def by blast
+
+theorem a_healthy_tradition_has_two_living_mature_members:
+  "healthy t A \<longrightarrow> (\<exists>p q. p \<noteq> q \<and> mature t p A \<and> mature t q A \<and> alive_at t p \<and> alive_at t q)"
+  unfolding healthy_def collaborate_mutually_def by blast
+
+theorem mutual_collaborators_collaborate:
+  "collaborate_mutually t p q A \<and> p \<noteq> q \<and> mature t p A \<and> mature t q A \<longrightarrow> collaborates t p A \<and> collaborates t q A"
+  unfolding collaborate_mutually_def using LO16 by blast
+
+theorem engagement_gives_consideration_and_action_within_A:
+  "engages t p q A \<and> concerns m A \<longrightarrow> will_consider t p q m \<and> will_act t p q m"
+  using LO17 by blast
+
+theorem the_mature_do_not_reject_what_is_agreed:
+  "agreed_on t A x \<and> mature t r A \<longrightarrow> \<not> rejects t r x"
+  unfolding agreed_on_def shared_by_def using LO7 LO14 by blast
+
+theorem the_interpreter_test:  \<comment> \<open>an accepted interpreter who rejects what A's mature members agree on was wrongly accepted\<close>
+  "agreed_on t A x \<and> accepts_mature t q r A \<and> rejects t r x \<longrightarrow> \<not> mature t r A"
+  using the_mature_do_not_reject_what_is_agreed by blast
+
+lemma "\<exists>t p q A m. collaborate_mutually t p q A \<and> concerns m A \<and> p \<noteq> q \<and> mature t p A \<and> mature t q A"
+  nitpick[satisfy, user_axioms, box = false, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "\<exists>t p A. mature t p A \<and> \<not> alive_at t p"   \<comment> \<open>a dead mature member\<close>
+  nitpick[satisfy, user_axioms, box = false, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "\<exists>t A p q. sustaining t A \<and> \<not> healthy t A \<and> mature t p A \<and> mature t q A \<and> p \<noteq> q \<and> \<not> alive_at t q \<and> engages t p q A"
+  \<comment> \<open>one-way collaboration with the dead sustains without health\<close>
+  nitpick[satisfy, user_axioms, box = false, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "\<exists>t A. healthy t A"   \<comment> \<open>health is possible\<close>
+  nitpick[satisfy, user_axioms, box = false, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "engages t p q A \<longrightarrow> engages t q p A"   \<comment> \<open>engagement need not be returned\<close>
+  nitpick[user_axioms, card person = 2, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "collaborates t p A \<longrightarrow> (\<exists>q. engages t p q A)"   \<comment> \<open>collaborates may have other sources\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "engages t p q A \<longrightarrow> will_consider t p q m"   \<comment> \<open>no willingness given on questions outside A\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "will_consider t p q m \<and> will_act t p q m \<longrightarrow> engages t p q A"   \<comment> \<open>willingness is not yet engagement\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+lemma "sustaining t A \<longrightarrow> healthy t A"   \<comment> \<open>sustaining is not yet healthy\<close>
+  nitpick[user_axioms, card person = 1, card trad = 1, card doctrine = 1, card time = 1, card lthing = 1, card lquestion = 1, expect = genuine] oops
+
 end

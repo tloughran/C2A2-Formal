@@ -1,0 +1,4 @@
+Running C2A2_Formal ...
+Finished C2A2_Formal (0:03:27 elapsed time, 0:04:29 cpu time, factor 1.30)
+0:03:38 elapsed time, 0:04:29 cpu time, factor 1.23
+/Applications/Isabelle2026.app/bin/isabelle build -D .  504.23s user 137.19s system 288% cpu 3:42.04 total
