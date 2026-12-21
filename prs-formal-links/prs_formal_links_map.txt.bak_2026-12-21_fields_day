@@ -1,0 +1,329 @@
+@levin
+type ag | type | Agents exist at every scale (cell, tissue, organism, swarm), and no substrate is mentioned anywhere. | 4 9 10 13 28 36 47 157 | 82
+LV2 | axiom | The cognitive light cone bounds what a self can pursue. | 40 41 96 159 | 125
+LV3a, LV3b | axiom | Parthood nests: a multiscale architecture of agents within agents. | 5 8 30 153 |
+LV4a | axiom | Whatever is coupled into a network is a part of it. | 17 32 |
+collective | definition | A collective is an agent that has something coupled into it. | 17 45 54 |
+LV4 | axiom | Scale-up: a coupled collective pursues a goal beyond every part's light cone. | 17 32 45 69 159 | 48 70 129 166
+LV5 | axiom | Harnessing: coupled parts work toward the whole's goals. | 18 35 54 156 | 55
+LV6 | axiom | Defection (cancer): an uncoupled part serves the whole only where the goal is already its own size. | 2 11 41 96 | 128 129 184
+LV1 | hypothesis | No agent sits at zero. Not assumed; shown consistent and not derivable. | 65 74 80 150 | 141
+reach_le, reach_lt, at_zero | definition | The spectrum: agents compared by inclusion of light cones, a partial order with a bottom. | 6 36 61 74 90 181 183 | 13 73 118 151 172
+service_beyond_cone | theorem | Every coupled part serves a goal it cannot itself grasp. | 17 54 |
+defection | theorem | An uncoupled part does not serve a goal of the whole that lies beyond its own cone. | 2 96 |
+a collective may contain defectors | check | Being a collective does not make every part coupled. | 2 11 |
+@friston
+type sys | type | Things exist at every scale (particle, cell, brain, organism, community), and no substrate is mentioned. | 5 7 55 84 | 88
+FR1 | axiom | The free energy principle: whatever has a boundary and lasts can be described as minimising free energy. | 1 7 84 95 | 34 43 79
+FR2 | axiom | Nothing lasts as a thing without a boundary that marks it off. | 84 95 |
+FR3 | axiom | Literal inference is one way of conforming; the converse is not assumed. | 42 | 41
+FR4 | axiom | A lasting thing settles only in its characteristic states (surprise is kept low). | 1 95 | 75
+FR5 | axiom | Active inference: a thing that can act, acts to make its expectations come true. | 4 33 | 10
+FR6 | axiom | Perceptual inference: what a conforming thing senses, its internal states come to track. | 4 | 10
+FR7a, FR7b | axiom | Blankets nest. | 5 44 57 96 99 |
+FR8 | axiom | Mutual modelling makes a whole: two lasting things that track each other are parts of a larger lasting thing. | 6 22 23 56 | 91
+conforms does not give infers | check | The "as if" deflation: being describable as inferring is not inferring. | 42 25 |
+inert things conform too | check | The "rocks" objection is accepted: conforming does not require being able to act. | 34 97 |
+duet | theorem | Mutual trackers belong to a whole that the principle describes in turn. | 6 22 |
+any_two_that_sense_each_other | theorem | Any two lasting things that sense each other (earth and moon) are parts of one describable whole. | 74 | 34
+@stump
+loves | definition | Love is two desires: for the good of the beloved and for union with the beloved. | 5 29 |
+united, flourishes | definition | Union is mutual closeness; a person flourishes when united with God. | 13 19 | 10
+ST1 | axiom | No closeness without second-personal knowledge. | 8 50 51 | 11
+ST2 | axiom | Nobody can be close to a person divided against herself. | 22 23 |
+ST3 | axiom | God loves every person at every time: the standing invitation. | 5 23 51 |
+ST4 | axiom | Union with God is not imposed: it needs the person's own desire for it. | 23 26 29 | 9
+ST6 | axiom | The problem of mourning: what costs a desire of the heart is fitly mourned. | 18 35 52 |
+stime, sle (SO1, SO2) | type | The theory is dated, so a person can be divided at one time and whole at a later one, in response to an invitation. | 23 | 24
+the defense | hypothesis | Every suffering serves the sufferer's own union with God. Possible, not asserted. | 5 12 13 |
+defeat_leaves_mourning | theorem | If the defense holds, a suffering serves union and is still fitly mourned. | 18 35 36 |
+what_flourishing_takes | theorem | Flourishing takes wholeheartedness, the person's own desire, and knowledge of God as a "you" in both directions. | 19 29 50 |
+ST7 | axiom | Whoever is united with God loves every person: love of others flows from union with God (Tom, 2026-12-18). | 10 19 |
+ST8 | axiom | Wholehearted love of God is union with God (Tom, 2026-12-18). | |
+ST9 | axiom | God is wholehearted, at every time (Tom, 2026-12-18). | |
+ST10 | axiom | Two who both flourish, once each has told the other all that matters, are united (Tom's statement, 2026-12-18; not sourced to Stump). | |
+the_flourishing_love_everyone | theorem | Whoever flourishes loves every person. | 10 19 |
+union_is_wholehearted_love_of_God | theorem | To flourish is to be whole and to love God. | |
+@hoffman
+HO1 | axiom | Interface theory: every object in space and time is an icon on some conscious agent's interface. | 1 16 24 42 58 66 |
+HO2 | axiom | Icons are not fundamental. | 1 18 41 69 |
+HO3 | axiom | Conscious realism: the fundamental things are exactly the conscious agents. | 2 15 60 66 | 23
+HO4 | axiom | What has experience is exactly the conscious agents, not their icons. | 69 | 13 21 22
+HO5 | axiom | Fitness beats truth: perception shaped by natural selection does not show reality as it is. | 3 16 27 | 17
+HO6 | axiom | Icons have no causal powers. | 60 69 |
+HO7 | axiom | Conscious agents combine into conscious agents. | 7 63 |
+HO8, HO8a, HO8b | axiom | The trace order: a trace of a conscious agent is a conscious agent. | 7 34 46 53 |
+spacetime_is_not_fundamental | theorem | Nothing in space and time is fundamental. | 4 14 18 41 48 |
+agents_at_every_scale_are_fundamental | theorem | A combination of agents, and a trace of an agent, is as fundamental as any other agent. | 8 63 |
+no universal trace order | check | Two agents may be incomparable, and need not be traces of any common agent. | 36 | 55
+interfaces other than spacetime | check | Interfaces other than space and time are not excluded. | 30 62 |
+HT1, HT2 (Hoffman_Time) | axiom | A perceiver's stages are ordered as before and after. | 25 43 |
+HO9 (Hoffman_Time) | axiom | Only agents have interfaces, and what an interface presents is always an icon. | 42 69 |
+HO10 (Hoffman_Time) | axiom | What an icon stands for is a conscious agent. | 43 68 |
+HO11, meets (Hoffman_Time) | axiom | If there is access not by icon, it is of one conscious agent to another. Left open whether it happens. | 43 68 |
+hreach (Hoffman_Time) | definition | An agent's limited perspective at a time: the agents its icons stand for, or that it meets otherwise. | 34 37 |
+retuned (Hoffman_Time) | definition | A retuning: the interface comes to present an icon it did not present before. | 8 25 30 43 |
+@kastrup
+KA1 | axiom | Monism: exactly one thing is fundamental, the universal consciousness. | 1 2 12 30 39 | 
+alter | definition | An alter is a dissociated segment of Mind-at-Large. | 2 43 52 64 | 89
+KA2 | axiom | What has an inner life of its own: Mind-at-Large and its alters, nothing else. | 2 43 44 96 | 
+KA3 | axiom | Only Mind-at-Large dissociates, and never into itself: no perspective nested in another. | 14 42 43 | 37 70 76 88 89
+KA4 | axiom | To be physical is to be the extrinsic appearance of something. | 30 33 53 65 66 95 101 110 | 
+KA5 | axiom | What appears is a mind's activity; the appearance has no inner life of its own. | 46 96 | 116
+KA6 | axiom | Life is what an alter looks like: all and only living bodies are appearances of alters. | 46 110 | 16 76 78 97
+nothing_physical_is_fundamental_or_conscious | theorem | A brain, as a physical thing, is neither the ground of mind nor what is conscious. | 1 5 30 71 | 
+the_inanimate_shows_only_mind_at_large | theorem | A rock or a datacentre is what Mind-at-Large looks like, and is no alter's body. | 44 46 96 119 | 16
+KT1, KT2 (Kastrup_Time) | axiom | An alter's stages are ordered as before and after. | 26 | 11 77
+KA7 (Kastrup_Time) | axiom | Perceiving is what alters do, and what is perceived is an appearance. | 33 47 64 66 104 | 9
+KA8, shares (Kastrup_Time) | axiom | Sharing is an alter's direct access to another mind. Not asserted ever to happen. | 57 102 |
+kreach (Kastrup_Time) | definition | An alter's limited perspective at a time: the minds it shares in, or whose appearance it perceives. | 64 104 | 
+loosened (Kastrup_Time) | definition | A loosening: the alter comes to share in a mind it did not share in before. | 10 55 62 102 |
+@carroll
+CA1 | axiom | The fundamental things are exactly those the fundamental theory speaks of (whatever that theory is; revised 2026-12-16). | 1 88 | 5 14 16 62
+CA1b | axiom | The fundamental theory is itself a useful vocabulary. | |
+CA2 | axiom | The Core Theory is accurate throughout the everyday regime. | 1 79 88 | 
+CA3 | axiom | Poetic naturalism: whatever a useful vocabulary speaks of is real. | 1 4 28 41 52 60 114 117 | 5 111
+CA4 | axiom | Emergence: every real thing that is not fundamental is fixed by something fundamental. | 11 19 34 35 41 83 | 18
+CA5 | axiom | Causal closure: a higher-level thing makes a difference to a fundamental one only through a fundamental base that fixes it. | 1 24 88 94 | 84
+CA6 | axiom | Consciousness is not fundamental. | 1 11 121 | 29
+CA7 | axiom | A new theory is warranted only by tangible explanatory gains. | 3 39 67 95 96 | 110
+CA8 | axiom | Nothing is real that no useful vocabulary speaks of. | 53 87 |
+elegance alone does not warrant | check | Elegance without gains does not warrant a theory. | 3 |
+higher-level things cause higher-level things | check | Not everything that causes is fundamental; this is not eliminativism. | 4 24 41 94 |
+real_iff_usefully_spoken_of | theorem | To be real is to be spoken of by some useful vocabulary. | 41 53 87 |
+@wolfram
+WT1, WT2 | axiom | An observer's stages are ordered as before and after. | 12 59 |
+WO1 | axiom | Exactly one thing is fundamental: the ruliad. | 6 7 100 | 53
+WO2 | axiom | Observers are embedded within the ruliad; none is the whole of it. | 50 60 100 |
+like_us | definition | An observer of our kind: bounded, and a single thread through time. | 12 17 41 50 62 | 94 95
+WO3 | axiom | Every item in space and time is what some observer like us makes of its sample. | 1 6 17 62 |
+WO4 | axiom | Only observers make constructs, and no construct is the whole. | 6 |
+WO5 | axiom | Nobody jumps ahead of an irreducible computation. | 4 9 22 48 | 25 85
+WO6 | axiom | An observer like us is itself an irreducible computation. | 4 61 92 | 25 85
+WO7 | axiom | "You can't out-predict the universe from inside the universe." | 44 60 |
+WO8 | axiom | The felt passage of time belongs to observers like us (bounded, and a single thread), and to all of them. | 12 41 59 62 | 94 95
+WO9 | axiom | Sampling is what observers do. | 5 6 37 |
+WO10 | axiom | A limited perspective: a bounded observer never has the whole in its sample. | 50 62 |
+WO11 | axiom | Nearness holds between observers, and is mutual. | 43 51 |
+WO12 | axiom | The objective world is a consensus: what one observer takes as objective, another observer near it samples too. | 5 51 54 |
+wreach, moved | definition | An observer's reach is the observers near it; a move is coming near an observer it was not near before. | 30 37 43 54 |
+irreducible things need not be observers | check | Computational equivalence does not make every irreducible thing an observer. | 18 50 |
+a_lone_observer_has_no_objective_world | theorem | An observer with no other observer near it has no objective world. | 51 54 |
+@macintyre
+crisis, superior | definition | A tradition is in crisis when it faces a problem it cannot solve; B is superior to A when B explains A's failure. | 2 7 |
+MT1, MT2 | axiom | Stages of inquiry are ordered. | 7 |
+MA1 | axiom | To explain a rival's failure you must solve what it could not. | 2 7 |
+MA2 | axiom | No neutral standpoint: only those at home in both traditions can judge between them. | 2 5 | 1
+MA3 | axiom | Those at home in both are compelled, by the losing tradition's own standards, to acknowledge superiority. | 2 |
+MA4 | axiom | A warranted acknowledgment of superiority is true. | 2 |
+fluent | type | Having a tradition as a first, or second first, language. | 5 |
+superiority does not persist of itself | check | Superiority at one stage does not guarantee it at a later one. | 7 |
+@loughran
+dual | definition | The richly informed standpoint: mature membership in two traditions at once. | 1 7 8 14 |
+informed, judges | definition | A group's current judgment: some member is dually mature, and every dually mature member prefers the same side. | 7 16 |
+better_us | definition | "Better for us", the wager: on every open course where the group becomes informed, it judges the same way. | 6 16 |
+split, converge | definition | Whether the order of formation matters: dually mature members may disagree, or agree. | 6 15 |
+TI1-TI4 | axiom | Time is ordered and branches toward the future. | |
+LO1, LO2a, LO2b | axiom | Preference is one-way at a time; rivalry is mutual and never with oneself. | |
+LO3 | axiom | No mature membership without historical awareness. | 7 13 |
+LO4 | axiom | Outvoting: dually mature and preferring the rival, while the rival rejects a doctrine, one cannot rationally hold it. | 14 15 |
+LO7 | axiom | Wholeheartedness is a mark of maturity. | |
+LO8 | axiom | The divided are fearful. | |
+LO9 | axiom | Mature members are among a tradition's adherents. | 7 |
+LO10, LO10a, LO10b | axiom | Advancement within a tradition is ordered, and a mature member is at least as advanced as any adherent. | 7 |
+LO11, LO11a | axiom | Some grasp of a tradition's history endures while the member remains capable of dialogue. | 13 |
+LO12 | axiom | A mature member is capable of dialogue. | 1 2 |
+foremost | definition | Most advanced thus far: an adherent whom no adherent of the tradition is ahead of. | 7 |
+steady | definition | From a time on, maturity once reached is kept. A condition, not an axiom. | | 6 15
+dividing | definition | A tradition that keeps its own adherents divided. | |
+shared_by | definition | Level 1: a perception is shared by a group when the group has at least two members and every member has the experience (Tom, 2026-12-16). | |
+perceived | definition | To perceive, not merely experience, is to belong to some group that shares the experience. | |
+real_against | definition | The perception wager against one rival tradition: some open course reaches a fully informed time, and every dually mature member of the group still has the experience. | |
+holds_up | definition | Level 2: all things considered real for a group: shared now and real against every rival of its tradition (stable against all comers). | |
+no_private_perception | theorem | You can experience privately but you cannot perceive privately. | |
+the mirage | check | A group can share a perception that does not hold up. | |
+agreed_on | definition | A grouping agrees on something when its mature members, at least two, all have the experience; only their agreement is evidentiary (Tom, 2026-12-16; changed 2026-12-17). | |
+track_record | definition | Being a tradition looks backward and comes in degrees: over a stretch of the actual past the mature members agreed and collaborated throughout (unity), and the agreement was tested at least once. | |
+has_record | definition | At a time, a grouping has some track record reaching up to it: some measure of survival. | |
+stretch_within | definition | One stretch of the past lies inside another: the ordering of records by length, with no clock. | |
+never_tested_no_record | theorem | Old but never tested gives no record: a team that never had a game. | |
+a_record_needs_mature_members | theorem | A record needs at least two mature members. | |
+a_wholly_dividing_grouping_has_no_record | theorem | A grouping that divides every adherent has no mature member and so no record. | |
+put_to_test | definition | A grouping's agreement is tested when somebody is a mature member both of it and of a rival (Tom, 2026-12-17). | |
+test_passed | definition | The outcome of a test: everyone dually mature in the grouping and a rival still shares the thing agreed on. | |
+unified | definition | Unity of a tradition, at a time: the mature members agree on a core, and their relationships can sustain collaboration on it (Tom, 2026-12-17). | |
+a_wholly_dividing_grouping_is_a_heap | theorem | A grouping that divides every adherent is a heap at every time: no mature members, so no core. | |
+a_record_passes_its_tests | theorem | Every test inside a record is passed: the tester is one of the mature members, and they agree throughout. | |
+a_record_needs_a_rival | theorem | No rival, no test, no record. | |
+a_record_needs_unity | theorem | A record needs unity, theoretical (agreement) and practical (collaboration), up to the time it reaches. | |
+sustaining | definition | The practical side of unity: every mature member stands in collaborative relationships with the others. | |
+actual_adherent | definition | The second sense of adherent: lives by the tradition, is wholehearted, rejects none of its core, and collaborates; need not yet share all of the core (Tom, 2026-12-17). | |
+LO14 | axiom | The wholehearted do not reject what they share (Tom, 2026-12-17). | |
+LO13 | axiom | Every rival can be met: somebody, at some time, is a mature member of both (Tom, 2026-12-17). | |
+a_wholly_dividing_grouping_is_nobodys_rival | theorem | A grouping that divides every adherent is nobody's rival. | |
+no_divided_person_is_an_actual_adherent | theorem | No divided person is an adherent in the second sense. | |
+the_mature_of_a_unified_tradition_are_actual_adherents | theorem | Every mature member of a unified tradition is an actual adherent. | |
+a_test_is_against_a_rival_that_is_met | theorem | Only a rival that can be met figures in a test. | |
+a_record_grows | theorem | A record lengthens for as long as the agreement goes on. | |
+a_tested_part_of_a_record_is_a_record | theorem | Any part of a record that contains a test is itself a record. | |
+record without the wager | check | A tradition with a track record need not be real all things considered, and need have no mature member. | |
+conversion is possible | check | A mature member of one tradition can later be mature in another and no longer in the first. | 6 15 |
+Rosati | theorem | Letting any one fully informed verdict settle the good absolutely is inconsistent once two such verdicts split. | |
+honors, will_consider, will_act | definition | Respect for another's position on a question, willingness to think it through together, willingness to act together: three different things (Tom, 2026-12-18). | |
+LO15 | axiom | To respect is to be willing to consider together, not necessarily to act together (Tom, 2026-12-18). | |
+exchange_full | definition | Full exchange on which of two traditions is preferable: the group is fully informed, and no further exchange on any open course would change the outcome (Tom, 2026-12-18, from his informed-desire paper). | |
+full_thus_far | definition | The candidate: an exchange not overturned by anything up to now, "thought to be full, thus far known". | |
+a_full_exchange_with_a_verdict_is_a_won_wager | theorem | A full exchange with a verdict is the same as being fully informed now with the wager true: the two accounts of "fully informed" meet. | |
+a_full_exchange_stays_full | theorem | A full exchange is still full at every later fully informed time. | |
+a_later_contrary_judgment_shows_it_was_not_full | theorem | A later contrary judgment shows the earlier exchange was not full. | |
+@arkanihamed
+AH1 | axiom | Derivation, in this file, is always from a positive geometry. | 2 5 |
+AH2 | axiom | Every item in space and time, time order included, is derived from a positive geometry. | 1 7 9 34 35 |
+AH3 | axiom | Amplitudes and correlators are fixed by geometries. | 2 6 13 23 28 | 11 12
+AH4 | axiom | Locality, unitarity and time evolution are outputs, not inputs. | 1 5 13 34 |
+AH5 | axiom | The geometries are not in space and time. | 1 2 |
+AH6 | axiom | What is derived is not fundamental. | 1 |
+AH7 | axiom | No derivation from a geometry has a free parameter for an onlooker (weakened 2026-12-17). | 21 22 |
+AH8 | axiom | Inevitability proposes: it earns a theory its test. | 4 27 |
+AH9 | axiom | Data disposes: no acceptance without a fit. | 27 | 4
+spacetime_is_derived_with_no_onlooker_parameter | theorem | Every item in space and time is derived with no free parameter for an onlooker. | 21 22 |
+@mcgilchrist
+MG1 | axiom | Nothing is disclosed except through attention. PRS-05, 44 | 5 44 |
+MG2 | axiom | Primacy: every re-presentation is of something the right hemisphere first disclosed to someone. PRS-01, 02, 53 | 1 2 53 56 | 
+MG3 | axiom | Living wholes show up only under RH. PRS-01, 07 | 1 7 90 | 48
+MG4a | axiom | Value realism: value is part of the world, not derived from it. PRS-42, 58, 93 | 9 32 42 58 93 99 | 
+MG4b | axiom | (formula) EXx. mgvalue x |  |
+MG5 | axiom | Value is disclosed only under RH; made explicit it is lost. PRS-42, 43, 93 | 9 17 42 43 90 93 99 | 83
+MG6 | axiom | The genuinely new is disclosed only under RH: method is bookkeeping. PRS-53, 91 | 53 91 |
+MG7 | axiom | A self-referring system attends only in LH, to its own re-presentations. PRS-55 | 55 | 18
+MG8 | axiom | Understanding needs embodied participation. PRS-61, 62 | 10 61 62 | 22
+MG9a | axiom | Freedom as attention: what cannot be attended to cannot be thought. PRS-64, 65 | 64 65 |
+MG9b | axiom | (formula) attends a m x -> can_attend a x |  |
+ai_disembodied | definition | MGH1. PRS-52, 55; kept optional (FLAG-026), as LV1 was | 10 52 55 | 18 22
+matter_phase | definition | MGH2. PRS-51, 54, 94; optional (his wiki, open question 9) | 51 54 94 | 25 41
+the_self_referring_live_on_others_attention | theorem | PRS-34, 81 | 34 81 | 88
+something_real_is_never_disclosed_in_LH | theorem | Something real is never disclosed in the LH mode (second pass, MG-T1). | 67 | 
+@fredrickson
+resonance | definition | Positivity resonance, the micro-moment of love: all three channels at once (Love 2.0; one latent construct, PRS-23, 39) | 21 23 39 | 36 37
+fr_model | definition | All of the axioms stated once, as one model; FR asserts it and FR1a-FR6 are derived from it. |  |
+FR1a, FR1b, FR1c | axiom | Broaden: positive states broaden, negative states narrow, and the two exclude each other (derived from the single axiom FR) | 28 | 54
+FR2a, FR2b | axiom | Build: resources are durable, and a broadened moment adds to them. PRS-01 (derived from the single axiom FR) | 1 6 15 28 | 53
+FR3 | axiom | Shared positive affect is positive affect in each party (derived from the single axiom FR) | 28 | 53
+FR4a, FR4b, FR4c | axiom | The three channels are symmetric (derived from the single axiom FR) |  |
+FR5, FR6 | axiom | Love is learnable: practice raises the capacity to attune, and resonance needs it in both (derived from the single axiom FR) | 6 | 25
+vagal_marker | definition | FRH1. Wiki open question 1; the evidence for the vagal link is disputed |  | 2
+upward_spiral | definition | FRH2. Resonance in one moment brings capacity in the next |  | 25
+grief_is_not_resonance | theorem | draft T6: the boundary-test stake (Rohr's witnessed grief, PRS-36..38) |  | 36 37 38 54
+the_positive_are_not_narrowed, resonance_narrows_neither | theorem | A positive state is not narrowed at that moment; in resonance neither person is (second pass, FR-T1). | 55 | 
+@hawkins
+percept | definition | Thousand Brains voting: x is the percept of s when some column of s is active and every active column of s has x among its candidates. No column is privileged. | 2 10 | 26 29 30 62 83
+HW1 | axiom | Every model is anchored to a reference frame. | 1 4 11 37 | 40
+HW2 | axiom | A column votes only for what it models in full. | 10 15 | 83
+HW3 | axiom | Prediction error drives learning. |  | 54 60 68 77
+HW4 | axiom | The criterion for understanding. PRS-21 | 1 18 21 | 
+HW5 | axiom | Predicting one's own sensorimotor future needs a model. | 1 | 
+HW6 | axiom | Hierarchy is composition: a component is itself modelled. PRS-20 | 20 67 | 77 84 96
+HW7 | axiom | (formula) ~ component x x |  |
+text_no_frame | definition | HWH1. PRS-21; kept optional (wiki question 10), as LV1 was | 18 21 | 
+@rohr
+type roob | type | any being: persons, communities, creatures, the patch of ground (PRS-22, 111) | 22 111 |
+mystic | definition | The mystical state, defined by its perceptual signature, not by content, practice or affect: awake, and seeing the pattern in everything that bears it, i.e. the connected core of reality. PRS-45 | 45 | 71 120
+RO1 | axiom | Everything bears the pattern; nothing needs to be made sacred. The status is given, not earned by practice. PRS-03, 46, 105, 127 | 3 21 46 68 105 127 | 26 49 75 119 121 126
+RO2 | axiom | Recognition is gated: only the pattern already awake in the perceiver recognizes it outside. Stated as a gate, not a gradient. PRS-46, 85, 128 | 46 68 85 128 | 
+RO3 | axiom | One cannot see the pattern in x and exclude x. PRS-45, 82, 104 | 45 82 104 |
+RO4 | axiom | Love propagates only through agents in whom it is realized; person to person. PRS-30, 39, 66 | 30 39 66 | 26
+RO5 | axiom | No reorder without disorder; disorder is load-bearing. PRS-02, 37, 89 | 2 37 89 |
+RO6 | axiom | Disorder presupposes an order to lose: the false self is a scaffold, outgrown, not skipped. PRS-02, 54, 70 | 2 54 70 73 | 
+RO7 | axiom | The reorder is non-dual: it keeps what was true and holds the contradiction. PRS-01, 02, 6 | 1 2 6 | 5 47 51 74 87 120
+descent_required | definition | ROH1. PRS-37 ("not optional but merely avoidable"); against it, grace as incongruous gift (PRS-94) and the small way (PRS-103, 107) | 37 94 103 107 |
+the_mystic_excludes_no_one | theorem | The behavioural falsifier: observed exclusion counts against a claim to the state. PRS-45 | 45 | 64 118
+every_link_of_love_is_awake | theorem | A chain of transmission is a chain of awakened persons: no relay without realization. PRS-30, 66 | 30 66 |
+the_excluded_still_bear_the_pattern | theorem | The excluded still bear the pattern; the excluder does not see it in them (second pass, RO-T1). | 96 | 
+@wright
+faithful_improv | definition | Faithful improvisation: neither repetition nor blank slate. PRS-02, 03 | 2 3 | 61 92
+WR1 | axiom | Realism: what is known is so; stories can be tested against reality. PRS-01, 55 | 1 7 55 | 
+WR2 | axiom | Perspectivism: all knowing is from within a story. PRS-01, 26 | 1 26 | 42
+WR3 | axiom | Love as the ultimate form of knowledge: investment is a condition of access, not a criterion of truth. PRS-54 | 54 |
+WR4 | axiom | A correct reading fits the text's own setting and the whole story, prior to the reader's posture. PRS-15, 19, 43, 76 | 15 19 43 76 | 48 52 53 56 73 99
+WR5 | axiom | The decisive event inaugurates new creation. PRS-03, 09, 37 | 3 9 37 | 27
+WR6 | axiom | No consummation without inauguration. PRS-03, 09 | 3 9 |
+WR7 | axiom | Present faithful work is not wasted: it is taken up into new creation. PRS-35, 82, 96 | 35 82 96 | 33 90
+narrative_adjudicates | definition | WRH1. PRS-41 (Speculative); wiki question 9 | 41 | 72
+faithful_improvisation_neither_repeats_nor_departs | theorem | Pins the definition: without this, dropping either clause broke nothing (broken copy B9). PRS-02, 03 | 2 3 |
+@fields
+FD1 | axiom | The FEP read as an anthropic principle: what can be observed has a sustainable interaction with its environment (PRS-03). An axiom by Tom's ruling (Dec 14). | 3 |
+FD2 | axiom | The interaction-strength window (PRS-04). | 4 |
+FD3 | axiom | In a uniform environment the window sets the spherical optimum (PRS-04). | 4 |
+FD4 | axiom | The scale-free, quantum FEP: a formal result within its assumptions (PRS-10). | 10 |
+FD5 | axiom | Neuromorphic architecture for free (PRS-05). | 5 |
+FD6 | axiom | Maintaining a specific interaction requires that it be sustainable (PRS-07, PRS-09). | 7 9 |
+FD7 | axiom | Conscious-agent networks give memory, attention and categorization (PRS-11). | 11 |
+Viable | definition | Viability is a property of the interaction, not of the system (PRS-07). | 7 |
+PursuesGoal | definition | Answer to the triviality objection: a goal is a specific interaction with a specific environment (PRS-09). | 9 |
+Islands | definition | H1 Islands of stability (PRS-08, Speculative): any two distinct stable forms are separated by an unstable one. Strong form kept for now (Tom, Dec 14). | 8 |
+LocalSearch | definition | H2 History as local search (PRS-06, Speculative): whatever a historical process yields that persists is a form the deeper principles already made stable. | 6 | 1
+ObserverRelativeLunch | definition | H3 Loughran's resolution (stated by Tom 2026-12-14; pending as proposal PROP-2026-12-14-LF1, not yet in the vault): from the all-at-once standpoint every form is free lunch; for some observer travelling through it, some form is agentic work instead. Tom's ruling (Dec 14): this definition goes into both the Fields and the Loughran theories. |  |
+ObserverRelativeLunchAt | definition | H3, timed: free lunch for the whole; for some system at some time, some form is agentic work instead. |  |
+ObserverRelativeLunchPersons | definition | The same, with the observer a person. |  |
+@bridges
+B1 | bridge | Levin + Loughran: mature membership is coupling into the tradition. | levin:45 levin:54 friston:23 loughran:8 stump:16 | macintyre:6
+B2 | bridge | MacIntyre + Loughran: mature membership is second-first-language fluency, time for stage. | macintyre:5 loughran:1 loughran:8 loughran:14 stump:32 |
+B3 | bridge | MacIntyre + Loughran: while superiority runs one way, the dually mature prefer the superior tradition. | macintyre:2 macintyre:7 loughran:14 loughran:15 |
+B7 | bridge | MacIntyre + Loughran: later in Loughran time is later, or the same, in MacIntyre's stages. | |
+B4 | bridge | Levin + Friston: a goal pursued is a characteristic state expected (target morphology as prior). | friston:3 friston:8 levin:3 levin:117 levin:182 |
+B5 | bridge | Levin + Friston: whatever pursues a goal is a lasting thing that can act. | friston:95 friston:97 levin:4 |
+B6 | bridge | Levin + Friston: Levin's parthood is nesting of blankets. | friston:5 friston:57 levin:30 |
+B8 | bridge | Levin + Friston: whatever pursues a goal literally infers. | friston:8 levin:67 levin:74 levin:117 | friston:42 friston:34
+B9 | bridge | Stump + Loughran: mature membership is closeness to the tradition. | stump:14 stump:15 stump:16 stump:32 loughran:8 |
+B11 | bridge | Stump + Loughran: Loughran's wholeheartedness is Stump's, time for time. | stump:22 stump:23 |
+B12 | bridge | Stump + Loughran: a fearful person is close to no one. | |
+B13 | bridge | Stump + Loughran: the two kinds of time keep their order. | |
+B26 | bridge | Stump + Loughran: two persons united in Stump's sense each respect the other's position on every question (Tom, 2026-12-18; was Stump ST11). | |
+B14 | bridge | Levin + Carroll: every Levin agent is real in Carroll's sense. | carroll:9 carroll:41 carroll:60 levin:9 |
+B15 | bridge | Levin + Carroll: nothing that has an agent as a proper part is fundamental. | carroll:11 |
+B16 | bridge | Levin + Carroll: harnessing is causal; the whole makes a difference to each part coupled into it. | levin:35 levin:66 levin:156 carroll:24 carroll:94 | carroll:84
+B17 | bridge | Levin + Carroll: Levin's agential way of talking is accurate and predictive in its domain. | carroll:60 carroll:53 levin:144 levin:183 |
+B18 | bridge | Levin + Carroll: agential talk speaks of every Levin agent. | carroll:60 levin:9 |
+B19 | bridge | Levin + Carroll: agential talk speaks of every goal that some agent pursues. | levin:182 levin:117 |
+B20 alters_are_traces_of_the_one | bridge | Hoffman + Kastrup: Mind-at-Large is one of Hoffman's agents, and the alters are exactly its proper traces. | kastrup:4 hoffman:7 | kastrup:85
+closed_everywhere | assumption | Carroll, stronger closure (not an axiom): every higher-level difference-making has a story at the fundamental base. | carroll:1 carroll:88 | kastrup:73 levin:120
+mirrored_everywhere | assumption | The two-perspectives reading: the base-level story accompanies without causing. | |
+E1 in_principle | assumption | Carroll: the success of every useful way of talking could be derived from the Core Theory. | carroll:1 carroll:88 | carroll:18 carroll:41
+E2 gains_not_delivered | assumption | Tom: what agential talk predicts and controls has not actually been obtained from the Core Theory. | levin:120 levin:171 levin:97 | friston:98
+E3 principle_is_enough | assumption | Whatever could in principle be derived counts as delivered. | |
+E4 standard_applies_to_itself | assumption | Carroll's standard for new theories applies to the reduction claim itself. | carroll:3 carroll:39 |
+H1 same_fundamental | assumption | Carroll and Hoffman mean the same by "fundamental". | |
+H2 core_in_spacetime | assumption | What Carroll's Core Theory speaks of are things in space and time. | carroll:1 | carroll:14 carroll:16 carroll:61 carroll:62 carroll:90
+H3 same_conscious | assumption | Carroll and Hoffman mean the same by "conscious". | |
+H4 shared_ground | assumption | At least one thing Carroll counts as fundamental is a thing Hoffman speaks of. | |
+collision_over_spacetime | theorem | Carroll's fundamentals in spacetime against Hoffman's "nothing in spacetime is fundamental" (H1 + H2 + H4). | hoffman:4 hoffman:18 hoffman:41 carroll:3 carroll:67 |
+collision_over_consciousness | theorem | Carroll's "nothing conscious is fundamental" against Hoffman's "everything fundamental is conscious" (H1 + H3 + H4). | carroll:1 carroll:11 hoffman:60 hoffman:66 |
+K1 hk_same_fundamental | assumption | Hoffman and Kastrup mean the same by "fundamental". Never to be asserted. | |
+K2 two_agents_apart | assumption | Hoffman has two conscious agents that Kastrup counts as two things. | hoffman:63 |
+K3 hk_same_conscious | assumption | Hoffman and Kastrup mean the same by "conscious". | |
+K4 dissociation_is_trace | assumption | Kastrup's "dissociated segment of" is Hoffman's "proper trace of". | kastrup:43 hoffman:34 |
+K5 deep_trace | assumption | The trace order has depth: a proper trace of a proper trace. | hoffman:8 hoffman:63 |
+collision_over_the_one_and_the_many | theorem | Hoffman's many fundamental agents against Kastrup's one (K1 + K2). | hoffman:63 kastrup:2 kastrup:39 |
+collision_over_nesting | theorem | Hoffman's traces of traces against Kastrup's "no perspective inside another" (K4 + K5). | kastrup:42 hoffman:63 levin:30 |
+T1 same_reach | assumption | Hoffman and Kastrup agree on who is within whose reach, and when. | |
+T2 unmediated_sharing | assumption | Some alter shares in a mind that no icon on its interface stands for. | kastrup:57 kastrup:102 |
+T3 icons_are_appearances | assumption | What an interface presents is exactly what the alter perceives. Flagged too strong. | kastrup:33 kastrup:53 hoffman:42 | kastrup:85
+T4 icons_only | assumption | The strict reading of Hoffman: no agent ever has another in view except by an icon. | hoffman:42 | hoffman:25 hoffman:43
+W1 hw_same_reach | assumption | Hoffman and Wolfram agree on who is within whose reach, and when. | |
+W2 agents_are_observers | assumption | Hoffman's conscious agents are exactly Wolfram's observers. | wolfram:3 hoffman:34 hoffman:53 |
+W3 hw_same_fundamental | assumption | Hoffman and Wolfram mean the same by "fundamental". | |
+W4 hw_same_spacetime | assumption | Hoffman and Wolfram mean the same by "an item in space and time". | wolfram:1 hoffman:4 hoffman:48 |
+W5 icons_are_constructs | assumption | An icon on an agent's interface is what that observer makes of its sample. | wolfram:6 hoffman:42 hoffman:2 |
+W6 ruliad_is_mind_at_large | assumption | Wolfram's whole and Kastrup's whole are one thing. | wolfram:100 | kastrup:13 kastrup:87
+W7 one_way_reach | assumption | Some agent has another within reach, and not the other way round. | |
+W8 tw_keeps_order | assumption | Before and after are the same for Hoffman and Wolfram. | |
+A1 wa_same_spacetime | assumption | Wolfram and Arkani-Hamed mean the same by "an item in space and time". | wolfram:1 arkanihamed:1 |
+A2 spacetime_varies_across_kinds | assumption | Items in space and time are there for observers like us and not for every kind of observer. | wolfram:6 | arkanihamed:21
+A3 wa_same_fundamental | assumption | Wolfram and Arkani-Hamed mean the same by "fundamental". | |
+A4 ruliad_is_a_geometry | assumption | The ruliad is one of the positive geometries. | |
+A5 ha_same_spacetime | assumption | Hoffman and Arkani-Hamed mean the same by "an item in space and time". | hoffman:4 arkanihamed:1 |
+A6 hspacetime_varies_across_kinds | assumption | Items in space and time are there for one kind of agent and not for every kind. | hoffman:42 |
+A7 ha_same_fundamental | assumption | Hoffman and Arkani-Hamed mean the same by "fundamental". | |
+A8 geometries_are_agents | assumption | Every positive geometry is a conscious agent seen from outside. | arkanihamed:3 |
+A9 no_parameter_no_variation | assumption | What is derived with no onlooker parameter is there for every kind of observer (the old AH7). | |
+A10 like_us_agree_up_to_frame | assumption | Observers like us make the same spacetime, up to a choice of frame. | |
