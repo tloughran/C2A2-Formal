@@ -1466,3 +1466,12 @@ RESUME CUE (2026-12-19 13:45, replaces earlier): "Resume C2A2 Formal. origin/mai
 - CLEAN build `isabelle build -c -D .`, load about 6.9: exit 0, 3m08s, 34 theories. Log: Fields_checks/build_C2A2_Formal_2026-12-19_clean.log.
 - Pushed to origin/main on Tom's word.
 - RESUME CUE (15:50): as at 13:45, less the push. Next: Levin LV6; CA1 leftovers; items 8b, 8a/9a, 1 + 1b, rest of 2; housekeeping (links map rows, review doc, ledger, links doc re-import). Deferred, do not press: founding hypothesis (would be LO18), three bin questions, same_outcome vs profiles.
+
+
+## 2026-12-21 13:45 — Levin LV6: Limitation comment, RULED and built; committed locally, NOT pushed
+
+- 2026-12-21 (13:31, wiki-project chat; Tom: "Resume C2A2 Formal from HANDOFF") Tree clean, 0 ahead / 0 behind at 326ed68. LV6 put to Tom in prose, rec = Limitation comment only. 13:41 Tom: "yes to comment as worded". RULED.
+- BUILT: `Levin.thy` header gains a second text block, "Limitation (Tom, 2026-12-21)": LV6 gives one failure mode (a part decouples, a disorder of goal scale); Levin also names disorders of goal content (parts stay coupled, set point wrong; PRS-184); the theory cannot state that, having no notion of a correct goal and no time; left for the build that adds time to Levin. Comment only: no axiom, no definition, no check changed. Ledger section 9 row marked RULED.
+- Verified: incremental `isabelle build -D .` exit 0 first run (3m28s, 34 theories, load about 3; `Fields_checks/build_C2A2_Formal_2026-12-21_LV6_limitation.log`). NOT a clean build. Pre-edit copy `_backup_2026-12-21_LV6/`.
+- NOT done: links map (no row needed for a comment; PRS-184 already maps to LV6); review doc; links doc re-import.
+- RESUME CUE (2026-12-21 13:45, replaces earlier): "Resume C2A2 Formal. origin/main = 326ed68; one local commit after it, unpushed: the Levin LV6 Limitation comment (RULED 12-21, incremental build exit 0). Before any push: Tom's word and a CLEAN build on a quiet machine. NEXT: CA1 leftovers (E1-E4 on core; H2 gloss; ids 14/16/62), then 8b, 8a/9a, 1 + 1b, rest of 2. Housekeeping: links map lacks bins, founding, step 4 rows; review doc lacks 12-14 to 12-16, 12-18, 12-19, 12-21; links doc re-import. Deferred, do not press: founding hypothesis (would be LO18), three bin questions, same_outcome vs profiles. 34 theories in ROOT. Loughran axioms run to LO17. Stump ST1-ST4, ST6-ST10. Bridges: B1-B9, B11-B26 (B10 withdrawn). Next free: B27."

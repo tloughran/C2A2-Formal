@@ -8,6 +8,13 @@ text \<open>C2A2 v0 -- Michael Levin: scale-free agency.  DRAFT by Claude, 2026-
   "Technological Approach to Mind Everywhere" (TAME, 2022).  Every axiom is my
   reading of Levin, not his wording, and none has been checked with him.\<close>
 
+text \<open>Limitation (Tom, 2026-12-21): LV6 gives one failure mode, a part that
+  decouples (a disorder of goal scale).  Levin also names disorders of goal
+  content: the parts stay coupled and serve the whole's goal, but the set point
+  itself is wrong (PRS-184).  This theory cannot state that, because it has no
+  notion of a correct goal and no time.  Left for the build that adds time to
+  Levin.\<close>
+
 typedecl ag    \<comment> \<open>agents at any scale: cell, tissue, organism, swarm.  No substrate is mentioned anywhere: that is how substrate-independence is encoded.\<close>
 typedecl goal  \<comment> \<open>target states a system can work toward\<close>
 
