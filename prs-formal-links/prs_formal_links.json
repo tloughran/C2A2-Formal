@@ -12,7 +12,7 @@
   },
   "loughran": {
    "props": 86,
-   "sourced": 12,
+   "sourced": 13,
    "unsourced": [
     "TI1-TI4",
     "LO1, LO2a, LO2b",
@@ -61,7 +61,6 @@
     "a_later_contrary_judgment_shows_it_was_not_full",
     "continues",
     "new_from_both",
-    "bin_incomplete, bin_intractable, bin_conversion, bin_transformative, bin_complementary",
     "every_tester_is_in_a_bin",
     "no_tester_is_in_two_bins",
     "conversion_seen_from_one_side_is_standing_firm_seen_from_the_other",
@@ -91,8 +90,8 @@
    ],
    "triplets": 19,
    "compressed": 9,
-   "qual_only": 0,
-   "none": 10
+   "qual_only": 2,
+   "none": 8
   },
   "macintyre": {
    "props": 8,
@@ -108,8 +107,8 @@
    "sourced": 13,
    "unsourced": [],
    "triplets": 106,
-   "compressed": 23,
-   "qual_only": 8,
+   "compressed": 24,
+   "qual_only": 7,
    "none": 75
   },
   "stump": {
@@ -143,8 +142,8 @@
    "unsourced": [],
    "triplets": 71,
    "compressed": 30,
-   "qual_only": 6,
-   "none": 35
+   "qual_only": 7,
+   "none": 34
   },
   "kastrup": {
    "props": 14,
@@ -2370,7 +2369,9 @@
     "kind": "definition",
     "plain": "A tester prefers, to both traditions, a third that continues each of them.",
     "src": [],
-    "qual": [],
+    "qual": [
+     "loughran:PRS-03"
+    ],
     "file": "Loughran.thy",
     "line": 1034
    },
@@ -2378,7 +2379,11 @@
     "id": "bin_incomplete, bin_intractable, bin_conversion, bin_transformative, bin_complementary",
     "kind": "definition",
     "plain": "The five step-17 outcomes, one per tester: not yet mature in the other tradition; dually mature and standing with one's own; dually mature and preferring the other; preferring neither, with a new tradition that continues both; preferring neither, with none (Tom, 2026-12-18).",
-    "src": [],
+    "src": [
+     "loughran:PRS-06",
+     "loughran:PRS-07",
+     "loughran:PRS-15"
+    ],
     "qual": [],
     "file": "Loughran.thy",
     "line": 1038
@@ -2496,7 +2501,9 @@
     "kind": "check",
     "plain": "The intruder: a person can be accepted as mature without being so, and a mature member can go unrecognized.",
     "src": [],
-    "qual": [],
+    "qual": [
+     "loughran:PRS-04"
+    ],
     "file": null,
     "line": null
    },
@@ -2541,7 +2548,9 @@
     "kind": "definition",
     "plain": "Health: the tradition is sustained and some pair of living mature members collaborate mutually, so it can propagate itself (Tom, 2026-12-19).",
     "src": [],
-    "qual": [],
+    "qual": [
+     "loughran:PRS-13"
+    ],
     "file": "Loughran.thy",
     "line": 1204
    },
@@ -4470,8 +4479,12 @@
     "id": "loughran_lunch_gives_fields_persons_lunch",
     "kind": "theorem",
     "plain": "Loughran + Fields: Loughran's observer-relative free lunch, with Fields's free lunch for the whole, gives Fields's case for persons.",
-    "src": [],
-    "qual": [],
+    "src": [
+     "friston:PRS-98"
+    ],
+    "qual": [
+     "levin:PRS-171"
+    ],
     "file": "C2A2_Integration_Fields.thy",
     "line": 33
    },
@@ -4479,8 +4492,14 @@
     "id": "SF1",
     "kind": "assumption",
     "plain": "Fields + Friston, same principle: a Fields system minimizes free energy in some environment exactly when its Friston counterpart conforms.",
-    "src": [],
-    "qual": [],
+    "src": [
+     "fields:PRS-10",
+     "friston:PRS-01",
+     "friston:PRS-07"
+    ],
+    "qual": [
+     "friston:PRS-43"
+    ],
     "file": "C2A2_Integration_SameFEP.thy",
     "line": 37
    },
@@ -4488,7 +4507,11 @@
     "id": "SF2",
     "kind": "assumption",
     "plain": "Fields + Friston, same scope: a Fields system is weakly coupled with many degrees of freedom exactly when its Friston counterpart persists.",
-    "src": [],
+    "src": [
+     "fields:PRS-10",
+     "friston:PRS-57",
+     "friston:PRS-95"
+    ],
     "qual": [],
     "file": "C2A2_Integration_SameFEP.thy",
     "line": 40
@@ -4506,7 +4529,10 @@
     "id": "SF2_persisting_things_are_complex",
     "kind": "theorem",
     "plain": "Friston + Fields: whatever persists is weakly coupled and has many degrees of freedom (needs SF2).",
-    "src": [],
+    "src": [
+     "fields:PRS-10",
+     "friston:PRS-95"
+    ],
     "qual": [],
     "file": "C2A2_Integration_SameFEP.thy",
     "line": 51
@@ -4516,7 +4542,9 @@
     "kind": "theorem",
     "plain": "Levin + Fields: Levin's \"sufficiently complex\" recovered; every goal-pursuer has many degrees of freedom (needs SF2 and SF3).",
     "src": [],
-    "qual": [],
+    "qual": [
+     "levin:PRS-80"
+    ],
     "file": "C2A2_Integration_SameFEP.thy",
     "line": 56
    },
@@ -4525,7 +4553,9 @@
     "kind": "theorem",
     "plain": "Levin + Fields: if no agent sits at zero, no agent is simple (needs SF2 and SF3).",
     "src": [],
-    "qual": [],
+    "qual": [
+     "levin:PRS-80"
+    ],
     "file": "C2A2_Integration_SameFEP.thy",
     "line": 61
    },
@@ -4533,7 +4563,10 @@
     "id": "SF1_SF3_pursuit_is_minimizing",
     "kind": "theorem",
     "plain": "Levin + Fields: Levin's goal-pursuit is Fields's free-energy minimizing (needs SF1 and SF3).",
-    "src": [],
+    "src": [
+     "levin:PRS-03",
+     "fields:PRS-10"
+    ],
     "qual": [],
     "file": "C2A2_Integration_SameFEP.thy",
     "line": 66
@@ -4551,7 +4584,10 @@
     "id": "SF1_SF2_scopes_agree",
     "kind": "theorem",
     "plain": "Friston + Fields: under SF1 and SF2 the two statements of the principle say the same of every Fields system.",
-    "src": [],
+    "src": [
+     "fields:PRS-10",
+     "friston:PRS-01"
+    ],
     "qual": [],
     "file": "C2A2_Integration_SameFEP.thy",
     "line": 76
@@ -4560,8 +4596,14 @@
     "id": "B22",
     "kind": "bridge",
     "plain": "Fields + Friston, SF1 asserted: minimizing free energy in some environment is conforming (Tom, 2026-12-14).",
-    "src": [],
-    "qual": [],
+    "src": [
+     "fields:PRS-10",
+     "friston:PRS-01",
+     "friston:PRS-07"
+    ],
+    "qual": [
+     "friston:PRS-43"
+    ],
     "file": "C2A2_Integration_FEP.thy",
     "line": 21
    },
@@ -4569,7 +4611,11 @@
     "id": "B23",
     "kind": "bridge",
     "plain": "Fields + Friston, SF2 asserted: weak coupling with many degrees of freedom is persisting (Tom, 2026-12-14).",
-    "src": [],
+    "src": [
+     "fields:PRS-10",
+     "friston:PRS-57",
+     "friston:PRS-95"
+    ],
     "qual": [],
     "file": "C2A2_Integration_FEP.thy",
     "line": 23
@@ -4587,7 +4633,10 @@
     "id": "B25a",
     "kind": "bridge",
     "plain": "Fields + Friston: what can be observed is what persists (Tom, 2026-12-14).",
-    "src": [],
+    "src": [
+     "fields:PRS-03",
+     "friston:PRS-95"
+    ],
     "qual": [],
     "file": "C2A2_Integration_FEP.thy",
     "line": 27
@@ -4596,8 +4645,13 @@
     "id": "B25b",
     "kind": "bridge",
     "plain": "Fields + Friston: a sustainable interaction is conforming to the principle (Tom, 2026-12-14).",
-    "src": [],
-    "qual": [],
+    "src": [
+     "fields:PRS-03",
+     "friston:PRS-01"
+    ],
+    "qual": [
+     "fields:PRS-07"
+    ],
     "file": "C2A2_Integration_FEP.thy",
     "line": 29
    },
@@ -4605,7 +4659,9 @@
     "id": "goal_pursuers_are_observable_and_sustainable",
     "kind": "theorem",
     "plain": "Levin + Fields: every goal-pursuer is observable and sustainable in some environment.",
-    "src": [],
+    "src": [
+     "fields:PRS-09"
+    ],
     "qual": [],
     "file": "C2A2_Integration_FEP.thy",
     "line": 34
@@ -4614,7 +4670,10 @@
     "id": "goal_pursuers_sit_in_the_window",
     "kind": "theorem",
     "plain": "Levin + Fields: a goal-pursuer exchanges information with some environment without being destroyed by it.",
-    "src": [],
+    "src": [
+     "fields:PRS-04",
+     "fields:PRS-09"
+    ],
     "qual": [],
     "file": "C2A2_Integration_FEP.thy",
     "line": 43
@@ -4641,7 +4700,10 @@
     "id": "the_observable_minimize",
     "kind": "theorem",
     "plain": "Fields + Friston: whatever is observable minimizes free energy in some environment.",
-    "src": [],
+    "src": [
+     "fields:PRS-03",
+     "fields:PRS-10"
+    ],
     "qual": [],
     "file": "C2A2_Integration_FEP.thy",
     "line": 62
@@ -4650,7 +4712,10 @@
     "id": "sustainable_is_minimizing",
     "kind": "theorem",
     "plain": "Fields + Friston: sustainable somewhere and minimizing somewhere coincide.",
-    "src": [],
+    "src": [
+     "fields:PRS-03",
+     "fields:PRS-10"
+    ],
     "qual": [],
     "file": "C2A2_Integration_FEP.thy",
     "line": 72
@@ -4659,7 +4724,10 @@
     "id": "whatever_persists_is_in_the_window",
     "kind": "theorem",
     "plain": "Friston + Fields: Friston's lasting things, seen as Fields systems, exchange information without being destroyed.",
-    "src": [],
+    "src": [
+     "fields:PRS-04",
+     "friston:PRS-95"
+    ],
     "qual": [],
     "file": "C2A2_Integration_FEP.thy",
     "line": 85
@@ -4668,8 +4736,13 @@
     "id": "HF1",
     "kind": "assumption",
     "plain": "Hoffman + Fields: an interface shaped by selection is what some historical process yielded and what persists.",
-    "src": [],
-    "qual": [],
+    "src": [
+     "fields:PRS-06",
+     "hoffman:PRS-03"
+    ],
+    "qual": [
+     "hoffman:PRS-59"
+    ],
     "file": "C2A2_Hoffman_Informative.thy",
     "line": 30
    },
@@ -4677,7 +4750,9 @@
     "id": "shaped_interfaces_are_stable_forms",
     "kind": "theorem",
     "plain": "Hoffman + Fields: under Fields's local search and HF1, every interface shaped by selection is a stable form.",
-    "src": [],
+    "src": [
+     "fields:PRS-06"
+    ],
     "qual": [],
     "file": "C2A2_Hoffman_Informative.thy",
     "line": 38
@@ -4686,8 +4761,14 @@
     "id": "informative_but_not_veridical",
     "kind": "theorem",
     "plain": "Hoffman + Fields: two distinct shaped interfaces are neither of them veridical, yet between them lies a form no shaped interface has, so the set of viable interfaces is informative about the world.",
-    "src": [],
-    "qual": [],
+    "src": [
+     "fields:PRS-08",
+     "hoffman:PRS-03",
+     "hoffman:PRS-16"
+    ],
+    "qual": [
+     "hoffman:PRS-37"
+    ],
     "file": "C2A2_Hoffman_Informative.thy",
     "line": 42
    }
@@ -4715,7 +4796,8 @@
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/levin/prs_triplets.md?plain=1#L38",
     "about": "Morphological attractor formalism",
     "compressed_by": [
-     "B4"
+     "B4",
+     "SF1_SF3_pursuit_is_minimizing"
     ],
     "qualifies": []
    },
@@ -5263,7 +5345,10 @@
     "compressed_by": [
      "LV1"
     ],
-    "qualifies": []
+    "qualifies": [
+     "SF2_SF3_goal_pursuers_are_complex",
+     "SF2_SF3_lv1_makes_every_agent_complex"
+    ]
    },
    "PRS-81": {
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/levin/prs_triplets.md?plain=1#L733",
@@ -5858,7 +5943,9 @@
     "compressed_by": [
      "E2 gains_not_delivered"
     ],
-    "qualifies": []
+    "qualifies": [
+     "loughran_lunch_gives_fields_persons_lunch"
+    ]
    },
    "PRS-172": {
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/levin/prs_triplets.md?plain=1#L1553",
@@ -5992,13 +6079,17 @@
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/loughran/prs_triplets.md?plain=1#L38",
     "about": "The integration problem",
     "compressed_by": [],
-    "qualifies": []
+    "qualifies": [
+     "new_from_both"
+    ]
    },
    "PRS-04": {
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/loughran/prs_triplets.md?plain=1#L47",
     "about": "Can AI agents participate in traditions?",
     "compressed_by": [],
-    "qualifies": []
+    "qualifies": [
+     "acceptance can be mistaken"
+    ]
    },
    "PRS-05": {
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/loughran/prs_triplets.md?plain=1#L56",
@@ -6012,7 +6103,8 @@
     "compressed_by": [
      "better_us",
      "split, converge",
-     "conversion is possible"
+     "conversion is possible",
+     "bin_incomplete, bin_intractable, bin_conversion, bin_transformative, bin_complementary"
     ],
     "qualifies": [
      "steady"
@@ -6027,7 +6119,8 @@
      "LO3",
      "LO9",
      "LO10, LO10a, LO10b",
-     "foremost"
+     "foremost",
+     "bin_incomplete, bin_intractable, bin_conversion, bin_transformative, bin_complementary"
     ],
     "qualifies": []
    },
@@ -6073,7 +6166,9 @@
      "LO3",
      "LO11, LO11a"
     ],
-    "qualifies": []
+    "qualifies": [
+     "healthy"
+    ]
    },
    "PRS-14": {
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/loughran/prs_triplets.md?plain=1#L137",
@@ -6093,6 +6188,7 @@
      "split, converge",
      "LO4",
      "conversion is possible",
+     "bin_incomplete, bin_intractable, bin_conversion, bin_transformative, bin_complementary",
      "B3"
     ],
     "qualifies": [
@@ -6204,7 +6300,11 @@
     "about": "Biological agency without vitalism",
     "compressed_by": [
      "FR1",
-     "FR4"
+     "FR4",
+     "SF1",
+     "SF1_SF2_scopes_agree",
+     "B22",
+     "B25b"
     ],
     "qualifies": []
    },
@@ -6255,7 +6355,9 @@
     "about": "FEP substrate-independence formally established",
     "compressed_by": [
      "type sys",
-     "FR1"
+     "FR1",
+     "SF1",
+     "B22"
     ],
     "qualifies": []
    },
@@ -6503,7 +6605,9 @@
     "about": "What, if anything, does the FEP constrain? A framework that can describe any coupled open system risks being unfalsifiable decoration — the objection PRS-34 ...",
     "compressed_by": [],
     "qualifies": [
-     "FR1"
+     "FR1",
+     "SF1",
+     "B22"
     ]
    },
    "PRS-44": {
@@ -6595,7 +6699,9 @@
     "about": "Multi-scale systems — agents within groups within institutions — are usually modelled with different formalisms at each level, so cross-scale claims cannot be ...",
     "compressed_by": [
      "FR7a, FR7b",
-     "B6"
+     "B6",
+     "SF2",
+     "B23"
     ],
     "qualifies": []
    },
@@ -6842,7 +6948,12 @@
      "FR1",
      "FR2",
      "FR4",
-     "B5"
+     "B5",
+     "SF2",
+     "SF2_persisting_things_are_complex",
+     "B23",
+     "B25a",
+     "whatever_persists_is_in_the_window"
     ],
     "qualifies": []
    },
@@ -6866,7 +6977,9 @@
    "PRS-98": {
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/friston/prs_triplets.md?plain=1#L892",
     "about": "Levin's \"free lunch\" (competence not paid for by design, selection or training) is presented as a special residue. Is it a residue, or the general case?",
-    "compressed_by": [],
+    "compressed_by": [
+     "loughran_lunch_gives_fields_persons_lunch"
+    ],
     "qualifies": [
      "E2 gains_not_delivered"
     ]
@@ -8202,7 +8315,9 @@
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/hoffman/prs_triplets.md?plain=1#L38",
     "about": "Perception fitness-tracking",
     "compressed_by": [
-     "HO5"
+     "HO5",
+     "HF1",
+     "informative_but_not_veridical"
     ],
     "qualifies": []
    },
@@ -8310,7 +8425,8 @@
     "about": "Stevens' Handbook of Experimental Psychology, ITP chapter (FBT + IOS, theorem-grade)",
     "compressed_by": [
      "HO1",
-     "HO5"
+     "HO5",
+     "informative_but_not_veridical"
     ],
     "qualifies": []
    },
@@ -8463,7 +8579,9 @@
     "compressed_by": [
      "hreach (Hoffman_Time)"
     ],
-    "qualifies": []
+    "qualifies": [
+     "informative_but_not_veridical"
+    ]
    },
    "PRS-38": {
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/hoffman/prs_triplets.md?plain=1#L367",
@@ -8625,7 +8743,9 @@
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/hoffman/prs_triplets.md?plain=1#L558",
     "about": "Can natural selection and evolutionary dynamics be derived from, rather than presupposed alongside, the dynamics of conscious agents beyond spacetime?",
     "compressed_by": [],
-    "qualifies": []
+    "qualifies": [
+     "HF1"
+    ]
    },
    "PRS-60": {
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/hoffman/prs_triplets.md?plain=1#L567",
@@ -13976,7 +14096,11 @@
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/fields/prs_triplets.md?plain=1#L41",
     "about": "The FEP as an anthropic principle",
     "compressed_by": [
-     "FD1"
+     "FD1",
+     "B25a",
+     "B25b",
+     "the_observable_minimize",
+     "sustainable_is_minimizing"
     ],
     "qualifies": []
    },
@@ -13985,7 +14109,9 @@
     "about": "The interaction-strength window",
     "compressed_by": [
      "FD2",
-     "FD3"
+     "FD3",
+     "goal_pursuers_sit_in_the_window",
+     "whatever_persists_is_in_the_window"
     ],
     "qualifies": []
    },
@@ -14001,7 +14127,9 @@
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/fields/prs_triplets.md?plain=1#L71",
     "about": "History as local search",
     "compressed_by": [
-     "LocalSearch"
+     "LocalSearch",
+     "HF1",
+     "shaped_interfaces_are_stable_forms"
     ],
     "qualifies": []
    },
@@ -14012,13 +14140,16 @@
      "FD6",
      "Viable"
     ],
-    "qualifies": []
+    "qualifies": [
+     "B25b"
+    ]
    },
    "PRS-08": {
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/fields/prs_triplets.md?plain=1#L91",
     "about": "Islands of stability",
     "compressed_by": [
-     "Islands"
+     "Islands",
+     "informative_but_not_veridical"
     ],
     "qualifies": []
    },
@@ -14027,7 +14158,9 @@
     "about": "Answering the triviality objection",
     "compressed_by": [
      "FD6",
-     "PursuesGoal"
+     "PursuesGoal",
+     "goal_pursuers_are_observable_and_sustainable",
+     "goal_pursuers_sit_in_the_window"
     ],
     "qualifies": []
    },
@@ -14035,7 +14168,16 @@
     "url": "https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/fields/prs_triplets.md?plain=1#L111",
     "about": "A scale-free, quantum FEP",
     "compressed_by": [
-     "FD4"
+     "FD4",
+     "SF1",
+     "SF2",
+     "SF2_persisting_things_are_complex",
+     "SF1_SF3_pursuit_is_minimizing",
+     "SF1_SF2_scopes_agree",
+     "B22",
+     "B23",
+     "the_observable_minimize",
+     "sustainable_is_minimizing"
     ],
     "qualifies": []
    },

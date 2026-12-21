@@ -32,8 +32,8 @@ imported). It does not update itself; re-import after regenerating.
   triplet no proposition compresses or qualifies. Run it after build.py, with the
   same SHA. It must NOT import gen.py (importing re-runs gen and rewrites the json
   with gen's default SHA).
-- Not yet in the map: the bridges and assumptions of the Fields-day files
-  (B21-B25, SF1-SF3, NO1-NO8, HF1). Their theorems are counted (82) but rest on
-  nothing the map knows.
+- B21-B25, SF1-SF3 and HF1 were added to the map 2026-12-21 and matched the same day.
+  Still not in the map: the Nested Observation hypotheses (NO1-NO8 and the NL_ items),
+  waiting on a ruling by Tom.
 - Fredrickson FR3/FR5/FR6 share labels with Friston's; the "rests on" column
   resolves a bare label to whichever row the map lists first.

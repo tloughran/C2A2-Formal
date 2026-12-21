@@ -177,8 +177,8 @@ a_full_exchange_with_a_verdict_is_a_won_wager | theorem | A full exchange with a
 a_full_exchange_stays_full | theorem | A full exchange is still full at every later fully informed time. | |
 a_later_contrary_judgment_shows_it_was_not_full | theorem | A later contrary judgment shows the earlier exchange was not full. | |
 continues | definition | One tradition carries another's inquiry forward: a bare relation, no axiom (Tom, 2026-12-18). | |
-new_from_both | definition | A tester prefers, to both traditions, a third that continues each of them. | |
-bin_incomplete, bin_intractable, bin_conversion, bin_transformative, bin_complementary | definition | The five step-17 outcomes, one per tester: not yet mature in the other tradition; dually mature and standing with one's own; dually mature and preferring the other; preferring neither, with a new tradition that continues both; preferring neither, with none (Tom, 2026-12-18). | |
+new_from_both | definition | A tester prefers, to both traditions, a third that continues each of them. |  | 3
+bin_incomplete, bin_intractable, bin_conversion, bin_transformative, bin_complementary | definition | The five step-17 outcomes, one per tester: not yet mature in the other tradition; dually mature and standing with one's own; dually mature and preferring the other; preferring neither, with a new tradition that continues both; preferring neither, with none (Tom, 2026-12-18). | 6 7 15 |
 every_tester_is_in_a_bin | theorem | Every mature member facing a distinct tradition falls in one of the five outcomes. | |
 no_tester_is_in_two_bins | theorem | No tester falls in two outcomes: "mutually exclusive for any individual". | |
 conversion_seen_from_one_side_is_standing_firm_seen_from_the_other | theorem | A conversion read from one tradition's side is standing firm read from the other's. | |
@@ -191,12 +191,12 @@ never_mature_alone | hypothesis | Founding: nobody is mature in a tradition unle
 first_maturity | definition | A first time at which anyone is a mature member of a tradition. | |
 founders_come_in_pairs | theorem | Under the founding hypothesis, at a first time of maturity at least two are mature: "the 2nd person in is a cofounder". | |
 a_lone_leader_is_not_yet_mature | theorem | Under the founding hypothesis, a lone leading adherent is not yet mature. | |
-acceptance can be mistaken | check | The intruder: a person can be accepted as mature without being so, and a mature member can go unrecognized. | |
+acceptance can be mistaken | check | The intruder: a person can be accepted as mature without being so, and a mature member can go unrecognized. |  | 4
 alive_at, engages, concerns | definition | Being alive at a time; taking up another's ends in a tradition, one way, the other perhaps dead; a question lying within a tradition's inquiry (Tom, 2026-12-19). | |
 LO16 | axiom | One-way collaboration sustains: engaging another mature member, living or dead, is collaborating in the tradition (Tom, 2026-12-19). | |
 LO17 | axiom | Engaging someone on a question within the tradition gives willingness to consider it together and to act together on it (Tom, 2026-12-19). | |
 collaborate_mutually | definition | Back and forth: two living persons each take up the other's ends in the tradition. | |
-healthy | definition | Health: the tradition is sustained and some pair of living mature members collaborate mutually, so it can propagate itself (Tom, 2026-12-19). | |
+healthy | definition | Health: the tradition is sustained and some pair of living mature members collaborate mutually, so it can propagate itself (Tom, 2026-12-19). |  | 13
 engaging_the_dead_sustains | theorem | One-way collaboration, even with a dead mature member, is enough to sustain. | |
 a_healthy_tradition_is_sustained | theorem | A healthy tradition is a sustained one. | |
 a_healthy_tradition_has_two_living_mature_members | theorem | A healthy tradition has at least two living mature members. | |
@@ -359,28 +359,28 @@ A10 like_us_agree_up_to_frame | assumption | Observers like us make the same spa
 B21a | bridge | Loughran + Fields: Loughran's persons are among Fields's persons, hence systems (Tom, 2026-12-14). | |
 B21b | bridge | Loughran + Fields, one way: a form that needs history for a person needs it for that person's system. | |
 B21c | bridge | Loughran + Fields, one way: what is agentic work for a person is agentic work for that person's system. | |
-loughran_lunch_gives_fields_persons_lunch | theorem | Loughran + Fields: Loughran's observer-relative free lunch, with Fields's free lunch for the whole, gives Fields's case for persons. | |
-SF1 | assumption | Fields + Friston, same principle: a Fields system minimizes free energy in some environment exactly when its Friston counterpart conforms. | |
-SF2 | assumption | Fields + Friston, same scope: a Fields system is weakly coupled with many degrees of freedom exactly when its Friston counterpart persists. | |
+loughran_lunch_gives_fields_persons_lunch | theorem | Loughran + Fields: Loughran's observer-relative free lunch, with Fields's free lunch for the whole, gives Fields's case for persons. | friston:98 | levin:171
+SF1 | assumption | Fields + Friston, same principle: a Fields system minimizes free energy in some environment exactly when its Friston counterpart conforms. | fields:10 friston:1 friston:7 | friston:43
+SF2 | assumption | Fields + Friston, same scope: a Fields system is weakly coupled with many degrees of freedom exactly when its Friston counterpart persists. | fields:10 friston:57 friston:95 |
 SF3 | assumption | Levin + Fields + Friston, one system under three descriptions: each Levin agent's Fields counterpart has the agent's own Friston counterpart. | |
-SF2_persisting_things_are_complex | theorem | Friston + Fields: whatever persists is weakly coupled and has many degrees of freedom (needs SF2). | |
-SF2_SF3_goal_pursuers_are_complex | theorem | Levin + Fields: Levin's "sufficiently complex" recovered; every goal-pursuer has many degrees of freedom (needs SF2 and SF3). | |
-SF2_SF3_lv1_makes_every_agent_complex | theorem | Levin + Fields: if no agent sits at zero, no agent is simple (needs SF2 and SF3). | |
-SF1_SF3_pursuit_is_minimizing | theorem | Levin + Fields: Levin's goal-pursuit is Fields's free-energy minimizing (needs SF1 and SF3). | |
+SF2_persisting_things_are_complex | theorem | Friston + Fields: whatever persists is weakly coupled and has many degrees of freedom (needs SF2). | fields:10 friston:95 |
+SF2_SF3_goal_pursuers_are_complex | theorem | Levin + Fields: Levin's "sufficiently complex" recovered; every goal-pursuer has many degrees of freedom (needs SF2 and SF3). |  | levin:80
+SF2_SF3_lv1_makes_every_agent_complex | theorem | Levin + Fields: if no agent sits at zero, no agent is simple (needs SF2 and SF3). |  | levin:80
+SF1_SF3_pursuit_is_minimizing | theorem | Levin + Fields: Levin's goal-pursuit is Fields's free-energy minimizing (needs SF1 and SF3). | levin:3 fields:10 |
 SF1_minimizers_act_toward_their_priors | theorem | Friston + Fields: Friston's active inference reaches Fields's minimizers (needs SF1). | |
-SF1_SF2_scopes_agree | theorem | Friston + Fields: under SF1 and SF2 the two statements of the principle say the same of every Fields system. | |
-B22 | bridge | Fields + Friston, SF1 asserted: minimizing free energy in some environment is conforming (Tom, 2026-12-14). | |
-B23 | bridge | Fields + Friston, SF2 asserted: weak coupling with many degrees of freedom is persisting (Tom, 2026-12-14). | |
+SF1_SF2_scopes_agree | theorem | Friston + Fields: under SF1 and SF2 the two statements of the principle say the same of every Fields system. | fields:10 friston:1 |
+B22 | bridge | Fields + Friston, SF1 asserted: minimizing free energy in some environment is conforming (Tom, 2026-12-14). | fields:10 friston:1 friston:7 | friston:43
+B23 | bridge | Fields + Friston, SF2 asserted: weak coupling with many degrees of freedom is persisting (Tom, 2026-12-14). | fields:10 friston:57 friston:95 |
 B24 | bridge | Levin + Fields + Friston, SF3 asserted: Levin to Fields to Friston agrees with Levin to Friston (Tom, 2026-12-14). | |
-B25a | bridge | Fields + Friston: what can be observed is what persists (Tom, 2026-12-14). | |
-B25b | bridge | Fields + Friston: a sustainable interaction is conforming to the principle (Tom, 2026-12-14). | |
-goal_pursuers_are_observable_and_sustainable | theorem | Levin + Fields: every goal-pursuer is observable and sustainable in some environment. | |
-goal_pursuers_sit_in_the_window | theorem | Levin + Fields: a goal-pursuer exchanges information with some environment without being destroyed by it. | |
+B25a | bridge | Fields + Friston: what can be observed is what persists (Tom, 2026-12-14). | fields:3 friston:95 |
+B25b | bridge | Fields + Friston: a sustainable interaction is conforming to the principle (Tom, 2026-12-14). | fields:3 friston:1 | fields:7
+goal_pursuers_are_observable_and_sustainable | theorem | Levin + Fields: every goal-pursuer is observable and sustainable in some environment. | fields:9 |
+goal_pursuers_sit_in_the_window | theorem | Levin + Fields: a goal-pursuer exchanges information with some environment without being destroyed by it. | fields:4 fields:9 |
 lv1_puts_every_agent_in_the_window | theorem | Levin + Fields: if no agent sits at zero, every agent is observable and in the window. | |
 the_observable_are_complex | theorem | Fields + Friston: whatever is observable is weakly coupled somewhere and has many degrees of freedom. | |
-the_observable_minimize | theorem | Fields + Friston: whatever is observable minimizes free energy in some environment. | |
-sustainable_is_minimizing | theorem | Fields + Friston: sustainable somewhere and minimizing somewhere coincide. | |
-whatever_persists_is_in_the_window | theorem | Friston + Fields: Friston's lasting things, seen as Fields systems, exchange information without being destroyed. | |
-HF1 | assumption | Hoffman + Fields: an interface shaped by selection is what some historical process yielded and what persists. | |
-shaped_interfaces_are_stable_forms | theorem | Hoffman + Fields: under Fields's local search and HF1, every interface shaped by selection is a stable form. | |
-informative_but_not_veridical | theorem | Hoffman + Fields: two distinct shaped interfaces are neither of them veridical, yet between them lies a form no shaped interface has, so the set of viable interfaces is informative about the world. | |
+the_observable_minimize | theorem | Fields + Friston: whatever is observable minimizes free energy in some environment. | fields:3 fields:10 |
+sustainable_is_minimizing | theorem | Fields + Friston: sustainable somewhere and minimizing somewhere coincide. | fields:3 fields:10 |
+whatever_persists_is_in_the_window | theorem | Friston + Fields: Friston's lasting things, seen as Fields systems, exchange information without being destroyed. | fields:4 friston:95 |
+HF1 | assumption | Hoffman + Fields: an interface shaped by selection is what some historical process yielded and what persists. | fields:6 hoffman:3 | hoffman:59
+shaped_interfaces_are_stable_forms | theorem | Hoffman + Fields: under Fields's local search and HF1, every interface shaped by selection is a stable form. | fields:6 |
+informative_but_not_veridical | theorem | Hoffman + Fields: two distinct shaped interfaces are neither of them veridical, yet between them lies a form no shaped interface has, so the set of viable interfaces is informative about the world. | fields:8 hoffman:3 hoffman:16 | hoffman:37
