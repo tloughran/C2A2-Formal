@@ -4771,6 +4771,393 @@
     ],
     "file": "C2A2_Hoffman_Informative.thy",
     "line": 42
+   },
+   {
+    "id": "K1",
+    "kind": "bridge",
+    "plain": "Rohr + Wright: to know a person, by a reading in which they disclose themselves, is to see the divine pattern in them (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 75
+   },
+   {
+    "id": "K4",
+    "kind": "bridge",
+    "plain": "Rohr + Wright: whoever lives by a right reading of someone knows it as soon as they see the pattern in that person (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 76
+   },
+   {
+    "id": "K5",
+    "kind": "bridge",
+    "plain": "Rohr + Wright: in new creation all knowers are fully awake, and where all are, it is new creation (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 78
+   },
+   {
+    "id": "K7",
+    "kind": "bridge",
+    "plain": "Wright: a reading that fits the whole story is right; Rohr is read by the same test (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 80
+   },
+   {
+    "id": "K7s",
+    "kind": "bridge",
+    "plain": "Wright + Loughran: a reading is right just when it is part of the full account of a tradition that no rival could defeat (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 81
+   },
+   {
+    "id": "K8",
+    "kind": "bridge",
+    "plain": "Rohr + Loughran: a reading is right just when the mature of a lasting tradition would find its whole outcome good, once that tradition has come through full exchange with every rival (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 83
+   },
+   {
+    "id": "K9",
+    "kind": "bridge",
+    "plain": "Rohr + Loughran: lasting good results make a story true for the tradition that has them (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 85
+   },
+   {
+    "id": "K10",
+    "kind": "bridge",
+    "plain": "Wright: the resurrection happened. Recorded as something he affirms, beside Rohr (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 87
+   },
+   {
+    "id": "K11",
+    "kind": "bridge",
+    "plain": "Wright: faithful work is taken up in the present; read beside Rohr (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 88
+   },
+   {
+    "id": "K13",
+    "kind": "bridge",
+    "plain": "Rohr + Wright: to belong to God's people is, as a matter of fact, to bear the pattern (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 90
+   },
+   {
+    "id": "K14",
+    "kind": "bridge",
+    "plain": "Rohr + Wright: heaven and earth meet everywhere (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 91
+   },
+   {
+    "id": "K14w",
+    "kind": "bridge",
+    "plain": "Rohr + Wright: whatever works as a sacrament for someone opens their eyes (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 92
+   },
+   {
+    "id": "K15",
+    "kind": "bridge",
+    "plain": "Rohr: growing up within flawed traditions leaves some damage in everyone; read beside Wright (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 93
+   },
+   {
+    "id": "K16",
+    "kind": "bridge",
+    "plain": "Rohr: for human beings as we are, waking up goes through a descent; read beside Wright (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 94
+   },
+   {
+    "id": "K17",
+    "kind": "bridge",
+    "plain": "Rohr + Wright: nothing that was true is lost in the reorder (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 95
+   },
+   {
+    "id": "K18",
+    "kind": "bridge",
+    "plain": "Rohr + Wright: some of what God does is done by means of human work (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 96
+   },
+   {
+    "id": "K19",
+    "kind": "bridge",
+    "plain": "Rohr + Wright: in new creation evil is put right (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 97
+   },
+   {
+    "id": "K20",
+    "kind": "bridge",
+    "plain": "Rohr + Wright: both can affirm that Christ died in our place, each in a sense of his own (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 98
+   },
+   {
+    "id": "KX",
+    "kind": "bridge",
+    "plain": "Rohr + Wright: when a reading is used to shut someone out, it is not well used; it may still be right (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 99
+   },
+   {
+    "id": "rwenduring",
+    "kind": "definition",
+    "plain": "Rohr + Wright + Loughran: a tradition endures if nobody fully formed in it and in a rival prefers the rival.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 54
+   },
+   {
+    "id": "rwdefining",
+    "kind": "definition",
+    "plain": "Rohr + Wright + Loughran: a tradition has met every rival in full exchange and come through; from then on its fruit decides (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 58
+   },
+   {
+    "id": "hope_of_resolution",
+    "kind": "assumption",
+    "plain": "Wright + Loughran: in new creation, whatever is true for a lasting tradition is so for everyone. Named, never assumed.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 220
+   },
+   {
+    "id": "good_fruit_shuts_nobody_out",
+    "kind": "assumption",
+    "plain": "Rohr + Loughran: where the mature find the whole outcome good, nobody is being shut out. Named, never assumed.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 196
+   },
+   {
+    "id": "awake_is_seeing",
+    "kind": "assumption",
+    "plain": "Rohr + Wright: being awake and seeing the pattern are one and the same. Named, never assumed.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 257
+   },
+   {
+    "id": "to_know_them_is_to_see_the_pattern",
+    "kind": "theorem",
+    "plain": "Rohr + Wright: for a right reading of a person that you live by, knowing it and seeing the pattern in them are the same.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 114
+   },
+   {
+    "id": "exclusion_counts_against_the_use_and_the_reader",
+    "kind": "theorem",
+    "plain": "Rohr + Wright: shutting people out tells against how a reading is used and by whom, not against the reading.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 119
+   },
+   {
+    "id": "only_through_the_descent",
+    "kind": "theorem",
+    "plain": "Rohr + Wright: whichever of us knows a person has come through disorder and reorder.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 128
+   },
+   {
+    "id": "the_descent_loses_no_right_reading",
+    "kind": "theorem",
+    "plain": "Rohr + Wright: a true and right reading held before the descent is known once the pattern is seen.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 133
+   },
+   {
+    "id": "whom_a_sacrament_wakes_has_descended",
+    "kind": "theorem",
+    "plain": "Rohr + Wright: whichever of us a sacrament wakes has been through disorder.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 138
+   },
+   {
+    "id": "in_new_creation_nobody_is_shut_out",
+    "kind": "theorem",
+    "plain": "Rohr + Wright: in new creation nobody is shut out.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 143
+   },
+   {
+    "id": "in_new_creation_right_readings_are_known",
+    "kind": "theorem",
+    "plain": "Rohr + Wright: in new creation every right reading of a person that someone lives by is known.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 148
+   },
+   {
+    "id": "fit_and_rightness_are_one",
+    "kind": "theorem",
+    "plain": "Wright + Loughran: fitting the setting, being right, and belonging to an enduring tradition's whole story are one thing.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 155
+   },
+   {
+    "id": "fruit_and_fit_never_disagree",
+    "kind": "theorem",
+    "plain": "Rohr + Wright: the test by fruit and the test by fit always give the same verdict.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 160
+   },
+   {
+    "id": "once_through_always_through",
+    "kind": "theorem",
+    "plain": "Rohr + Wright + Loughran: a tradition that has come through every rival stays through.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 169
+   },
+   {
+    "id": "the_fruit_lasts_from_then_on",
+    "kind": "theorem",
+    "plain": "Rohr + Loughran: once its tradition has come through every rival, the fruit of a right reading is judged good from then on.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 174
+   },
+   {
+    "id": "a_right_reading_needs_a_course_that_meets_every_rival",
+    "kind": "theorem",
+    "plain": "Rohr + Wright + Loughran: if any reading is right, some possible course has one tradition meet all its rivals and survive.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 179
+   },
+   {
+    "id": "what_shuts_out_even_there_is_not_right",
+    "kind": "theorem",
+    "plain": "Rohr + Wright: if good fruit shuts nobody out, a reading that would shut someone out even after full exchange with every rival is not right.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 200
+   },
+   {
+    "id": "the_dispute_does_not_last_for_ever",
+    "kind": "theorem",
+    "plain": "Wright + Loughran: given that assumption, what is true for two lasting traditions is so for everyone in new creation.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 224
+   },
+   {
+    "id": "new_creation_has_begun",
+    "kind": "theorem",
+    "plain": "Wright: new creation has begun; from the resurrection, stated beside Rohr.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 233
+   },
+   {
+    "id": "everyone_belongs_as_given",
+    "kind": "theorem",
+    "plain": "Rohr + Wright: everyone belongs to God's people, whether or not anyone sees it.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 238
+   },
+   {
+    "id": "the_malformed_still_bear_the_pattern",
+    "kind": "theorem",
+    "plain": "Rohr + Wright: whoever is damaged by a flawed formation still bears the pattern.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Integration_Rohr_Wright_Ruled.thy",
+    "line": 245
+   },
+   {
+    "id": "complementary_1223",
+    "kind": "definition",
+    "plain": "Loughran: two crafts are complementary for someone formed in both when something draws people to both and neither gives way (Tom, 2026-12-23).",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Loughran_Rulings_1223.thy",
+    "line": 29
+   },
+   {
+    "id": "complementary_prefers_neither",
+    "kind": "theorem",
+    "plain": "Loughran: whoever finds two crafts complementary does not find either wanting.",
+    "src": [],
+    "qual": [],
+    "file": "C2A2_Loughran_Rulings_1223.thy",
+    "line": 37
    }
   ]
  },

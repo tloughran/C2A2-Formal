@@ -35,3 +35,5 @@ session C2A2_Formal = HOL +
     C2A2_Integration_FEP
     C2A2_Nested_Observation
     C2A2_Hoffman_Informative
+    C2A2_Integration_Rohr_Wright_Ruled
+    C2A2_Loughran_Rulings_1223

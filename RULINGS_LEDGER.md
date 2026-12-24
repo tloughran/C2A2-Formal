@@ -23,7 +23,7 @@ All 15 thinkers are now drafted and checked. McGilchrist, Fredrickson, Hawkins, 
 
 | Bridge | Kind | Rulings that decide its reading | Notes |
 |---|---|---|---|
-| **Rohr–Wright** (proposed pilot) | tension | Rohr 5 exclusion scope (RO3); Wright 3 WR4 scope; Wright 1 WRH1 | Wright's notes give the shape: Wright's WR4 "correct implies in context" beside a Rohr reading "correct implies inclusive". The two are consistent unless something forces a reading that is in context but exclusive. Univocity (Rohr 4) does not bear on it. |
+| **Rohr–Wright** (proposed pilot) | tension | Rohr 5 exclusion scope (RO3); Wright 3 WR4 scope; Wright 1 WRH1 | Wright's notes give the shape: Wright's WR4 "correct implies in context" beside a Rohr reading "correct implies inclusive". The two are consistent unless something forces a reading that is in context but exclusive. Univocity (Rohr 4) does not bear on it. **Built 2026-12-23** from Tom's rulings: `C2A2_Integration_Rohr_Wright_Ruled.thy` (table at the end). |
 | Hawkins–Friston | convergence | Hawkins 2 thalamus; Hawkins 4 understanding criterion | Wiki: is the column derivable from the free-energy principle, or only accommodated by it? |
 | McGilchrist–Hoffman | convergence | McGilchrist 3 graded modes (section 1) | Hoffman's non-icon access read as right-hemisphere disclosure (PRS-56) |
 | Fredrickson–McGilchrist | convergence | Fredrickson 4 strict or tendency; McGilchrist 3 graded modes (both in section 1) | A wiki dispatch was already filed |
@@ -84,10 +84,10 @@ Three rulings ask one question from three thinkers: can a text-trained AI system
 | Voting rule | Hawkins ruling 3, added 12-14 | Hawkins–Hoffman | Unanimity among active columns (as built), or a majority? A majority needs counting and a richer model. It also touches section 1. |
 | Univocity | Rohr ruling 4, added 12-14 | **Rohr–Stump** and every bridge with Stump | Accept HOL's built-in univocity as a known bias of the whole project, or record it as an assumption on every bridge with Stump? (It could equally be read as Together, since it applies to every HOL theory.) |
 | Transcendence | Rohr ruling 3 (PRS-84), added 12-14 | Rohr–Stump, Rohr–Kastrup | Add a God term so that panentheism can be stated, or leave Rohr immanence-only? |
-| Exclusion scope | Rohr ruling 5 (RO3), added 12-14 | **Rohr–Wright (pilot)** | Is exclusion systematic only, as in the gloss, or any single act? This decides how strong "correct implies inclusive" is. |
-| WR4 scope | Wright ruling 3, added 12-14 | **Rohr–Wright (pilot)** | Is "correct implies in context" right for every text, or only for the historical sense, leaving room for PRS-52's "escalation" readings? |
-| WRH1 `narrative_adjudicates` | Wright ruling 1, added 12-14 | **Rohr–Wright (pilot)** ("what adjudicates a reading") | Keep optional (Speculative, description-sourced), or make it an axiom? As an axiom, correct ⟷ in context. |
-| Resurrection | Wright ruling 2, added 12-14 | Wright–Carroll | Leave it conditional (WR5), or state it as Wright's claim, with the Carroll conflict made explicit at integration? |
+| Exclusion scope | Rohr ruling 5 (RO3), added 12-14 | **Rohr–Wright (pilot)** | Is exclusion systematic only, as in the gloss, or any single act? This decides how strong "correct implies inclusive" is. **RULED 2026-12-23: a lasting habit, not one lapse.** RO3 unchanged. Shutting people out counts against how a reading is used, and by whom, and leaves its rightness alone (KX). |
+| WR4 scope | Wright ruling 3, added 12-14 | **Rohr–Wright (pilot)** | Is "correct implies in context" right for every text, or only for the historical sense, leaving room for PRS-52's "escalation" readings? **RULED 2026-12-23: any text.** WR4 unchanged. |
+| WRH1 `narrative_adjudicates` | Wright ruling 1, added 12-14 | **Rohr–Wright (pilot)** ("what adjudicates a reading") | Keep optional (Speculative, description-sourced), or make it an axiom? As an axiom, correct ⟷ in context. **RULED 2026-12-23: an axiom.** K7 and K7s in the bridge file; `Wright.thy` unchanged. |
+| Resurrection | Wright ruling 2, added 12-14 | Wright–Carroll | Leave it conditional (WR5), or state it as Wright's claim, with the Carroll conflict made explicit at integration? **RULED 2026-12-23: recorded as something Wright affirms.** K10 in the bridge file; the conflict with Carroll is still to be built. |
 
 ## 3. Free (defer as long as you like)
 
@@ -100,7 +100,7 @@ Three rulings ask one question from three thinkers: can a text-trained AI system
 | Paradox | McGilchrist ruling 4 | Leave paradox out of the logic, carried in the narrative? |
 | AH2 | Arkani-Hamed; also A-H draft ruling 1 (H1 GeomComplete) | Carry the program's thesis as an axiom? The built file does; the 12-14 draft keeps it optional. Same question. |
 | A8 | Arkani-Hamed; also A-H draft ruling 2 (H2 AgentDerived) | Keep named, or promote to B21? (Claude: keep named.) The draft asks the same and also keeps it optional. |
-| ROH1 `descent_required` | Rohr ruling 2, added 12-14 | Keep "awakening requires descent" optional, or make it an axiom? PRS-37 asserts it; PRS-94, 103 and 107 pull against it. (Bears on Rohr–MacIntyre.) |
+| ROH1 `descent_required` | Rohr ruling 2, added 12-14 | Keep "awakening requires descent" optional, or make it an axiom? PRS-37 asserts it; PRS-94, 103 and 107 pull against it. (Bears on Rohr–MacIntyre.) **RULED 2026-12-23: an axiom, limited to human beings as we are.** K16 in the bridge file; `Rohr.thy` unchanged. |
 | Five acts | Wright ruling 4, added 12-14 | Add the five acts as an ordered type, or keep only "fits"? (Bears on Wright–MacIntyre only if order matters there.) |
 | Parked set (12-10 18:00) | HANDOFF | 40-step builds a–d; divided tradition; trust thesis; earth-and-moon gap; advancement points; 12-09 "Consequences" items 1–4; a CRm theory; rewrite of the doc's v0–v0.2 tables. |
 
@@ -139,7 +139,7 @@ These are evidence against existing axioms, so they may become **Before joint in
 
 1. ~~Draft and check Hawkins, Rohr and Wright.~~ Done 12-13/12-14.
 2. Section 5: approve adding the five new thinkers to `ROOT`.
-3. **Pilot bridge: Rohr–Wright.** Build it with both readings as named assumptions. Before asserting a reading, rule on the three items tagged "Rohr–Wright (pilot)" in section 2: Rohr 5, Wright 3 and Wright 1.
+3. **Done 2026-12-23.** Pilot bridge: Rohr–Wright. Build it with both readings as named assumptions. Before asserting a reading, rule on the three items tagged "Rohr–Wright (pilot)" in section 2: Rohr 5, Wright 3 and Wright 1.
 4. One ruling session: section 1 (graded, decided once), section 1b (AI, decided once), then the rest of section 2 bridge by bridge, following the section 0 order. Fredrickson ruling 1 and Rohr ruling 1 are best taken together, with the Fredrickson–Rohr bridge in view.
 5. Once bridges link the five new thinkers to the first ten, run the all-15 consistency check.
 6. Sections 3, 4 and 6 whenever convenient.
@@ -281,3 +281,38 @@ To confirm with Tom: (1) LO14 is stated for the wholehearted, not for everyone; 
 Open, Claude's choices: full exchange built only for the question "A or B"; the outcome read as the group's current judgment; stability asked only at later informed times; B26 covers God through `ps`. **New for Tom:** a full exchange may have no verdict (a stand-off that nothing further would move); the wager has no such case. Is that wanted?
 
 Waiting on Tom before step (4) (engaging vs collaborating, the dead, health): (i) "maturity only through dialogue": with an adherent (rec; no regress, founders mature together) or with someone already mature (regress at the first member); (ii) whether recognizing someone as mature gets its own relation (rec: yes, and fallible).
+
+## Rulings of 2026-12-23: Rohr, Wright, and four on Loughran
+
+Tom ruled on 24 of 48 listed propositions, numbers 1 to 20 and 45 to 48. The wording below is Claude's summary. Built as axioms K1 to K20 and KX in `C2A2_Integration_Rohr_Wright_Ruled.thy` and, for 45 to 48, `C2A2_Loughran_Rulings_1223.thy`. No built theory was changed. Checks: `Rohr_Wright_Ruled_check_results.md`.
+
+| No. | Proposition | Ruled | Where |
+|---|---|---|---|
+| 1 | To know a person is to see the divine pattern in them | Yes, for persons only. Knowing is meant in a strong sense, which still falls short of knowing everything. | K1 |
+| 2 | Only someone awake can see the pattern | This stays a requirement. Whether waking up and seeing the pattern are one and the same is left open. | RO2; `awake_is_seeing`, not assumed |
+| 3 | Whoever sees the pattern in someone does not shut them out | A lasting habit of shutting someone out counts. A single lapse does not. | RO3 |
+| 4 | A right reading of a person is known by someone who lives by it | Someone can hold a right reading of a person without yet knowing it. They know it as soon as they see the pattern in that person. | K4 |
+| 5 | New creation and fully awake knowers entail each other | In new creation all knowers are fully awake, and where all are, it is new creation. This does not say that every person is awake, or a knower. | K5 |
+| 6 | A right reading fits the text's own setting | This holds for any text. | WR4 |
+| 7 | Fitting the whole story makes a reading right | Yes, and that is what rightness consists in. The story meant is the full account of a tradition that no rival could defeat in a full exchange. It is not whatever that tradition happens to believe today. | K7, K7s |
+| 8 | Good fruit makes a reading right | Yes. What decides is whether the mature members of a lasting tradition would find the whole outcome good, once that tradition has come through full exchange with every rival. A right reading may have poor results today. | K8 |
+| 9 | A story is true because it heals | Lasting good results make a story true for the tradition that has them. Whether it is true for everyone can stay in dispute, and one person can belong to two traditions that disagree about it. | K9; `hope_of_resolution`, not assumed |
+| 10 | The resurrection happened, so new creation has begun | Recorded as something Wright affirms. How much the history matters, and to whom, is left for later. | K10 |
+| 11 | Faithful work is kept in new creation | It is taken up in the present, and not only at the end. What it is worth becomes clearer in time. | K11 |
+| 12 | Everything bears the divine pattern | The pattern is there in everything, all the time. What grows is how clearly we notice it. | RO1 |
+| 13 | To belong to God's people is to bear the pattern | These are the same, as a matter of fact. Whether anyone notices it at a given time is another question. | K13 |
+| 14 | Heaven and earth meet in the sacraments, or in everything | They meet everywhere. A sacrament, in church or out of it, can open our eyes to that. | K14, K14w |
+| 15 | Humans are born into original sin | Stated for Rohr too, in one sense: growing up within flawed traditions leaves some damage in everyone. | K15 |
+| 16 | Waking up requires a descent | For human beings as we are, yes. Whether it must be so in every possible case is left open. | K16 |
+| 17 | The reorder keeps what was true | Nothing that was true is lost. | K17 |
+| 18 | God does it all, or human effort counts | Some of what God does is done by means of human work. There the two do not compete. | K18 |
+| 19 | Evil has an answer | Evil is put right in the end. We may only ever have part of the explanation. | K19 |
+| 20 | Christ died in our place | Both men can affirm it, and they do not mean the same by it. Wright hears it through Israel's temple and its return from exile, and Rohr as an act of unearned love. | K20 |
+| 45 | What stands up to every rival is real for us | It must hold after full exchange as well, and not just today. | `holds_up`, already so |
+| 46 | An exchange is full when more would change nothing | Afterwards, the informed judge the two traditions the same way from then on. Other things may still change. | `exchange_full`, already so |
+| 47 | Two traditions can be complementary | Two different crafts are complementary when something draws people to both and neither gives way in a full exchange. Their ends may differ. | `complementary_1223` |
+| 48 | Nobody is mature in a tradition alone | Agreed without exception, though not yet built in as an axiom. How it applies to a first discloser outside time is left open. | `never_mature_alone` |
+
+Two more from the same day. When a reading is used to shut someone out, the fault lies in how it is used and in whoever uses it so. The reading may still be right. (KX) And, accepted as a consequence of number 8: if any reading is right, then in some possible history one tradition meets all its rivals and comes through. (A theorem.)
+
+Numbers 21 to 44 are open.

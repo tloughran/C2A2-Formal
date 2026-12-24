@@ -1,0 +1,92 @@
+Started at Wed Dec 23 20:47:02 GMT-5 2026 (polyml-5.9.2_arm64_32-darwin on physmini02)
+ISABELLE_TOOL_JAVA_OPTIONS="-Djava.awt.headless=true -Xms512m -Xmx4g -Xss16m"
+ISABELLE_BUILD_OPTIONS=""
+
+ML_PLATFORM="arm64_32-darwin"
+ML_HOME="/Applications/Isabelle2026.app/Contents/Resources/contrib/polyml-5.9.2-6/arm64_32-darwin"
+ML_SYSTEM="polyml-5.9.2"
+ML_OPTIONS="--minheap 500 --enablegcsharing"
+
+Session Pure/Pure
+Session Misc/Tools
+Session HOL/HOL (main)
+Session Unsorted/Rwr_Full
+Running Rwr_Full ...
+Rwr_Full: theory Rwr_Full.Carroll
+Rwr_Full: theory Rwr_Full.Arkani_Hamed
+Rwr_Full: theory Rwr_Full.Fields_Anthropic_FEP
+Rwr_Full: theory Rwr_Full.Fredrickson
+Rwr_Full: theory Rwr_Full.Fields_Anthropic_FEP_Time
+Rwr_Full: theory Rwr_Full.Friston
+Rwr_Full: theory Rwr_Full.Hawkins
+Rwr_Full: theory Rwr_Full.Hoffman
+Rwr_Full: theory Rwr_Full.Kastrup
+Rwr_Full: theory Rwr_Full.C2A2_Hoffman_Informative
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Hoffman
+Rwr_Full: theory Rwr_Full.Hoffman_Time
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Kastrup
+Rwr_Full: theory Rwr_Full.Kastrup_Time
+Rwr_Full: theory Rwr_Full.Levin
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Carroll
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Kastrup_Time
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Friston
+Rwr_Full: theory Rwr_Full.Loughran
+Rwr_Full: theory Rwr_Full.C2A2_Integration_SameFEP
+Rwr_Full: theory Rwr_Full.C2A2_Integration_FEP
+Rwr_Full: theory Rwr_Full.C2A2_Nested_Observation
+Rwr_Full: theory Rwr_Full.MacIntyre
+Rwr_Full: theory Rwr_Full.McGilchrist
+Rwr_Full: theory Rwr_Full.C2A2_Integration
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Fields
+Rwr_Full: theory Rwr_Full.C2A2_Loughran_Rulings_1223
+Rwr_Full: theory Rwr_Full.C2A2_Integration_MacIntyre
+Rwr_Full: theory Rwr_Full.Rohr
+Rwr_Full: theory Rwr_Full.Wolfram
+Rwr_Full: theory Rwr_Full.Stump
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Wolfram
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Stump
+Rwr_Full: theory Rwr_Full.Wright
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Arkani_Hamed
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Rohr_Wright_Ruled
+Rwr_Full: theory Rwr_Full.Carroll 100% (19.327s cumulated time)
+Rwr_Full: theory Rwr_Full.Arkani_Hamed 100% (8.853s cumulated time)
+Rwr_Full: theory Rwr_Full.Fields_Anthropic_FEP 100% (5.681s cumulated time)
+Rwr_Full: theory Rwr_Full.Fields_Anthropic_FEP_Time 100% (2.709s cumulated time)
+Rwr_Full: theory Rwr_Full.Fredrickson 100% (0.810s cumulated time)
+Rwr_Full: theory Rwr_Full.Friston 100% (4.834s cumulated time)
+Rwr_Full: theory Rwr_Full.Hawkins 100% (3.560s cumulated time)
+Rwr_Full: theory Rwr_Full.Hoffman 100% (4.758s cumulated time)
+Rwr_Full: theory Rwr_Full.Kastrup 100% (3.590s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Hoffman_Informative 100% (4.922s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Hoffman 100% (10.627s cumulated time)
+Rwr_Full: theory Rwr_Full.Hoffman_Time 100% (5.861s cumulated time)
+Rwr_Full: theory Rwr_Full.Kastrup_Time 100% (10.554s cumulated time)
+Rwr_Full: theory Rwr_Full.Levin 100% (8.048s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Kastrup 100% (6.497s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Carroll 100% (13.902s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Kastrup_Time 100% (9.063s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Friston 100% (11.267s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Integration_SameFEP 100% (5.397s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Integration_FEP 100% (15.512s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Nested_Observation 100% (28.693s cumulated time)
+Rwr_Full: theory Rwr_Full.MacIntyre 100% (3.406s cumulated time)
+Rwr_Full: theory Rwr_Full.Loughran 100% (187.542s cumulated time)
+Rwr_Full: theory Rwr_Full.McGilchrist 100% (6.261s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Integration 100% (25.911s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Loughran_Rulings_1223 100% (34.869s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Fields 100% (26.843s cumulated time)
+Rwr_Full: theory Rwr_Full.Rohr 100% (9.831s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Integration_MacIntyre 100% (29.737s cumulated time)
+Rwr_Full: theory Rwr_Full.Wolfram 100% (23.090s cumulated time)
+Rwr_Full: theory Rwr_Full.Stump 100% (46.263s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Wolfram 100% (40.172s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Stump 100% (78.666s cumulated time)
+Rwr_Full: theory Rwr_Full.Wright 100% (6.039s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Arkani_Hamed 100% (59.475s cumulated time)
+Rwr_Full: theory Rwr_Full.C2A2_Integration_Rohr_Wright_Ruled 100% (107.197s cumulated time)
+Timing Rwr_Full (2 threads, 439.798s elapsed time, 367.293s cpu time, 31.581s GC time, factor 0.84)
+Finished Rwr_Full (0:07:22 elapsed time, 0:06:08 cpu time, factor 0.83)
+
+Finished at Wed Dec 23 20:54:29 GMT-5 2026
+0:07:26 elapsed time, 0:06:08 cpu time, factor 0.83
+exit 0

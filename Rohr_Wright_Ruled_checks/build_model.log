@@ -1,0 +1,21 @@
+Started at Wed Dec 23 20:45:51 GMT-5 2026 (polyml-5.9.2_arm64_32-darwin on physmini02)
+ISABELLE_TOOL_JAVA_OPTIONS="-Djava.awt.headless=true -Xms512m -Xmx4g -Xss16m"
+ISABELLE_BUILD_OPTIONS=""
+
+ML_PLATFORM="arm64_32-darwin"
+ML_HOME="/Applications/Isabelle2026.app/Contents/Resources/contrib/polyml-5.9.2-6/arm64_32-darwin"
+ML_SYSTEM="polyml-5.9.2"
+ML_OPTIONS="--minheap 500 --enablegcsharing"
+
+Session Pure/Pure
+Session Misc/Tools
+Session HOL/HOL (main)
+Session Unsorted/Rwr_Joint
+Session Unsorted/Rwr_Model
+Running Rwr_Model ...
+Rwr_Model: theory Rwr_Model.Joint_Model
+Timing Rwr_Model (2 threads, 2.360s elapsed time, 2.225s cpu time, 0.095s GC time, factor 0.94)
+Finished Rwr_Model (0:00:04 elapsed time, 0:00:03 cpu time, factor 0.74)
+
+Finished at Wed Dec 23 20:46:01 GMT-5 2026
+0:00:10 elapsed time, 0:00:03 cpu time, factor 0.30

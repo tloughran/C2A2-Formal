@@ -2,7 +2,7 @@
 
 As of 2026-12-15. Vault commit `2395af9`; theory files as in ROOT on 2026-12-14 (16 thinkers). Rows for McGilchrist, Fredrickson, Hawkins, Rohr, Wright and Fields were added 2026-12-15 by transcribing the PRS ids their theory files cite in comments (`inline_rows.py`); they were not re-matched against the triplets, so the coverage shown for those six is a floor. The "What the matching shows" section below was written for the first ten thinkers on 2026-12-11 and has not been revised.
 
-Of the 1348 PRS triplets the vault holds for the 16 thinkers formalized so far, 333 are compressed by at least one formal proposition, 124 more qualify or contest one, and 891 have no formal counterpart yet. Going the other way, 248 of the 369 listed propositions (axioms, definitions, bridges, named assumptions and a few results) have at least one PRS source; the rest come from Tom's rulings or are structural. This document is the one place where triplets and propositions are joined; it takes over from the "Sources:" notes in `Wolfram.thy` and the Sources column in the accounting doc.
+Of the 1348 PRS triplets the vault holds for the 16 thinkers formalized so far, 333 are compressed by at least one formal proposition, 124 more qualify or contest one, and 891 have no formal counterpart yet. Going the other way, 248 of the 412 listed propositions (axioms, definitions, bridges, named assumptions and a few results) have at least one PRS source; the rest come from Tom's rulings or are structural. This document is the one place where triplets and propositions are joined; it takes over from the "Sources:" notes in `Wolfram.thy` and the Sources column in the accounting doc.
 
 ## How to read this
 
@@ -35,7 +35,7 @@ Of the 1348 PRS triplets the vault holds for the 16 thinkers formalized so far, 
 | Fields | 14 | 11 | 7 | 12 | 9 | 1 | 2 |
 | All 16 | 280 | 190 | 191 | 1348 | 333 | 124 | 891 |
 
-The integration files add 89 bridges and named assumptions (58 with a PRS source) and 89 theorems. A triplet counts as compressed if any proposition compresses it, a bridge included.
+The integration files add 132 bridges and named assumptions (58 with a PRS source) and 107 theorems. A triplet counts as compressed if any proposition compresses it, a bridge included.
 
 ## What the matching shows
 
@@ -2309,6 +2309,49 @@ Bridges (B-numbers) are asserted as axioms in the integration files. Named assum
 | HF1 (C2A2_Hoffman_Informative.thy:30) | assumption | Hoffman + Fields: an interface shaped by selection is what some historical process yielded and what persists. | [Fields PRS-06](https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/fields/prs_triplets.md?plain=1#L71), [Hoffman PRS-03](https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/hoffman/prs_triplets.md?plain=1#L38) | [Hoffman PRS-59](https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/hoffman/prs_triplets.md?plain=1#L558) |
 | shaped_interfaces_are_stable_forms (C2A2_Hoffman_Informative.thy:38) | theorem | Hoffman + Fields: under Fields's local search and HF1, every interface shaped by selection is a stable form. | [Fields PRS-06](https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/fields/prs_triplets.md?plain=1#L71) |  |
 | informative_but_not_veridical (C2A2_Hoffman_Informative.thy:42) | theorem | Hoffman + Fields: two distinct shaped interfaces are neither of them veridical, yet between them lies a form no shaped interface has, so the set of viable interfaces is informative about the world. | [Fields PRS-08](https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/fields/prs_triplets.md?plain=1#L91), [Hoffman PRS-03](https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/hoffman/prs_triplets.md?plain=1#L38), [Hoffman PRS-16](https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/hoffman/prs_triplets.md?plain=1#L167) | [Hoffman PRS-37](https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/hoffman/prs_triplets.md?plain=1#L357) |
+| K1 (C2A2_Integration_Rohr_Wright_Ruled.thy:75) | bridge | Rohr + Wright: to know a person, by a reading in which they disclose themselves, is to see the divine pattern in them (Tom, 2026-12-23). | none in the vault |  |
+| K4 (C2A2_Integration_Rohr_Wright_Ruled.thy:76) | bridge | Rohr + Wright: whoever lives by a right reading of someone knows it as soon as they see the pattern in that person (Tom, 2026-12-23). | none in the vault |  |
+| K5 (C2A2_Integration_Rohr_Wright_Ruled.thy:78) | bridge | Rohr + Wright: in new creation all knowers are fully awake, and where all are, it is new creation (Tom, 2026-12-23). | none in the vault |  |
+| K7 (C2A2_Integration_Rohr_Wright_Ruled.thy:80) | bridge | Wright: a reading that fits the whole story is right; Rohr is read by the same test (Tom, 2026-12-23). | none in the vault |  |
+| K7s (C2A2_Integration_Rohr_Wright_Ruled.thy:81) | bridge | Wright + Loughran: a reading is right just when it is part of the full account of a tradition that no rival could defeat (Tom, 2026-12-23). | none in the vault |  |
+| K8 (C2A2_Integration_Rohr_Wright_Ruled.thy:83) | bridge | Rohr + Loughran: a reading is right just when the mature of a lasting tradition would find its whole outcome good, once that tradition has come through full exchange with every rival (Tom, 2026-12-23). | none in the vault |  |
+| K9 (C2A2_Integration_Rohr_Wright_Ruled.thy:85) | bridge | Rohr + Loughran: lasting good results make a story true for the tradition that has them (Tom, 2026-12-23). | none in the vault |  |
+| K10 (C2A2_Integration_Rohr_Wright_Ruled.thy:87) | bridge | Wright: the resurrection happened. Recorded as something he affirms, beside Rohr (Tom, 2026-12-23). | none in the vault |  |
+| K11 (C2A2_Integration_Rohr_Wright_Ruled.thy:88) | bridge | Wright: faithful work is taken up in the present; read beside Rohr (Tom, 2026-12-23). | none in the vault |  |
+| K13 (C2A2_Integration_Rohr_Wright_Ruled.thy:90) | bridge | Rohr + Wright: to belong to God's people is, as a matter of fact, to bear the pattern (Tom, 2026-12-23). | none in the vault |  |
+| K14 (C2A2_Integration_Rohr_Wright_Ruled.thy:91) | bridge | Rohr + Wright: heaven and earth meet everywhere (Tom, 2026-12-23). | none in the vault |  |
+| K14w (C2A2_Integration_Rohr_Wright_Ruled.thy:92) | bridge | Rohr + Wright: whatever works as a sacrament for someone opens their eyes (Tom, 2026-12-23). | none in the vault |  |
+| K15 (C2A2_Integration_Rohr_Wright_Ruled.thy:93) | bridge | Rohr: growing up within flawed traditions leaves some damage in everyone; read beside Wright (Tom, 2026-12-23). | none in the vault |  |
+| K16 (C2A2_Integration_Rohr_Wright_Ruled.thy:94) | bridge | Rohr: for human beings as we are, waking up goes through a descent; read beside Wright (Tom, 2026-12-23). | none in the vault |  |
+| K17 (C2A2_Integration_Rohr_Wright_Ruled.thy:95) | bridge | Rohr + Wright: nothing that was true is lost in the reorder (Tom, 2026-12-23). | none in the vault |  |
+| K18 (C2A2_Integration_Rohr_Wright_Ruled.thy:96) | bridge | Rohr + Wright: some of what God does is done by means of human work (Tom, 2026-12-23). | none in the vault |  |
+| K19 (C2A2_Integration_Rohr_Wright_Ruled.thy:97) | bridge | Rohr + Wright: in new creation evil is put right (Tom, 2026-12-23). | none in the vault |  |
+| K20 (C2A2_Integration_Rohr_Wright_Ruled.thy:98) | bridge | Rohr + Wright: both can affirm that Christ died in our place, each in a sense of his own (Tom, 2026-12-23). | none in the vault |  |
+| KX (C2A2_Integration_Rohr_Wright_Ruled.thy:99) | bridge | Rohr + Wright: when a reading is used to shut someone out, it is not well used; it may still be right (Tom, 2026-12-23). | none in the vault |  |
+| rwenduring (C2A2_Integration_Rohr_Wright_Ruled.thy:54) | definition | Rohr + Wright + Loughran: a tradition endures if nobody fully formed in it and in a rival prefers the rival. | none in the vault |  |
+| rwdefining (C2A2_Integration_Rohr_Wright_Ruled.thy:58) | definition | Rohr + Wright + Loughran: a tradition has met every rival in full exchange and come through; from then on its fruit decides (Tom, 2026-12-23). | none in the vault |  |
+| hope_of_resolution (C2A2_Integration_Rohr_Wright_Ruled.thy:220) | assumption | Wright + Loughran: in new creation, whatever is true for a lasting tradition is so for everyone. Named, never assumed. | none in the vault |  |
+| good_fruit_shuts_nobody_out (C2A2_Integration_Rohr_Wright_Ruled.thy:196) | assumption | Rohr + Loughran: where the mature find the whole outcome good, nobody is being shut out. Named, never assumed. | none in the vault |  |
+| awake_is_seeing (C2A2_Integration_Rohr_Wright_Ruled.thy:257) | assumption | Rohr + Wright: being awake and seeing the pattern are one and the same. Named, never assumed. | none in the vault |  |
+| to_know_them_is_to_see_the_pattern (C2A2_Integration_Rohr_Wright_Ruled.thy:114) | theorem | Rohr + Wright: for a right reading of a person that you live by, knowing it and seeing the pattern in them are the same. | none in the vault |  |
+| exclusion_counts_against_the_use_and_the_reader (C2A2_Integration_Rohr_Wright_Ruled.thy:119) | theorem | Rohr + Wright: shutting people out tells against how a reading is used and by whom, not against the reading. | none in the vault |  |
+| only_through_the_descent (C2A2_Integration_Rohr_Wright_Ruled.thy:128) | theorem | Rohr + Wright: whichever of us knows a person has come through disorder and reorder. | none in the vault |  |
+| the_descent_loses_no_right_reading (C2A2_Integration_Rohr_Wright_Ruled.thy:133) | theorem | Rohr + Wright: a true and right reading held before the descent is known once the pattern is seen. | none in the vault |  |
+| whom_a_sacrament_wakes_has_descended (C2A2_Integration_Rohr_Wright_Ruled.thy:138) | theorem | Rohr + Wright: whichever of us a sacrament wakes has been through disorder. | none in the vault |  |
+| in_new_creation_nobody_is_shut_out (C2A2_Integration_Rohr_Wright_Ruled.thy:143) | theorem | Rohr + Wright: in new creation nobody is shut out. | none in the vault |  |
+| in_new_creation_right_readings_are_known (C2A2_Integration_Rohr_Wright_Ruled.thy:148) | theorem | Rohr + Wright: in new creation every right reading of a person that someone lives by is known. | none in the vault |  |
+| fit_and_rightness_are_one (C2A2_Integration_Rohr_Wright_Ruled.thy:155) | theorem | Wright + Loughran: fitting the setting, being right, and belonging to an enduring tradition's whole story are one thing. | none in the vault |  |
+| fruit_and_fit_never_disagree (C2A2_Integration_Rohr_Wright_Ruled.thy:160) | theorem | Rohr + Wright: the test by fruit and the test by fit always give the same verdict. | none in the vault |  |
+| once_through_always_through (C2A2_Integration_Rohr_Wright_Ruled.thy:169) | theorem | Rohr + Wright + Loughran: a tradition that has come through every rival stays through. | none in the vault |  |
+| the_fruit_lasts_from_then_on (C2A2_Integration_Rohr_Wright_Ruled.thy:174) | theorem | Rohr + Loughran: once its tradition has come through every rival, the fruit of a right reading is judged good from then on. | none in the vault |  |
+| a_right_reading_needs_a_course_that_meets_every_rival (C2A2_Integration_Rohr_Wright_Ruled.thy:179) | theorem | Rohr + Wright + Loughran: if any reading is right, some possible course has one tradition meet all its rivals and survive. | none in the vault |  |
+| what_shuts_out_even_there_is_not_right (C2A2_Integration_Rohr_Wright_Ruled.thy:200) | theorem | Rohr + Wright: if good fruit shuts nobody out, a reading that would shut someone out even after full exchange with every rival is not right. | none in the vault |  |
+| the_dispute_does_not_last_for_ever (C2A2_Integration_Rohr_Wright_Ruled.thy:224) | theorem | Wright + Loughran: given that assumption, what is true for two lasting traditions is so for everyone in new creation. | none in the vault |  |
+| new_creation_has_begun (C2A2_Integration_Rohr_Wright_Ruled.thy:233) | theorem | Wright: new creation has begun; from the resurrection, stated beside Rohr. | none in the vault |  |
+| everyone_belongs_as_given (C2A2_Integration_Rohr_Wright_Ruled.thy:238) | theorem | Rohr + Wright: everyone belongs to God's people, whether or not anyone sees it. | none in the vault |  |
+| the_malformed_still_bear_the_pattern (C2A2_Integration_Rohr_Wright_Ruled.thy:245) | theorem | Rohr + Wright: whoever is damaged by a flawed formation still bears the pattern. | none in the vault |  |
+| complementary_1223 (C2A2_Loughran_Rulings_1223.thy:29) | definition | Loughran: two crafts are complementary for someone formed in both when something draws people to both and neither gives way (Tom, 2026-12-23). | none in the vault |  |
+| complementary_prefers_neither (C2A2_Loughran_Rulings_1223.thy:37) | theorem | Loughran: whoever finds two crafts complementary does not find either wanting. | none in the vault |  |
 
 ### Theorems of the integration files
 
@@ -2373,6 +2416,23 @@ Bridges (B-numbers) are asserted as axioms in the integration files. Named assum
 | superiority_settles (C2A2_Integration_MacIntyre.thy:43) | at t, one-way superiority gives the group's current judgment and its convergence | B3, LO1, LO2a, LO2b, informed, judges, split, converge |  |
 | lasting_superiority_wins_the_wager (C2A2_Integration_MacIntyre.thy:53) | if superiority runs one way at every time on every course open from t, and the group can become informed, the wager at t is true | informed, judges, B3, better_us |  |
 | split_excludes_one_way_superiority (C2A2_Integration_MacIntyre.thy:64) |  | split, converge, B3, LO1, LO2a, LO2b |  |
+| to_know_them_is_to_see_the_pattern (C2A2_Integration_Rohr_Wright_Ruled.thy:114) | T1. Rulings 1 and 4 meet: for a right reading of a person that you live by, knowing it and seeing the pattern in them are the same | T1 same_reach, K1 hk_same_fundamental, K4 dissociation_is_trace |  |
+| exclusion_counts_against_the_use_and_the_reader (C2A2_Integration_Rohr_Wright_Ruled.thy:119) | T2. The ruling on exclusion, now stated outright and not under a premise | T2 unmediated_sharing, K1 hk_same_fundamental, RO3 |  |
+| only_through_the_descent (C2A2_Integration_Rohr_Wright_Ruled.thy:128) | T3. A strong consequence. Rulings 1, 2 (the gate) and 16 together: whichever of us knows any person has come through disorder | T3 icons_are_appearances, K1 hk_same_fundamental, K16, RO2, RO5 |  |
+| the_descent_loses_no_right_reading (C2A2_Integration_Rohr_Wright_Ruled.thy:133) | T4. Rulings 4, 16, 17: a true and right reading of a person, held before the descent, is known once the pattern in them is seen | T4 icons_only, K4 dissociation_is_trace, K16, K17, RO2 |  |
+| whom_a_sacrament_wakes_has_descended (C2A2_Integration_Rohr_Wright_Ruled.thy:138) | T5. Rulings 14 and 16: a sacrament that wakes one of us is no way around the descent | K16, RO5 |  |
+| in_new_creation_nobody_is_shut_out (C2A2_Integration_Rohr_Wright_Ruled.thy:143) | T6. Ruling 5 | K5 deep_trace, RO1, RO3, mystic |  |
+| in_new_creation_right_readings_are_known (C2A2_Integration_Rohr_Wright_Ruled.thy:148) | T7. Rulings 4 and 5: there, whoever lives by a right reading of a person knows it | K4 dissociation_is_trace, K5 deep_trace, RO1, mystic |  |
+| fit_and_rightness_are_one (C2A2_Integration_Rohr_Wright_Ruled.thy:155) | T8. Ruling 7 with WR4 | WR4, K7 |  |
+| fruit_and_fit_never_disagree (C2A2_Integration_Rohr_Wright_Ruled.thy:160) | T9. Rulings 7 and 8: the two courts of the first draft always return the same verdict, because the fruit that counts is fruit after a full exchange with every rival. Rohr's test and Wright's no longer compete | K7, K8, WR4 |  |
+| once_through_always_through (C2A2_Integration_Rohr_Wright_Ruled.thy:169) | T9a. Ruling 46 in this setting: having come through, a tradition stays through, on every later course | rwdefining, TI1-TI4 |  |
+| the_fruit_lasts_from_then_on (C2A2_Integration_Rohr_Wright_Ruled.thy:174) | T9b. So the fruit of a right reading, once its tradition has come through, is judged good from then on, on every course | K8, rwdefining, TI1-TI4 |  |
+| a_right_reading_needs_a_course_that_meets_every_rival (C2A2_Integration_Rohr_Wright_Ruled.thy:179) | T9c. Accepted by Tom, 2026-12-23, as a consequence of ruling 8: if any reading is right, some possible course has one tradition meeting all its rivals and surviving. It follows from K8, so it is a theorem here and no further axiom. It does not say that any reading is right, nor that this course will be the actual one. rwdefining t A spells the course out | K8 |  |
+| what_shuts_out_even_there_is_not_right (C2A2_Integration_Rohr_Wright_Ruled.thy:200) | T10. Given that, the exclusion test does reach the reading, but only after a full exchange with every rival: a reading that would shut somebody out in all of them is not right | good_fruit_shuts_nobody_out, K8 |  |
+| the_dispute_does_not_last_for_ever (C2A2_Integration_Rohr_Wright_Ruled.thy:224) | T11. What the first draft claimed for now holds only there, and only given the hope | hope_of_resolution |  |
+| new_creation_has_begun (C2A2_Integration_Rohr_Wright_Ruled.thy:233) | T12. Ruling 10 | K10, WR5 |  |
+| everyone_belongs_as_given (C2A2_Integration_Rohr_Wright_Ruled.thy:238) | T13. Ruling 13 with RO1. Wright's boundary then marks only whose belonging is seen, which he may not grant | RO1, K13 |  |
+| the_malformed_still_bear_the_pattern (C2A2_Integration_Rohr_Wright_Ruled.thy:245) | T14. Ruling 15 beside RO1: original sin, in that sense, takes nothing away that Rohr affirms | RO1, K15 |  |
 | SF2_persisting_things_are_complex (C2A2_Integration_SameFEP.thy:51) | Friston's scope inside Fields's: whatever persists is weakly coupled and has many degrees of freedom. | SF2 | [Fields PRS-10](https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/fields/prs_triplets.md?plain=1#L111), [Friston PRS-95](https://github.com/tloughran/C2A2-wiki/blob/2395af9776639f00dfae4dda0abb13dc9601ac02/wiki/traditions/friston/prs_triplets.md?plain=1#L865) |
 | SF2_SF3_goal_pursuers_are_complex (C2A2_Integration_SameFEP.thy:56) | Levin's "sufficiently complex" recovered: every goal-pursuer has many degrees of freedom. | SF2, SF3, B5 |  |
 | SF2_SF3_lv1_makes_every_agent_complex (C2A2_Integration_SameFEP.thy:61) | IF no agent sits at zero (LV1, not assumed), THEN no agent is simple. | SF2, SF3, B5 |  |
@@ -2395,6 +2455,7 @@ Bridges (B-numbers) are asserted as axioms in the integration files. Named assum
 | every_loosening_is_a_move (C2A2_Integration_Wolfram.thy:103) | what Kastrup reads as a boundary loosening toward b, Wolfram reads as a coming near b in rulial space | T1 same_reach, W1 hw_same_reach, W8 tw_keeps_order, kreach (Kastrup_Time) |  |
 | every_new_reach_is_a_move (C2A2_Integration_Wolfram.thy:110) |  | W1 hw_same_reach, W8 tw_keeps_order |  |
 | spacetime_needs_an_observer_like_us (C2A2_Integration_Wolfram.thy:115) | Wolfram adds a condition Hoffman does not state: the perceiver is bounded and single-threaded | W4 hw_same_spacetime, WO3 |  |
+| complementary_prefers_neither (C2A2_Loughran_Rulings_1223.thy:37) | L2 | complementary_1223, bin_incomplete, bin_intractable, bin_conversion, bin_transformative, bin_complementary, dual |  |
 | binding_needs_parts (C2A2_Nested_Observation.thy:94) | Without interaction there is only the observer of A and the observer of B: one observer holding two contents has parts. |  |  |
 | lone_observers_have_no_valence (C2A2_Nested_Observation.thy:99) |  |  |  |
 | the_floor_has_partners (C2A2_Nested_Observation.thy:103) |  |  |  |

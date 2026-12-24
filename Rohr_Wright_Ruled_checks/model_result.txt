@@ -1,0 +1,48 @@
+kernel axioms with a name from the 36 theories: 439
+  of these: 149 definitions, 49 type-class facts of declared types, 41 from the datatype mgmode, 200 axioms proper
+  Levin: 7 [LV2, LV4, LV5, LV6, LV3a, LV3b, LV4a]
+  Loughran: 23 [LO1, LO3, LO4, LO7, LO8, LO9, TI1, TI2, TI3, TI4, LO10, LO11, LO12, LO13, LO14, LO15, LO16, LO17, LO2a, LO2b, LO10a, LO10b, LO11a]
+  C2A2_Integration: 1 [B1]
+  MacIntyre: 6 [MA1, MA2, MA3, MA4, MT1, MT2]
+  C2A2_Integration_MacIntyre: 3 [B2, B3, B7]
+  Friston: 9 [FR1, FR2, FR3, FR4, FR5, FR6, FR8, FR7a, FR7b]
+  C2A2_Integration_Friston: 4 [B4, B5, B6, B8]
+  Stump: 11 [SO1, SO2, ST1, ST2, ST3, ST4, ST6, ST7, ST8, ST9, ST10]
+  C2A2_Integration_Stump: 5 [B9, B11, B12, B13, B26]
+  Carroll: 9 [CA1, CA2, CA3, CA4, CA5, CA6, CA7, CA8, CA1b]
+  C2A2_Integration_Carroll: 6 [B14, B15, B16, B17, B18, B19]
+  Hoffman: 10 [HO1, HO2, HO3, HO4, HO5, HO6, HO7, HO8, HO8a, HO8b]
+  C2A2_Integration_Hoffman: 0 []
+  Kastrup: 6 [KA1, KA2, KA3, KA4, KA5, KA6]
+  C2A2_Integration_Kastrup: 1 [B20]
+  Hoffman_Time: 5 [HO9, HT1, HT2, HO10, HO11]
+  Kastrup_Time: 4 [KA7, KA8, KT1, KT2]
+  C2A2_Integration_Kastrup_Time: 0 []
+  Wolfram: 14 [WO1, WO2, WO3, WO4, WO5, WO6, WO7, WO8, WO9, WT1, WT2, WO10, WO11, WO12]
+  C2A2_Integration_Wolfram: 0 []
+  Arkani_Hamed: 9 [AH1, AH2, AH3, AH4, AH5, AH6, AH7, AH8, AH9]
+  C2A2_Integration_Arkani_Hamed: 0 []
+  McGilchrist: 11 [MG1, MG2, MG3, MG5, MG6, MG7, MG8, MG4a, MG4b, MG9a, MG9b]
+  Fredrickson: 1 [FR]
+  Hawkins: 7 [HW1, HW2, HW3, HW4, HW5, HW6, HW7]
+  Rohr: 7 [RO1, RO2, RO3, RO4, RO5, RO6, RO7]
+  Wright: 7 [WR1, WR2, WR3, WR4, WR5, WR6, WR7]
+  Fields_Anthropic_FEP: 7 [FD1, FD2, FD3, FD4, FD5, FD6, FD7]
+  Fields_Anthropic_FEP_Time: 0 []
+  C2A2_Integration_Fields: 3 [B21a, B21b, B21c]
+  C2A2_Integration_SameFEP: 0 []
+  C2A2_Integration_FEP: 5 [B22, B23, B24, B25a, B25b]
+  C2A2_Nested_Observation: 0 []
+  C2A2_Hoffman_Informative: 0 []
+  C2A2_Integration_Rohr_Wright_Ruled: 19 [K1, K4, K5, K7, K8, K9, KX, K10, K11, K13, K14, K15, K16, K17, K18, K19, K20, K7s, K14w]
+  C2A2_Loughran_Rulings_1223: 0 []
+proved in Main under the interpretation: 200 of 200
+content: a right reading, known, by a human, of a person: proved
+content: a reading that shuts someone out, unless consummated: proved
+content: rivals met by one dually mature, one of them enduring: proved
+content: someone fearful and not whole: proved
+content: time passes: proved
+content: a collective with its own goal: proved
+content: an alter, an observer, an icon: proved
+content: resonance: proved
+one theorem holding all of them, for k = False (no consummation) and k = True: theory Main, hypotheses 0, oracles 0

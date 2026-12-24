@@ -1,0 +1,13 @@
+== C2A2_Integration_Rohr_Wright_Ruled.rwgood_use=%c. True
+NOT PROVED C2A2_Integration_Rohr_Wright_Ruled.KX: \<And>x c. (\<exists>a. a = c) \<and> (\<forall>a. a = c \<longrightarrow> \<not> (a \<or> k)) \<longrightarrow> \<not> True
+proved in Main under the interpretation: 199 of 200
+== Wright.consummated=True
+NOT PROVED C2A2_Integration_Rohr_Wright_Ruled.K5: True = (\<forall>a. (a \<or> k) \<and> (\<forall>x. True \<longrightarrow> a \<or> k))
+NOT PROVED C2A2_Integration_Rohr_Wright_Ruled.K19: \<And>e. \<not> e \<and> True \<longrightarrow> e \<or> k
+proved in Main under the interpretation: 198 of 200
+== Loughran.prefers=%t p A B. False
+NOT PROVED C2A2_Integration_MacIntyre.B3: \<And>t p A B. (p \<and> p \<and> A \<noteq> B) \<and> (A \<noteq> B \<and> (\<exists>x. B \<and> \<not> A)) \<and> \<not> (B \<noteq> A \<and> (\<exists>x. A \<and> \<not> B)) \<longrightarrow> False
+proved in Main under the interpretation: 199 of 200
+== Fredrickson.level=%a t. 0
+NOT PROVED Fredrickson.FR: \<forall>a b t. (a < 2 \<longrightarrow> a < 2) \<and> (2 \<le> a \<longrightarrow> 2 \<le> a) \<and> \<not> (a < 2 \<and> 2 \<le> a) \<and> 0 \<le> 0 \<and> (a < 2 \<longrightarrow> 0 < 0) \<and> (a < 2 \<and> b < 2 \<longrightarrow> a < 2 \<and> b < 2) \<and> (a < 2 \<and> b < 2 \<longrightarrow> b < 2 \<and> a < 2) \<and> (True \<longrightarrow> True) \<and> (True \<longrightarrow> True) \<and> (True \<longrightarrow> True) \<and> (a < 2 \<and> b < 2 \<longrightarrow> True \<and> True)
+proved in Main under the interpretation: 199 of 200
